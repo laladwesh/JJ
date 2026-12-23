@@ -1,12 +1,20 @@
 // AdminJS panel at /admin. Roles: OWNER (everything) and EDITOR (content only).
 // Every create / update / delete, and every login, is written to AuditLog.
-import AdminJS from "adminjs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import AdminJS, { ComponentLoader } from "adminjs";
 import AdminJSExpress from "@adminjs/express";
 import * as AdminMongoose from "@adminjs/mongoose";
 import { light } from "@adminjs/themes";
 import bcrypt from "bcryptjs";
 import mongoose from "mongoose";
 import * as M from "./models/index.js";
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const componentLoader = new ComponentLoader();
+const CopyLink = componentLoader.add("CopyLink", path.join(here, "components", "copy-link.jsx"));
+// Full URL used by the Copy button for site-relative links ("/files/...").
+const siteUrl = process.env.PUBLIC_SITE_URL || (process.env.FRONTEND_ORIGIN ?? "").split(",")[0].trim();
 
 AdminJS.registerAdapter({ Database: AdminMongoose.Database, Resource: AdminMongoose.Resource });
 
@@ -33,7 +41,7 @@ function audited(name, options = {}) {
           await audit(ctx, "CREATE", String(res.record.params._id), null, res.record.params);
         return res;
       }] },
-      edit: { ...keep("edit"), before: [before], after: [async (res, req, ctx) => {
+      edit: { ...keep("edit"), before: [...[].concat(keep("edit").before ?? []), before], after: [async (res, req, ctx) => {
         if (req.method === "post" && !Object.keys(res.record?.errors ?? {}).length)
           await audit(ctx, "UPDATE", rid(req), ctx._before, await Model.findById(rid(req)).lean());
         return res;
@@ -44,6 +52,12 @@ function audited(name, options = {}) {
     },
   };
 }
+
+/** EDITORs cannot change what is public: Public and Link are dropped from their edits (the OWNER decides what is published). */
+const editorLimits = async (req, ctx) => {
+  if (req.method === "post" && ctx.currentAdmin?.role !== "OWNER") for (const k of ["isPublic", "url"]) delete req.payload?.[k];
+  return req;
+};
 
 const longText = { type: "textarea", props: { rows: 12 } };
 const hideSeed = { seedKey: { isVisible: { list: false, filter: false, show: true, edit: false } } };
@@ -67,7 +81,8 @@ export async function buildAdmin(sessionOptions) {
   const admin = new AdminJS({
     rootPath: "/admin",
     branding: { companyName: "John Jose | site admin", withMadeWithLove: false },
-    defaultTheme: light.id, availableThemes: [light],
+    defaultTheme: light.id, availableThemes: [light], componentLoader,
+    locale: { language: "en", translations: { en: { resources: { Asset: { properties: { title: "Title", kind: "Kind", group: "Group", isPublic: "Public", url: "Link", note: "Note" } } } } } },
     resources: [
       content("SiteProfile", { properties: { intro: longText }, actions: { new: { isAccessible: false }, delete: { isAccessible: false }, bulkDelete: { isAccessible: false } } }),
       content("NewsItem", { listProperties: ["rawDate", "date", "category", "text", "published"], properties: { text: longText }, sort: { sortBy: "date", direction: "desc" } }),
@@ -79,15 +94,22 @@ export async function buildAdmin(sessionOptions) {
       content("EventLink"),
       content("TeamMember", { listProperties: ["name", "category", "designation", "endYear", "published"] }),
       content("ResearchArea"), content("ExternalProfile"), content("Education"), content("Experience"),
-      // Only the OWNER may change a file's visibility (publishing a personal/administrative file is the owner's decision).
-      content("Asset", { listProperties: ["legacyPath", "group", "visibility", "status"], actions: { edit: { isAccessible: ownerOnly }, delete: { isAccessible: ownerOnly }, new: { isAccessible: ownerOnly }, bulkDelete: { isAccessible: ownerOnly } } }),
+      // Assets: the OWNER creates, deletes and changes Public/Link; EDITORs may fix title, kind, group and note.
+      { resource: M.Asset, options: audited("Asset", {
+        navigation: { name: "Content" }, sort: { sortBy: "title", direction: "asc" },
+        listProperties: ["title", "kind", "isPublic", "url"], showProperties: ["title", "kind", "group", "isPublic", "url", "note"],
+        editProperties: ["title", "kind", "group", "isPublic", "url", "note"], filterProperties: ["title", "kind", "group", "isPublic"],
+        properties: { url: { components: { list: CopyLink, show: CopyLink }, custom: { siteUrl } }, note: { type: "textarea" } },
+        actions: { new: { isAccessible: ownerOnly }, delete: { isAccessible: ownerOnly }, edit: { before: [editorLimits] }, bulkDelete: { isAccessible: ownerOnly } },
+      }) },
       { resource: M.User, options: audited("User", { ...system, listProperties: ["email", "name", "role", "active"],
         properties: { passwordHash: { isVisible: false }, newPassword: { type: "password", isVisible: { list: false, show: false, edit: true, filter: false } } },
         actions: { ...sys, new: { ...sys.new, before: hashPw }, edit: { ...sys.edit, before: hashPw } } }) },
       { resource: M.AuditLog, options: { ...system, sort: { sortBy: "at", direction: "desc" }, listProperties: ["at", "userEmail", "action", "resource", "recordId"], actions: { list: sys.list, show: sys.show, ...none } } },
     ],
   });
-  await admin.initialize();
+  // Custom components (the Copy button) are bundled by initialize() in production and by watch() in development.
+  if (process.env.NODE_ENV === "production") await admin.initialize(); else await admin.watch();
 
   const router = AdminJSExpress.buildAuthenticatedRouter(admin, {
     authenticate: async (email, password) => {

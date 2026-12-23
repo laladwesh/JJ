@@ -77,8 +77,12 @@ Open `https://<render-url>/admin`. Roles: **OWNER** does everything; **EDITOR** 
 Every create, update, delete and login is recorded in the **AuditLog** (OWNER can read it under *System*). Hide something without deleting by unticking *published*.
 
 * **News / publications / projects / courses / team / events** — edit the records directly. News keeps the *raw date* exactly as written beside the parsed date.
-* **New PDF or image** — put the file in `assets/`, add an *Asset* record (OWNER) with visibility `PUBLIC`, link it from the publication or person, then `npm run assets:sync && npm run build` and re-upload `out/`.
-* **Files held back** — anything marked `REVIEW`/`ARCHIVE` is never copied and never returned by the API. Making one public is a decision for the OWNER; see `reports/assets-private-review.md`.
+* **New PDF or image** — put the file in `assets/`, then in the admin add an *Asset* (OWNER): Title, Kind, Group, Link (`/files/<folder>/<name>` for a file on this site, or a full https:// URL), and tick *Public*. Use the *Copy* button in the Assets list to copy the full link. Then `npm run assets:sync && npm run build` and re-upload `out/`. Editors can fix an asset's title, kind, group and note; only the OWNER can change *Public* or *Link*.
+* **Files held back** — an asset with *Public* unticked is never sent by the API and never copied into `out/files`. Making one public is a decision for the OWNER; see `reports/held-back-confirm.md`.
+
+### Asset model migration (one time)
+
+If the database was seeded with the previous Asset layout, run once from `backend/`, **before** starting the new backend: `npm run migrate:assets` (dry run: counts only), then `npm run migrate:assets -- --write`. It is re-runnable. Set `PUBLIC_SITE_URL` so the Copy button copies full URLs.
 
 ## Old URLs
 

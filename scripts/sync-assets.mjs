@@ -8,14 +8,16 @@ const api = (process.env.NEXT_PUBLIC_API_URL ?? process.env.API_URL ?? "").repla
 let rows, from = "data/assets.json";
 try {
   if (!api) throw new Error("no API url");
-  rows = await (await fetch(`${api}/api/files-manifest`, { signal: AbortSignal.timeout(10000) })).json(); from = `${api}/api/files-manifest`;
+  // Public assets whose link is under /files/: { url: "/files/<path>" }; the file lives in assets/<basename>.
+  rows = (await (await fetch(`${api}/api/files-manifest`, { signal: AbortSignal.timeout(10000) })).json()).map((r) => ({ legacyPath: r.url.replace(/^\/files\//, "") }));
+  from = `${api}/api/files-manifest`;
 } catch {
   rows = JSON.parse(fs.readFileSync(path.join(root, "data", "assets.json"), "utf8")).filter((a) => a.visibility === "PUBLIC" && a.status === "PRESENT");
 }
 fs.rmSync(out, { recursive: true, force: true });
 let n = 0, missing = 0;
 for (const a of rows) {
-  const f = path.join(src, a.fileName);
+  const f = path.join(src, path.basename(a.legacyPath));
   if (!fs.existsSync(f)) { missing++; continue; }
   const to = path.join(out, a.legacyPath);
   fs.mkdirSync(path.dirname(to), { recursive: true }); fs.copyFileSync(f, to); n++;

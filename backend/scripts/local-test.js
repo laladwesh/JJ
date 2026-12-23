@@ -46,12 +46,13 @@ const byType = (t) => res.publications.filter((p) => p.type === t).length;
 Object.assign(counts, { projects: res.projects.length, journals: byType("JOURNAL"), conferences: byType("CONFERENCE"), chapters: byType("BOOK_CHAPTER") });
 console.log("public API:", JSON.stringify(counts));
 assert.deepEqual([counts.projects, counts.journals, counts.conferences, counts.chapters], [9, 29, 73, 1]);
-// Held-back files must never be reachable through the API.
+// Held-back and missing files (isPublic: false) must never be reachable through the API.
 const manifest = (await get("/api/files-manifest")).j;
-const asset = await M.Asset.find({ visibility: { $ne: "PUBLIC" } }).lean();
-assert.ok(asset.length > 0 && manifest.every((m) => !asset.some((a) => a.legacyPath === m.legacyPath)), "non-public asset in manifest");
-const everything = JSON.stringify([res, (await get("/api/news")).j, (await get("/api/team")).j]);
-assert.ok(asset.every((a) => !everything.includes(`/files/${a.legacyPath}`)), "held-back file path leaked into the API");
+const hidden = await M.Asset.find({ isPublic: false }).lean();
+assert.ok(hidden.length > 0 && manifest.every((m) => !hidden.some((a) => a.url === m.url)), "non-public asset in manifest");
+const everything = JSON.stringify([res, (await get("/api/news")).j, (await get("/api/team")).j, (await get("/api/profile")).j]);
+assert.ok(hidden.every((a) => !everything.includes(a.url)), "held-back file link leaked into the API");
+assert.ok(manifest.length === (await M.Asset.countDocuments({ isPublic: true, url: /^\/files\// })), "manifest count");
 assert.equal((await get("/api/nope")).r.status, 404);
 // Token login + audit
 const bad = await fetch(base + "/api/auth/login", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email: "owner@localhost.test", password: "wrong" }) });

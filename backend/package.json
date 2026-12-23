@@ -3,14 +3,18 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "start": "node server.js",
     "dev": "node --env-file=.env --watch server.js",
     "seed": "node --env-file=.env seed.js",
     "seed:overwrite": "node --env-file=.env seed.js --overwrite",
     "make-owner": "node --env-file=.env scripts/make-owner.js",
-    "test:local": "node scripts/local-test.js"
+    "test:local": "node scripts/local-test.js",
+    "migrate:assets": "node --env-file=.env scripts/migrate-assets.js",
+    "test:migration": "node scripts/test-migration.js"
   },
   "dependencies": {
     "@adminjs/express": "^6.1.1",
