@@ -79,8 +79,8 @@ r.get("/events/:slug", wrap(async (req, res) => {
 r.get("/team", wrap(async (_req, res) => {
   const rows = await M.TeamMember.find({ published: true }).populate("photo").sort(byOrder).lean();
   res.json(rows.map((m) => ({ id: String(m._id), category: m.category, role: m.role, honorific: m.honorific, name: m.name, profileUrl: m.profileUrl,
-    // Photos only for the current team, and only if the asset itself is PUBLIC (held-back photos never leave the server).
-    photo: m.category === "CURRENT" ? filePath(m.photo) : null,
+    // A photo is sent only if the asset itself is PUBLIC + present (held-back photos, e.g. the ambiguous Amit.jpg, never leave the server).
+    photo: filePath(m.photo),
     designation: m.designation, joinedText: m.joinedText, periodText: m.periodText, startYear: m.startYear, endYear: m.endYear, researchTopic: m.researchTopic,
     thesisTitle: m.thesisTitle, thesisDateText: m.thesisDateText, coSupervisors: m.coSupervisors ?? [], background: m.background, currentAffiliation: m.currentAffiliation, firstJob: m.firstJob, honours: m.honours ?? [] })));
 }));

@@ -5,11 +5,12 @@ import { MongoMemoryServer } from "mongodb-memory-server";
 import mongoose from "mongoose";
 import assert from "node:assert/strict";
 
+const ORIGIN = (process.env.FRONTEND_ORIGIN ?? "http://localhost:3000").split(",")[0].trim();
 const keep = process.argv.includes("--keep");
 const mongod = await MongoMemoryServer.create();
 Object.assign(process.env, {
   MONGODB_URI: mongod.getUri("johnjose"), JWT_SECRET: "test-jwt-secret-" + Math.random(), SESSION_SECRET: "test-session-secret-" + Math.random() + "-xxxxxxxxxxxx",
-  FRONTEND_ORIGIN: process.env.FRONTEND_ORIGIN ?? "http://localhost:3000", ADMIN_EMAIL: "owner@localhost.test", ADMIN_PASSWORD: "Local-Test-Only-1", NODE_ENV: "development",
+  FRONTEND_ORIGIN: process.env.FRONTEND_ORIGIN ?? ORIGIN, ADMIN_EMAIL: "owner@localhost.test", ADMIN_PASSWORD: "Local-Test-Only-1", NODE_ENV: "development",
 });
 const { createApp } = await import("../server.js");
 const { seed } = await import("../seed.js");
@@ -29,9 +30,9 @@ const server = app.listen(Number(process.env.PORT ?? 4000));
 const base = `http://localhost:${server.address().port}`;
 const get = async (p, h = {}) => { const r = await fetch(base + p, { headers: h }); return { r, j: r.headers.get("content-type")?.includes("json") ? await r.json() : null }; };
 
-const prof = await get("/api/profile", { Origin: "http://localhost:3000" });
+const prof = await get("/api/profile", { Origin: ORIGIN });
 assert.equal(prof.r.status, 200);
-assert.equal(prof.r.headers.get("access-control-allow-origin"), "http://localhost:3000");
+assert.equal(prof.r.headers.get("access-control-allow-origin"), ORIGIN);
 assert.ok(!JSON.stringify(prof.j).includes("@"), "raw e-mail leaked");
 const evil = await get("/api/profile", { Origin: "http://evil.example" });
 assert.equal(evil.r.headers.get("access-control-allow-origin"), null, "CORS open to other origins");

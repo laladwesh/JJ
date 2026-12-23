@@ -4,7 +4,7 @@
 //   - out/<old>.html       tiny meta-refresh pages for old .html URLs (work on any static host)
 import fs from "node:fs"; import path from "node:path";
 for (const f of [".env", ".env.local", ".env.production"]) { try { process.loadEnvFile(f); } catch { /* optional */ } }
-const root = process.cwd(), out = path.join(root, "out");
+const root = process.cwd(), out = path.join(root, process.env.BUILD_DIR || "out");
 const base = (process.env.NEXT_PUBLIC_BASE_PATH ?? "").replace(/\/$/, "");
 if (!fs.existsSync(out)) throw new Error("out/ not found — run next build first");
 const map = JSON.parse(fs.readFileSync(path.join(root, "data", "redirects.json"), "utf8"));

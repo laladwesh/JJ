@@ -50,10 +50,11 @@ otherwise only the events in `data/events.json` get a page.
 | Variable | Purpose |
 |---|---|
 | `MONGODB_URI` | Atlas M0 connection string |
-| `FRONTEND_ORIGIN` | The only origin(s) allowed to call the API from a browser, e.g. `https://www.iitg.ac.in` (comma-separate several) |
+| `FRONTEND_ORIGIN` | The only origin(s) allowed to call the API from a browser, `https://www.iitg.ac.in` in production (comma-separate several; add `http://localhost:3000` only for local work) |
 | `JWT_SECRET` | Signs API login tokens (long random string) |
 | `SESSION_SECRET` | Signs the admin-panel session (long random string) |
 | `ADMIN_EMAIL`, `ADMIN_PASSWORD` | First OWNER, created by the seed only if no owner exists |
+| `NODE_ENV` | `production` on Render |
 | `PORT` | Set by Render |
 | `KEEPALIVE_URL` | Optional, this service's public URL (self-ping, see Maintenance) |
 
@@ -89,7 +90,7 @@ Old PDF/image URLs redirect to `/files/...`; that works only if the new site is 
 
 * E-mail is stored plain, but the API only ever sends `name [at] host [dot] tld`; phone numbers inside event text are replaced by "[number withheld]".
 * API responses contain only `PUBLIC` + present files. Held-back and missing files have no path at all.
-* Student photos are shown for the current team only, and only when the photo file is `PUBLIC`.
+* Student and alumni photos are shown with the owner's consent (see `reports/consent.md`), and only when the photo file itself is `PUBLIC`. Held-back photos never leave the server.
 
 ## Scrape pipeline (kept for provenance)
 

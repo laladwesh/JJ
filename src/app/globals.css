@@ -124,6 +124,8 @@ td .sub { display: block; color: var(--muted); font-size: 0.9rem; }
 .year { font-family: var(--sans); font-size: 0.85rem; letter-spacing: 0.1em; color: var(--muted); font-weight: 600; margin: 1.5rem 0 0.2rem; font-variant-numeric: tabular-nums; }
 
 /* Students */
+.who img { float: left; width: 2.5rem; height: 3.1rem; object-fit: cover; border: 1px solid var(--rule); margin-right: 0.7rem; }
+.who span { display: block; overflow: hidden; }
 .people { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; }
 .people > li { display: grid; grid-template-columns: 4.5rem 1fr; gap: 1.1rem; padding: 1rem 0; border-top: 1px solid var(--rule); }
 .people > li:last-child { border-bottom: 1px solid var(--rule); }

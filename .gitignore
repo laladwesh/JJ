@@ -11,3 +11,4 @@ public/files
 *.log
 .adminjs
 tsconfig.tsbuildinfo
+.verify-build

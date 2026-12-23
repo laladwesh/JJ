@@ -43,7 +43,7 @@ export default function StudentsView() {
                     <thead><tr><th scope="col">Name</th><th scope="col">Period</th><th scope="col">{cat === "BTECH_ALUMNI" ? "Project" : "Thesis or topic"}</th><th scope="col">Afterwards</th></tr></thead>
                     <tbody>{list.map((m) => (
                       <tr key={m.id}>
-                        <td>{m.profileUrl ? <a href={m.profileUrl} {...ext}>{nm(m)}</a> : nm(m)}{m.honours.map((h, i) => <span key={i} className="sub">{h}</span>)}</td>
+                        <td className="who">{m.photo && <img src={href(m.photo)} alt={`Photograph of ${nm(m)}`} width={40} height={50} loading="lazy" />}<span>{m.profileUrl ? <a href={m.profileUrl} {...ext}>{nm(m)}</a> : nm(m)}</span>{m.honours.map((h, i) => <span key={i} className="sub">{h}</span>)}</td>
                         <td>{m.periodText ?? ""}</td>
                         <td>{m.thesisTitle ?? m.researchTopic ?? ""}{m.coSupervisors.length > 0 && <span className="sub">With {m.coSupervisors.map((c) => c.name).join(", ")}</span>}</td>
                         <td>{m.currentAffiliation ?? ""}{m.firstJob && <span className="sub">First job: {m.firstJob}</span>}</td>

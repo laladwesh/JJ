@@ -1,7 +1,7 @@
 // Tiny static server for checking out/ locally (honours NEXT_PUBLIC_BASE_PATH):  npm run serve
 import http from "node:http"; import fs from "node:fs"; import path from "node:path";
 for (const f of [".env", ".env.local", ".env.production"]) { try { process.loadEnvFile(f); } catch { /* optional */ } }
-const out = path.join(process.cwd(), "out"), base = (process.env.NEXT_PUBLIC_BASE_PATH ?? "").replace(/\/$/, ""), port = Number(process.env.PORT ?? 3000);
+const out = path.join(process.cwd(), process.env.BUILD_DIR || "out"), base = (process.env.NEXT_PUBLIC_BASE_PATH ?? "").replace(/\/$/, ""), port = Number(process.env.PORT ?? 3000);
 const types = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".woff2": "font/woff2", ".pdf": "application/pdf", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".gif": "image/gif", ".txt": "text/plain", ".ico": "image/x-icon" };
 http.createServer((req, res) => {
   let p = decodeURIComponent(new URL(req.url, "http://x").pathname);
