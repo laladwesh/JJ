@@ -1,30 +1,37 @@
-import fs from "node:fs";
-import path from "node:path";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import EventView from "@/views/EventView";
+import JsonLd from "@/components/JsonLd";
+import { allEvents } from "@/lib/seo-data";
+import { pageMeta, pageTitle, fit, clip, eventTitlePart, breadcrumb, HOME_CRUMB } from "@/lib/seo";
+import { eventLd } from "@/lib/event-ld";
 
-export const dynamicParams = false; // static export: only slugs known at build time get a page
+export const dynamicParams = false; // static export: only events known at build time get a page
 
-/** Slugs come from the live API when reachable (so new events get pages), merged with the seeded data/events.json. */
-export async function generateStaticParams() {
-  const slugs = new Set<string>();
-  try {
-    const f = path.join(process.cwd(), "data", "events.json");
-    for (const e of JSON.parse(fs.readFileSync(f, "utf8"))) slugs.add(e.slug);
-  } catch { /* data/ not present */ }
-  const api = (process.env.NEXT_PUBLIC_API_URL ?? "").replace(/\/$/, "");
-  if (api) {
-    try {
-      const rows = await (await fetch(`${api}/api/events`, { signal: AbortSignal.timeout(8000) })).json();
-      for (const e of rows) slugs.add(e.slug);
-    } catch { console.warn("generateStaticParams: API not reachable, using data/events.json only"); }
-  }
-  return [...slugs].map((slug) => ({ slug }));
+export async function generateStaticParams() { return (await allEvents()).map((e) => ({ slug: e.slug })); }
+
+type P = { params: Promise<{ slug: string }> };
+const find = async (p: P["params"]) => { const slug = (await p).slug; return (await allEvents()).find((e) => e.slug === slug); };
+
+export async function generateMetadata({ params }: P): Promise<Metadata> {
+  const e = await find(params);
+  if (!e) return { robots: { index: false } };
+  const when = e.dateText ? ` (${e.dateText})` : "";
+  return pageMeta({
+    title: pageTitle(eventTitlePart(e.title, e.year)),
+    description: fit(`${clip(e.title, 90)}${when}${e.sponsor ? `, supported by ${e.sponsor}` : ""}. Archive page of a past event coordinated by John Jose at IIT Guwahati.`,
+      ["Details, programme and resources are kept here for reference.", "Contact details on the page may no longer be valid."]),
+    path: `/events/${e.slug}/`, type: "article", published: e.startDate,
+  });
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
-  await params;
-  return { title: "Event archive" };
-}
-export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
-  return <EventView slug={(await params).slug} />;
+export default async function Page({ params }: P) {
+  const e = await find(params);
+  if (!e) notFound();
+  return (
+    <>
+      <JsonLd graph={[breadcrumb([HOME_CRUMB, ["Events", "/events/"], [clip(e.title, 70), `/events/${e.slug}/`]]), eventLd(e)]} />
+      <EventView slug={e.slug} initialTitle={e.title} />
+    </>
+  );
 }

@@ -86,6 +86,15 @@ Every create, update, delete and login is recorded in the **AuditLog** (OWNER ca
 `npm run build` turns it into `out/.htaccess` (301 rules, if the college server honours `.htaccess`) and small redirect pages for the old `.html` URLs.
 Old PDF/image URLs redirect to `/files/...`; that works only if the new site is served from the same `/johnjose/` folder.
 
+## SEO
+
+Search metadata is generated at build time from `data/*.json` (so it reflects the seeded content; rebuild after big content changes):
+unique title and description per page, canonical, Open Graph and Twitter tags, JSON-LD, `sitemap.xml`, `robots.txt` and `manifest.webmanifest`.
+Three build variables control it (see `.env.example`): `NEXT_PUBLIC_SITE_URL` (all absolute URLs; the base path is not added twice if it is already in the value),
+`NEXT_PUBLIC_BASE_PATH`, and `NEXT_PUBLIC_ROBOTS` — **`noindex` (default) keeps search engines out; set `index` for production**.
+`npm run build && node scripts/seo-check.mjs out <site root>` verifies titles, descriptions, canonicals, JSON-LD and that no contact detail or held-back file name leaks into metadata.
+`robots.txt` is only honoured at a host's root, so on `www.iitg.ac.in/johnjose/` the per-page `robots` meta tag is what applies.
+
 ## Privacy
 
 * E-mail is stored plain, but the API only ever sends `name [at] host [dot] tld`; phone numbers inside event text are replaced by "[number withheld]".

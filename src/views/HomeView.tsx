@@ -16,16 +16,17 @@ export default function HomeView() {
   const prof = useApi<Profile>("/profile");
   const news = useApi<News>("/news");
   return (
+    <>
+    <p className="kicker">Professor</p>
+    <h1>John Jose</h1>
     <Async r={prof}>{({ profile: p, researchAreas, externalProfiles, education, experience }) => {
       const summary = p.intro.split(/(?<=\.)\s+/).slice(0, 2).join(" ");
       return (
         <>
           <div className={`masthead ${p.portrait ? "has-portrait" : ""}`}>
             <div>
-              <p className="kicker">Professor</p>
-              <h1>John Jose</h1>
               <p className="affil"><span>{p.title}, {p.department}</span><span>{p.institute}</span><span>{p.address}</span></p>
-              <div className="contact"><dl>
+              <div className="contact" id="contact"><dl>
                 <dt>Office</dt><dd>{p.office}</dd>
                 <dt>Telephone</dt><dd>{p.phone}</dd>
                 <dt>Email</dt><dd>{p.emailMasked}</dd>
@@ -75,5 +76,6 @@ export default function HomeView() {
         </>
       );
     }}</Async>
+    </>
   );
 }

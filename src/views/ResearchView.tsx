@@ -65,8 +65,8 @@ export default function ResearchView() {
                             <p className="meta">{p.authors}</p>
                             <p className="meta">{p.venue}</p>
                             <p className="acts">
-                              {p.doiUrl && <a href={p.doiUrl} {...ext}>{p.doi ? `DOI ${p.doi}` : "Publisher page"}</a>}
-                              {p.pdf ? <a href={href(p.pdf)}>PDF</a> : p.pdfUnavailable ? <span className="muted">PDF unavailable</span> : null}
+                              {p.doiUrl && <a href={p.doiUrl} {...ext} aria-label={`${p.doi ? `DOI ${p.doi}` : "Publisher page"}: ${p.title}`}>{p.doi ? `DOI ${p.doi}` : "Publisher page"}</a>}
+                              {p.pdf ? <a href={href(p.pdf)} aria-label={`PDF: ${p.title}`}>PDF</a> : p.pdfUnavailable ? <span className="muted">PDF unavailable</span> : null}
                             </p>
                           </div>
                         </li>

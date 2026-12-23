@@ -1,6 +1,16 @@
 import React from "react";
 import { href, isExternal } from "./api";
 
+/** "Click here" / "here" / a bare URL is not descriptive: label it from the target (file name or host). */
+function linkLabel(text: string, url: string): string {
+  if (!/^(click here|here|link|more|read more|https?:\/\/\S+)[.!:]*$/i.test(text.trim())) return text;
+  try {
+    const u = new URL(url, "http://x");
+    const file = decodeURIComponent(u.pathname.split("/").filter(Boolean).pop() ?? "").replace(/\.[A-Za-z0-9]{2,5}$/, "").replace(/[_-]+/g, " ").trim();
+    return file ? `Open: ${file}` : `Open: ${u.hostname === "x" ? "details" : u.hostname.replace(/^www\./, "")}`;
+  } catch { return "Open the linked page"; }
+}
+
 /** Tiny, safe Markdown subset (paragraphs, "- " bullets, tables, [text](url), ![alt](img), **bold**). Output is escaped React nodes.
  *  E-mail addresses and phone numbers are already masked by the API. */
 function inline(text: string, key: string): React.ReactNode[] {
@@ -12,7 +22,7 @@ function inline(text: string, key: string): React.ReactNode[] {
     if (m[2] !== undefined) out.push(<img key={`${key}${i++}`} src={href(m[2])} alt={m[1] || "Illustration from the event page"} loading="lazy" />);
     else if (m[4] !== undefined) {
       const ext = isExternal(m[4]);
-      out.push(<a key={`${key}${i++}`} href={href(m[4])} {...(ext ? { target: "_blank", rel: "noopener noreferrer" } : {})}>{m[3]}</a>);
+      out.push(<a key={`${key}${i++}`} href={href(m[4])} {...(ext ? { target: "_blank", rel: "noopener noreferrer" } : {})}>{linkLabel(m[3], m[4])}</a>);
     } else out.push(<strong key={`${key}${i++}`}>{m[5]}</strong>);
     last = m.index + m[0].length;
   }

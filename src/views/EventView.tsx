@@ -7,10 +7,10 @@ import { Markdown } from "@/lib/markdown";
 
 type Ev = { slug: string; title: string; kind: string; sponsor: string | null; year: number; dateText: string; mode: string | null; links: { label: string; url: string }[]; sections: { heading: string; body: string }[] };
 
-export default function EventView({ slug }: { slug: string }) {
+export default function EventView({ slug, initialTitle }: { slug: string; initialTitle?: string }) {
   const r = useApi<Ev>(`/events/${encodeURIComponent(slug)}`);
   return (
-    <Async r={r}>{(e) => (
+    <Async r={r} title={initialTitle}>{(e) => (
       <article>
         <p className="crumb"><Link href="/events/">All events</Link></p>
         <h1 className="page-title">{e.title}</h1>
