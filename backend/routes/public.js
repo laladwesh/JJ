@@ -11,8 +11,8 @@ const r = Router();
 r.use((_req, res, next) => { res.set("Cache-Control", "public, max-age=300, stale-while-revalidate=600"); next(); });
 const wrap = (fn) => (req, res, next) => fn(req, res).catch(next);
 const day = (d) => (d ? new Date(d).toISOString().slice(0, 10) : null);
-/** Only a PUBLIC, PRESENT asset has a public path. Held-back files (REVIEW/ARCHIVE) never do. */
-const filePath = (a) => (a && a.visibility === "PUBLIC" && a.status === "PRESENT" ? `/files/${a.legacyPath}` : null);
+/** Only a public asset has a link. Held-back and missing files (isPublic: false) never do. */
+const filePath = (a) => (a && a.isPublic ? a.url : null);
 const byOrder = { order: 1 };
 
 r.get("/health", (_req, res) => { res.set("Cache-Control", "no-store"); res.json({ ok: true }); });
@@ -85,10 +85,10 @@ r.get("/team", wrap(async (_req, res) => {
     thesisTitle: m.thesisTitle, thesisDateText: m.thesisDateText, coSupervisors: m.coSupervisors ?? [], background: m.background, currentAffiliation: m.currentAffiliation, firstJob: m.firstJob, honours: m.honours ?? [] })));
 }));
 
-/** Files the static build must copy into out/files (PUBLIC + PRESENT only). */
+/** Local files the static build must copy into out/files (public assets under /files/ only). */
 r.get("/files-manifest", wrap(async (_req, res) => {
-  const rows = await M.Asset.find({ visibility: "PUBLIC", status: "PRESENT" }).select("legacyPath fileName").lean();
-  res.json(rows.map((a) => ({ legacyPath: a.legacyPath, fileName: a.fileName })));
+  const rows = await M.Asset.find({ isPublic: true, url: /^\/files\// }).select("url").lean();
+  res.json(rows.map((a) => ({ url: a.url })));
 }));
 
 /** Old /johnjose/... URL -> new route or /files/ path. Kept as data for the college server or the static site. */

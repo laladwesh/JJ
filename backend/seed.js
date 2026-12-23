@@ -9,6 +9,7 @@ import bcrypt from "bcryptjs";
 import mongoose from "mongoose";
 import { connect } from "./lib/db.js";
 import * as M from "./models/index.js";
+import { mapAsset } from "./lib/asset-map.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.DATA_DIR ?? path.join(here, "..", "data");
@@ -19,6 +20,13 @@ if (process.env.NODE_ENV === "production" && overwrite && !process.argv.includes
 const J = (f) => JSON.parse(fs.readFileSync(path.join(DATA, f), "utf8"));
 const d = (s) => (s ? new Date(s + "T00:00:00Z") : null);
 const created = {}, updated = {};
+/** Like put(), but the natural key is a filter (assets are keyed by their url). */
+async function putBy(Model, filter, data) {
+  const ex = await Model.findOne(filter);
+  if (!ex) { bump(created, Model.modelName); return Model.create(data); }
+  if (overwrite) { bump(updated, Model.modelName); ex.set(data); await ex.save(); }
+  return ex;
+}
 const bump = (o, k) => { o[k] = (o[k] ?? 0) + 1; };
 
 /** Find by seedKey; create when missing; reset only with --overwrite. */
@@ -40,11 +48,8 @@ export async function seed() {
 
   const assetId = new Map();
   for (const a of J("assets.json")) {
-    const r = await put(M.Asset, a.seedKey, {
-      legacyPath: a.legacyPath, fileName: a.fileName, ext: a.ext, group: a.group, visibility: a.visibility,
-      reviewReason: a.reviewReason, status: a.status, ambiguousFile: a.ambiguousFile, bytes: a.bytes, sha256: a.sha256,
-      duplicateOf: a.duplicateOf, publicPath: a.publicPath, linkedFrom: a.linkedFrom,
-    });
+    const data = mapAsset(a); // old scrape record -> simplified Asset (see lib/asset-map.js)
+    const r = await putBy(M.Asset, { url: data.url }, data);
     assetId.set(a.seedKey, r._id);
   }
 

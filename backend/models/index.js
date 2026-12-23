@@ -18,8 +18,8 @@ export const ENUMS = {
   Term: ["SPRING", "AUTUMN", "OTHER"],
   TeamCategory: ["CURRENT", "PDF_ALUMNI", "PHD_ALUMNI", "MTECH_ALUMNI", "BTECH_ALUMNI"],
   TeamRole: ["POSTDOC", "PHD", "MTECH", "BTECH"],
-  AssetVisibility: ["PUBLIC", "REVIEW", "ARCHIVE", "IGNORED"],
-  AssetStatus: ["PRESENT", "MISSING"],
+  AssetKind: ["pdf", "image", "other"],
+  AssetGroup: ["publications", "events", "people", "site", "other"],
 };
 
 const seedKey = { type: String, unique: true, sparse: true };
@@ -48,21 +48,14 @@ export const AuditLog = def("AuditLog", {
 }, { timestamps: false });
 AuditLog.schema.index({ resource: 1, recordId: 1 });
 
+/** A link to a file (or any URL) the site can show. Held-back files are simply isPublic: false. */
 export const Asset = def("Asset", {
-  seedKey,
-  legacyPath: { type: String, required: true, unique: true },
-  fileName: { type: String, required: true },
-  ext: String,
-  group: String,
-  visibility: en("AssetVisibility", { required: true }),
-  reviewReason: String,
-  status: en("AssetStatus", { required: true }),
-  ambiguousFile: { type: Boolean, default: false },
-  bytes: Number,
-  sha256: String,
-  duplicateOf: String,
-  publicPath: String,
-  linkedFrom: [Schema.Types.Mixed],
+  title: { type: String, required: true, trim: true }, // e.g. "Short CV 2025"
+  url: { type: String, required: true, unique: true, trim: true }, // the public link: "/files/..." on this site, or a full https:// URL
+  kind: en("AssetKind", { required: true }),
+  group: en("AssetGroup", { default: "other" }),
+  isPublic: { type: Boolean, default: true },
+  note: String,
 });
 
 /** Single document (seedKey "profile"). */
