@@ -66,7 +66,7 @@ export async function buildAdmin(sessionOptions) {
 
   const admin = new AdminJS({
     rootPath: "/admin",
-    branding: { companyName: "John Jose · site admin", withMadeWithLove: false },
+    branding: { companyName: "John Jose | site admin", withMadeWithLove: false },
     defaultTheme: light.id, availableThemes: [light],
     resources: [
       content("SiteProfile", { properties: { intro: longText }, actions: { new: { isAccessible: false }, delete: { isAccessible: false }, bulkDelete: { isAccessible: false } } }),

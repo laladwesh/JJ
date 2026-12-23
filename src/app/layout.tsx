@@ -8,7 +8,7 @@ const serif = Newsreader({ subsets: ["latin"], variable: "--font-serif", display
 const sans = Source_Sans_3({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
 
 export const metadata: Metadata = {
-  title: { default: "John Jose · IIT Guwahati", template: "%s · John Jose" },
+  title: { default: "John Jose | IIT Guwahati", template: "%s | John Jose" },
   description: "Professor John Jose, Department of Computer Science and Engineering, IIT Guwahati. Multicore architecture, publications, courses and the MARS Lab.",
 };
 

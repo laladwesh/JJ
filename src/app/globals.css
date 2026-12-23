@@ -146,3 +146,6 @@ td .sub { display: block; color: var(--muted); font-size: 0.9rem; }
 .crumb { font-size: 0.92rem; margin-bottom: 1.2rem; }
 .status-msg { color: var(--muted); padding: 1rem 0; }
 .error { border-left: 3px solid var(--accent); padding-left: 1rem; }
+
+/* Content arrives after a fetch: reserve the space so the footer does not jump (layout-shift score). */
+.status-msg[role="status"] { min-height: 100vh; }
