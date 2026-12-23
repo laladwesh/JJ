@@ -43,8 +43,17 @@ img { max-width: 100%; height: auto; }
 
 main { flex: 1; padding: 2.5rem 0 4rem; outline: none; }
 @media (prefers-reduced-motion: no-preference) { main { animation: fade 0.25s ease-out; } @keyframes fade { from { opacity: 0; } to { opacity: 1; } } }
-.site-footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.88rem; padding: 1.2rem 0 2rem; }
-.site-footer p { margin: 0 0 0.3rem; }
+.site-footer { border-top: 2px solid var(--ink); margin-top: 2rem; padding: 2.2rem 0 2.4rem; font-size: 0.93rem; position: relative; }
+.site-footer::before { content: ""; position: absolute; left: max(1.25rem, calc((100% - 62rem) / 2 + 1.25rem)); top: -2px; width: 5.5rem; height: 2px; background: var(--accent); }
+.foot-grid { display: grid; gap: 1.8rem 3rem; }
+@media (min-width: 46rem) { .foot-grid { grid-template-columns: 1.6fr 1fr 1fr; } }
+.site-footer p { margin: 0 0 0.4rem; }
+.foot-name { font-family: var(--serif); font-size: 1.35rem; color: var(--ink); }
+.foot-head { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.6rem !important; }
+.site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; }
+.site-footer a { color: var(--ink); text-decoration-color: var(--rule); }
+.site-footer a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+.foot-note { margin-top: 2rem !important; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: 0.85rem; }
 
 .page-title { margin-bottom: 0.4rem; }
 .lede { color: var(--muted); max-width: var(--measure); margin-bottom: 2rem; }
@@ -149,3 +158,10 @@ td .sub { display: block; color: var(--muted); font-size: 0.9rem; }
 
 /* Content arrives after a fetch: reserve the space so the footer does not jump (layout-shift score). */
 .status-msg[role="status"] { min-height: 100vh; }
+
+/* Home: mesh diagram beside the research summary */
+.research-row { display: grid; gap: 2rem; align-items: start; }
+@media (min-width: 52rem) { .research-row { grid-template-columns: 1fr 15rem; } }
+.mesh { margin: 0; color: var(--ink); }
+.mesh svg { display: block; width: 100%; height: auto; max-width: 15rem; }
+.mesh figcaption { font-size: 0.82rem; color: var(--muted); margin-top: 0.6rem; max-width: 15rem; line-height: 1.4; }

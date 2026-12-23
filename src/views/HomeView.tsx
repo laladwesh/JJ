@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useApi } from "@/lib/useApi";
 import { href } from "@/lib/api";
 import { Async } from "@/components/Shell";
+import MeshDiagram from "@/components/MeshDiagram";
 
 type Profile = { profile: { name: string; title: string; department: string; institute: string; address: string; office: string; phone: string; emailMasked: string; intro: string; labName: string; labUrl: string; portrait: string | null };
   researchAreas: { title: string }[]; externalProfiles: { label: string; url: string }[];
@@ -40,8 +41,13 @@ export default function HomeView() {
 
           <section aria-labelledby="research">
             <h2 id="research">Research</h2>
-            <p className="prose">{summary} The group, the <a href={p.labUrl} {...ext}>{p.labName}</a>, works on:</p>
-            <ol className="areas">{researchAreas.map((a) => <li key={a.title}><span>{a.title}</span></li>)}</ol>
+            <div className="research-row">
+              <div>
+                <p className="prose">{summary} The group, the <a href={p.labUrl} {...ext}>{p.labName}</a>, works on:</p>
+                <ol className="areas">{researchAreas.map((a) => <li key={a.title}><span>{a.title}</span></li>)}</ol>
+              </div>
+              <MeshDiagram />
+            </div>
             <p className="more"><Link href="/research/">Projects and publications</Link></p>
           </section>
 
