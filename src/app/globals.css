@@ -139,6 +139,7 @@ td .sub { display: block; color: var(--muted); font-size: 0.9rem; }
 .people > li { display: grid; grid-template-columns: 4.5rem 1fr; gap: 1.1rem; padding: 1rem 0; border-top: 1px solid var(--rule); }
 .people > li:last-child { border-bottom: 1px solid var(--rule); }
 .people.no-photo > li { grid-template-columns: 1fr; }
+.people > li:not(:has(> img)) { grid-template-columns: 1fr; }
 .people img { width: 4.5rem; height: 5.6rem; object-fit: cover; border: 1px solid var(--rule); display: block; }
 .people h3 { font-size: 1.15rem; }
 .people p { margin: 0.15rem 0 0; font-size: 0.95rem; }
