@@ -1,0 +1,31 @@
+{
+  "name": "johnjose-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/postbuild.mjs",
+    "serve": "node scripts/serve-out.mjs",
+    "assets:sync": "node scripts/sync-assets.mjs",
+    "parse": "tsx scripts/parse/run.ts",
+    "inventory": "tsx scripts/rebuild-inventory.ts",
+    "typecheck": "tsc --noEmit",
+    "backend": "npm --prefix backend start",
+    "backend:seed": "npm --prefix backend run seed"
+  },
+  "dependencies": {
+    "next": "^15.5.31",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "cheerio": "^1.2.0",
+    "tsx": "^4.23.16",
+    "typescript": "5.9"
+  }
+}

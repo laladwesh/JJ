@@ -1,0 +1,368 @@
+[
+  {
+    "seedKey": "project-P9",
+    "code": "P9",
+    "title": "Information Security Education and Awareness [Phase III]",
+    "url": "https://isea.gov.in/",
+    "subtitle": "An consortium mode project initiative with 50 institutions, 10 Leads and 40 Co-Leads",
+    "agency": "Ministry of Electronics and IT, Govt of India",
+    "durationText": "June 2024 - March 2029",
+    "startDate": "2024-06-01",
+    "endDate": "2029-03-01",
+    "fundingText": "Rs. 3300 lakhs",
+    "fundingLakhs": 3300,
+    "statusRaw": "ongoing",
+    "status": "ONGOING",
+    "statusNote": null,
+    "johnJoseRole": "Co-Principal Investigator",
+    "people": [
+      {
+        "role": "Co-Principal Investigator",
+        "text": "Dr. John Jose",
+        "links": [
+          {
+            "name": "Dr. John Jose",
+            "url": "http://www.iitg.ac.in/johnjose/"
+          }
+        ]
+      },
+      {
+        "role": "Principal Investigator",
+        "text": "Dr. T. Venkatesh , IIT Guwahati",
+        "links": [
+          {
+            "name": "Dr. T. Venkatesh",
+            "url": "https://www.iitg.ac.in/t.venkat/"
+          }
+        ]
+      }
+    ],
+    "sourceOrder": 1
+  },
+  {
+    "seedKey": "project-P8",
+    "code": "P8",
+    "title": "Design and Development of AI/ML Co-Processor and Post Quantum Cryptography Co-Processor",
+    "url": null,
+    "subtitle": "An initiative towards Electronics System Design and Manufacturing in North-East Region",
+    "agency": "Ministry of Electronics and IT, Govt of India",
+    "durationText": "April 2023 - April 2026",
+    "startDate": "2023-04-01",
+    "endDate": "2026-04-01",
+    "fundingText": "Rs. 1999 lakhs",
+    "fundingLakhs": 1999,
+    "statusRaw": "ongoing",
+    "status": "ONGOING",
+    "statusNote": "Marked [ongoing] but the stated end date (April 2026) has passed; owner to confirm.",
+    "johnJoseRole": "Co-Principal Investigator",
+    "people": [
+      {
+        "role": "Co-Principal Investigator",
+        "text": "Dr. John Jose",
+        "links": [
+          {
+            "name": "Dr. John Jose",
+            "url": "http://www.iitg.ac.in/johnjose/"
+          }
+        ]
+      },
+      {
+        "role": "Principal Investigator",
+        "text": "Dr. Gaurav Trivedi, IIT Guwahati",
+        "links": [
+          {
+            "name": "Dr. Gaurav Trivedi",
+            "url": "https://www.iitg.ac.in/trivedi/"
+          }
+        ]
+      }
+    ],
+    "sourceOrder": 2
+  },
+  {
+    "seedKey": "project-P7",
+    "code": "P7",
+    "title": "High Secure IoT WiFi Connectivity Module with High Secure Open 802.11 SoftMAC",
+    "url": null,
+    "subtitle": null,
+    "agency": "TIH for IoT and IoE, IIT Bombay",
+    "durationText": "March 2023 - March 2024",
+    "startDate": "2023-03-01",
+    "endDate": "2024-03-01",
+    "fundingText": "Rs. 49.99 lakhs",
+    "fundingLakhs": 49.99,
+    "statusRaw": "completed",
+    "status": "COMPLETED",
+    "statusNote": null,
+    "johnJoseRole": "Collaborator",
+    "people": [
+      {
+        "role": "Collaborator",
+        "text": "Dr. John Jose",
+        "links": [
+          {
+            "name": "Dr. John Jose",
+            "url": "http://www.iitg.ac.in/johnjose/"
+          }
+        ]
+      },
+      {
+        "role": "Project Leader",
+        "text": "Dr. Arun Ashok, Silizium Circuits Pvt. Ltd",
+        "links": [
+          {
+            "name": "Dr. Arun Ashok",
+            "url": "https://www.linkedin.com/in/arun-ashok/"
+          },
+          {
+            "name": "Silizium Circuits Pvt. Ltd.",
+            "url": "https://siliziumcircuits.com/"
+          }
+        ]
+      }
+    ],
+    "sourceOrder": 3
+  },
+  {
+    "seedKey": "project-P6",
+    "code": "P6",
+    "title": "Security Enhancement Techniques for Multi-core Processors",
+    "url": null,
+    "subtitle": null,
+    "agency": "TARE Scheme, SERB, Department of Science & Technology, Govt of India",
+    "durationText": "December 2022- December 2025",
+    "startDate": "2022-12-01",
+    "endDate": "2025-12-01",
+    "fundingText": "Rs. 18.30 lakhs",
+    "fundingLakhs": 18.3,
+    "statusRaw": "ongoing",
+    "status": "ONGOING",
+    "statusNote": "Marked [ongoing] but the stated end date (December 2025) has passed; owner to confirm.",
+    "johnJoseRole": "Mentor",
+    "people": [
+      {
+        "role": "Mentor",
+        "text": "Dr. John Jose",
+        "links": [
+          {
+            "name": "Dr. John Jose",
+            "url": "http://www.iitg.ac.in/johnjose/"
+          }
+        ]
+      },
+      {
+        "role": "Principal Investigator",
+        "text": "Prof. Manimeghalai R., PSGiTech, Coimbatore",
+        "links": [
+          {
+            "name": "Prof. Manimeghalai R.",
+            "url": "https://psgitech.irins.org/profile/223442"
+          },
+          {
+            "name": "PSGiTech, Coimbatore.",
+            "url": "http://www.psgitech.ac.in/"
+          }
+        ]
+      }
+    ],
+    "sourceOrder": 4
+  },
+  {
+    "seedKey": "project-P5",
+    "code": "P5",
+    "title": "Enhancing Security Features of On-Chip Networks in Modern Multicore Processors",
+    "url": null,
+    "subtitle": null,
+    "agency": "CRG Scheme, SERB, Department of Science & Technology, Govt of India",
+    "durationText": "February 2022- February 2025",
+    "startDate": "2022-02-01",
+    "endDate": "2025-02-01",
+    "fundingText": "Rs. 50.72 lakhs",
+    "fundingLakhs": 50.72,
+    "statusRaw": "ongoing",
+    "status": "ONGOING",
+    "statusNote": "Marked [ongoing] but the stated end date (February 2025) has passed; owner to confirm.",
+    "johnJoseRole": "Principal Investigator",
+    "people": [
+      {
+        "role": "Principal Investigator",
+        "text": "Dr. John Jose",
+        "links": [
+          {
+            "name": "Dr. John Jose",
+            "url": "http://www.iitg.ac.in/johnjose/"
+          }
+        ]
+      },
+      {
+        "role": "Co-Principal Investigator",
+        "text": "Prof. Sukumar Nandi",
+        "links": [
+          {
+            "name": "Prof. Sukumar Nandi",
+            "url": "https://www.iitg.ac.in/sukumar/"
+          }
+        ]
+      }
+    ],
+    "sourceOrder": 5
+  },
+  {
+    "seedKey": "project-P4",
+    "code": "P4",
+    "title": "Approximate Computing Techniques for Resource Constrained Edge Devices",
+    "url": null,
+    "subtitle": null,
+    "agency": "SPARC Scheme, Ministry of HRD, Govt of India",
+    "durationText": "March 2019- March 2023",
+    "startDate": "2019-03-01",
+    "endDate": "2023-03-01",
+    "fundingText": "Rs. 77.48 lakhs",
+    "fundingLakhs": 77.48,
+    "statusRaw": "completed",
+    "status": "COMPLETED",
+    "statusNote": null,
+    "johnJoseRole": "Indian Principal Investigator",
+    "people": [
+      {
+        "role": "Indian Principal Investigator",
+        "text": "Dr. John Jose",
+        "links": [
+          {
+            "name": "Dr. John Jose",
+            "url": "http://www.iitg.ac.in/johnjose/"
+          }
+        ]
+      },
+      {
+        "role": "Indian Co-Principal Investigator",
+        "text": "Dr. T. Venkatesh",
+        "links": [
+          {
+            "name": "Dr. T. Venkatesh",
+            "url": "https://www.iitg.ac.in/t.venkat/"
+          }
+        ]
+      },
+      {
+        "role": "Foreign Principal Investigator",
+        "text": "Dr. Alessandro Cilardo , University of Naples Federico II, Italy",
+        "links": [
+          {
+            "name": "Dr. Alessandro Cilardo",
+            "url": "http://www.cilardo.info/"
+          }
+        ]
+      },
+      {
+        "role": "Foreign Co-Principal Investigators",
+        "text": "Dr. Amit Kumar Singh , University of Essex, UK && Dr. Maurizio Palesi & Dr. Davide Patti , University of Catania, Italy",
+        "links": [
+          {
+            "name": "Dr. Amit Kumar Singh",
+            "url": "https://www.essex.ac.uk/people/singh42308/amit-singh"
+          },
+          {
+            "name": "Dr. Maurizio Palesi",
+            "url": "http://utenti.dieei.unict.it/users/mpalesi/"
+          },
+          {
+            "name": "Dr. Davide Patti",
+            "url": "https://sites.google.com/view/davidepatti/home"
+          }
+        ]
+      }
+    ],
+    "sourceOrder": 6
+  },
+  {
+    "seedKey": "project-P3",
+    "code": "P3",
+    "title": "Performance optimization in multicore processors by Network on Chip level prefetch support techniques",
+    "url": null,
+    "subtitle": null,
+    "agency": "Startup Top Up scheme, Research and Development Section, IIT Guwahati",
+    "durationText": "June 2018- June 2019",
+    "startDate": "2018-06-01",
+    "endDate": "2019-06-01",
+    "fundingText": "Rs. 10.00 lakhs",
+    "fundingLakhs": 10,
+    "statusRaw": "completed",
+    "status": "COMPLETED",
+    "statusNote": null,
+    "johnJoseRole": "Principal Investigator",
+    "people": [
+      {
+        "role": "Principal Investigator",
+        "text": "Dr. John Jose",
+        "links": [
+          {
+            "name": "Dr. John Jose",
+            "url": "http://www.iitg.ac.in/johnjose/"
+          }
+        ]
+      }
+    ],
+    "sourceOrder": 7
+  },
+  {
+    "seedKey": "project-P2",
+    "code": "P2",
+    "title": "Performance and energy optimization in many core processors using dynamic cooperation of cache memory, NoC and DRAM controllers",
+    "url": null,
+    "subtitle": null,
+    "agency": "ECR Scheme, SERB, Department of Science & Technology, Govt of India",
+    "durationText": "September 2016- September 2019",
+    "startDate": "2016-09-01",
+    "endDate": "2019-09-01",
+    "fundingText": "Rs. 19.70 lakhs",
+    "fundingLakhs": 19.7,
+    "statusRaw": "completed",
+    "status": "COMPLETED",
+    "statusNote": null,
+    "johnJoseRole": "Principal Investigator",
+    "people": [
+      {
+        "role": "Principal Investigator",
+        "text": "Dr. John Jose",
+        "links": [
+          {
+            "name": "Dr. John Jose",
+            "url": "http://www.iitg.ac.in/johnjose/"
+          }
+        ]
+      }
+    ],
+    "sourceOrder": 8
+  },
+  {
+    "seedKey": "project-P1",
+    "code": "P1",
+    "title": "Power Efficient Fault Tolerant Techniques for Deflection Routers in Large Mesh on-Chip Interconnection Networks",
+    "url": null,
+    "subtitle": null,
+    "agency": "SuG Scheme, Research and Development Section, IIT Guwahati",
+    "durationText": "February 2016- February 2018",
+    "startDate": "2016-02-01",
+    "endDate": "2018-02-01",
+    "fundingText": "Rs. 4.92 lakhs",
+    "fundingLakhs": 4.92,
+    "statusRaw": "completed",
+    "status": "COMPLETED",
+    "statusNote": null,
+    "johnJoseRole": "Principal Investigator",
+    "people": [
+      {
+        "role": "Principal Investigator",
+        "text": "Dr. John Jose",
+        "links": [
+          {
+            "name": "Dr. John Jose",
+            "url": "http://www.iitg.ac.in/johnjose/"
+          }
+        ]
+      }
+    ],
+    "sourceOrder": 9
+  }
+]

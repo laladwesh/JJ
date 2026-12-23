@@ -1,0 +1,6246 @@
+[
+  {
+    "seedKey": "asset-Brochures/digital_vlsi_fdp.pdf",
+    "legacyPath": "Brochures/digital_vlsi_fdp.pdf",
+    "fileName": "digital_vlsi_fdp.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 569715,
+    "sha256": "675ead2618734048e349e380ff45b7653e855850b8e6e18c3fc16ae167bf3b35",
+    "duplicateOf": null,
+    "publicPath": "/files/Brochures/digital_vlsi_fdp.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Brochures/digital_vlsi_fdp.pdf"
+    ],
+    "linkedFrom": [
+      "teaching.html"
+    ],
+    "linkTexts": [
+      "Brochure"
+    ]
+  },
+  {
+    "seedKey": "asset-Brochures/IEEE_CU.jfif",
+    "legacyPath": "Brochures/IEEE_CU.jfif",
+    "fileName": "IEEE_CU.jfif",
+    "ext": "jfif",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 95370,
+    "sha256": "bf23ce7a0cecb2d4565ebe5aff088ad457c7f342949ae4a9852885131d23a9fc",
+    "duplicateOf": null,
+    "publicPath": "/files/Brochures/IEEE_CU.jfif",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Brochures/IEEE_CU.jfif"
+    ],
+    "linkedFrom": [
+      "news.html"
+    ],
+    "linkTexts": [
+      "IEEE India Council Industrial Conclave"
+    ]
+  },
+  {
+    "seedKey": "asset-Brochures/ISEA_BITMeerut.pdf",
+    "legacyPath": "Brochures/ISEA_BITMeerut.pdf",
+    "fileName": "ISEA_BITMeerut.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 240398,
+    "sha256": "e813ab2d892ce7b91d7fa1f6dd3609ce2174132fef82bb52086388944f372cbb",
+    "duplicateOf": null,
+    "publicPath": "/files/Brochures/ISEA_BITMeerut.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Brochures/ISEA_BITMeerut.pdf"
+    ],
+    "linkedFrom": [
+      "news.html"
+    ],
+    "linkTexts": [
+      "BIT Meerut"
+    ]
+  },
+  {
+    "seedKey": "asset-Brochures/ISEA_CUSAT_May2022.pdf",
+    "legacyPath": "Brochures/ISEA_CUSAT_May2022.pdf",
+    "fileName": "ISEA_CUSAT_May2022.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 371864,
+    "sha256": "65528d96efd6d70c6effccc0957b4faf503d79ff78e3c49522301114271f7015",
+    "duplicateOf": null,
+    "publicPath": "/files/Brochures/ISEA_CUSAT_May2022.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Brochures/ISEA_CUSAT_May2022.pdf"
+    ],
+    "linkedFrom": [
+      "news.html"
+    ],
+    "linkTexts": [
+      "Cochin University"
+    ]
+  },
+  {
+    "seedKey": "asset-Brochures/ISEA_ISEA_JSSSTU.pdf",
+    "legacyPath": "Brochures/ISEA_ISEA_JSSSTU.pdf",
+    "fileName": "ISEA_ISEA_JSSSTU.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Brochures/ISEA_ISEA_JSSSTU.pdf"
+    ],
+    "linkedFrom": [
+      "news.html"
+    ],
+    "linkTexts": [
+      "JSSSTU Mysuru"
+    ]
+  },
+  {
+    "seedKey": "asset-Brochures/ISEA_JSSATEB.pdf",
+    "legacyPath": "Brochures/ISEA_JSSATEB.pdf",
+    "fileName": "ISEA_JSSATEB.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1393463,
+    "sha256": "ba6dfab4dc062503b5aff9ac3e574b400e1f72431dcffe875b3505b31c8ec8da",
+    "duplicateOf": null,
+    "publicPath": "/files/Brochures/ISEA_JSSATEB.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Brochures/ISEA_JSSATEB.pdf"
+    ],
+    "linkedFrom": [
+      "news.html"
+    ],
+    "linkTexts": [
+      "JSSATE Bengaluru"
+    ]
+  },
+  {
+    "seedKey": "asset-Brochures/ISEA-SRMIST.pdf",
+    "legacyPath": "Brochures/ISEA-SRMIST.pdf",
+    "fileName": "ISEA-SRMIST.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1153198,
+    "sha256": "cc1523046251040f87a12d0a79771bcf0f08bb85a4399bd3ef34e6343801e98b",
+    "duplicateOf": null,
+    "publicPath": "/files/Brochures/ISEA-SRMIST.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Brochures/ISEA-SRMIST.pdf"
+    ],
+    "linkedFrom": [
+      "news.html"
+    ],
+    "linkTexts": [
+      "SRMIST Ghaziabad"
+    ]
+  },
+  {
+    "seedKey": "asset-Brochures/John_shortprofile_2025.pdf",
+    "legacyPath": "Brochures/John_shortprofile_2025.pdf",
+    "fileName": "John_shortprofile_2025.pdf",
+    "ext": "pdf",
+    "group": "CV",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 75037,
+    "sha256": "8ebde9709b4841038de7928105fc0fd4247f487bedd9ace786a0ec036c8ea3a3",
+    "duplicateOf": null,
+    "publicPath": "/files/Brochures/John_shortprofile_2025.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Brochures/John_shortprofile_2025.pdf",
+      "https://www.iitg.ac.in/johnjose/Brochures/John_shortprofile_2025.pdf"
+    ],
+    "linkedFrom": [],
+    "linkTexts": [
+      "Short CV"
+    ]
+  },
+  {
+    "seedKey": "asset-Brochures/NoCArc22_CFP_Flyer.pdf",
+    "legacyPath": "Brochures/NoCArc22_CFP_Flyer.pdf",
+    "fileName": "NoCArc22_CFP_Flyer.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 381546,
+    "sha256": "a2b2996e804c256db3bc2874fa749b8b8133a386433756a70b12e00735eb1481",
+    "duplicateOf": null,
+    "publicPath": "/files/Brochures/NoCArc22_CFP_Flyer.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Brochures/NoCArc22_CFP_Flyer.pdf"
+    ],
+    "linkedFrom": [
+      "news.html"
+    ],
+    "linkTexts": [
+      "[NoCArc-2022]"
+    ]
+  },
+  {
+    "seedKey": "asset-GIAN/bus-timings-2010.pdf",
+    "legacyPath": "GIAN/bus-timings-2010.pdf",
+    "fileName": "bus-timings-2010.pdf",
+    "ext": "pdf",
+    "group": "LOGISTICS",
+    "visibility": "REVIEW",
+    "reviewReason": "Outdated (2010) campus bus timetable; administrative record",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 71787,
+    "sha256": "80c85b300fd2bffc6c9593fd7cfa9f6674e71ea42a0630f1d0b7aa94571a76f3",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/bus-timings-2010.pdf"
+    ],
+    "linkedFrom": [
+      "GIAN/gian2017.html"
+    ],
+    "linkTexts": [
+      "here."
+    ]
+  },
+  {
+    "seedKey": "asset-GIAN/GIAN_DD_Details.pdf",
+    "legacyPath": "GIAN/GIAN_DD_Details.pdf",
+    "fileName": "GIAN_DD_Details.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Participant list or marks: personal data of named individuals",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 47468,
+    "sha256": "01ff3cf4505d9b284e1584ce8e08317fcef141e43ff07ea766d301d84396c4e0",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/GIAN_DD_Details.pdf"
+    ],
+    "linkedFrom": [
+      "GIAN/gian2017.html"
+    ],
+    "linkTexts": [
+      "Final List of Participants"
+    ]
+  },
+  {
+    "seedKey": "asset-GIAN/GIAN_marklist.pdf",
+    "legacyPath": "GIAN/GIAN_marklist.pdf",
+    "fileName": "GIAN_marklist.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Participant list or marks: personal data of named individuals",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 203416,
+    "sha256": "23aeffa59d7a900b085bd0143fa34ce9a64566836a2a7c385b5bbdc915536077",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/GIAN_marklist.pdf"
+    ],
+    "linkedFrom": [
+      "GIAN/gian2017.html"
+    ],
+    "linkTexts": [
+      "Here."
+    ]
+  },
+  {
+    "seedKey": "asset-GIAN/gian_program.pdf",
+    "legacyPath": "GIAN/gian_program.pdf",
+    "fileName": "gian_program.pdf",
+    "ext": "pdf",
+    "group": "PROGRAMME",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 201658,
+    "sha256": "99bf83e925c42f2c8bb7a2f20b13d8185410583dad4da5b6e8722a7d82caa14c",
+    "duplicateOf": null,
+    "publicPath": "/files/GIAN/gian_program.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/gian_program.pdf"
+    ],
+    "linkedFrom": [
+      "GIAN/gian2017.html"
+    ],
+    "linkTexts": [
+      "Detailed Day-wise Course Schedule"
+    ]
+  },
+  {
+    "seedKey": "asset-GIAN/gian.jpg",
+    "legacyPath": "GIAN/gian.jpg",
+    "fileName": "gian.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 70939,
+    "sha256": "178a0837431388969f0031221ca1730748a848c7bd1b5bcceea43f74ee4a7a1a",
+    "duplicateOf": null,
+    "publicPath": "/files/GIAN/gian.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/gian.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/gian2017.html",
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/JohnJose_161006D01.pdf",
+    "legacyPath": "GIAN/JohnJose_161006D01.pdf",
+    "fileName": "JohnJose_161006D01.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 496751,
+    "sha256": "511241ce7a0a346d5f5b5b26d86b51b0f4a9f25a9c13e94bb48657a6071c7075",
+    "duplicateOf": null,
+    "publicPath": "/files/GIAN/JohnJose_161006D01.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/JohnJose_161006D01.pdf"
+    ],
+    "linkedFrom": [
+      "GIAN/gian2017.html"
+    ],
+    "linkTexts": [
+      "Brochure"
+    ]
+  },
+  {
+    "seedKey": "asset-GIAN/johnjose.jpg",
+    "legacyPath": "GIAN/johnjose.jpg",
+    "fileName": "johnjose.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 240033,
+    "sha256": "dc2475b86a0b4c30edc54a822af9e8e7aa45604baac6a4a1182c4a4a544dc569",
+    "duplicateOf": null,
+    "publicPath": "/files/GIAN/johnjose.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/johnjose.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/gian2017.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/acad.jpg",
+    "legacyPath": "GIAN/Leisure_images/acad.jpg",
+    "fileName": "acad.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 50065,
+    "sha256": "9a2829b1855b3736aed2b830641b56c032f03dc56ba900641f6ea98eae537def",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/acad.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/balaji-temple.jpg",
+    "legacyPath": "GIAN/Leisure_images/balaji-temple.jpg",
+    "fileName": "balaji-temple.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 23110,
+    "sha256": "b8b0fcf4cc949943c459968415d7f7cfecf33449f7288466dc23c042c3e3f22a",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/balaji-temple.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/barapani.jpg",
+    "legacyPath": "GIAN/Leisure_images/barapani.jpg",
+    "fileName": "barapani.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 21134,
+    "sha256": "1c7b9b947bbd84f4be46ce6542b113281bc0033b9ea0833f2d11ef430c3d32c0",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/barapani.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/brahmaputra1.jpg",
+    "legacyPath": "GIAN/Leisure_images/brahmaputra1.jpg",
+    "fileName": "brahmaputra1.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 6437,
+    "sha256": "d57f566f2161aab39f467dcbae9a6987383d0f24b0b948dab7af96a77692b8eb",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/brahmaputra1.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/campusNight.jpg",
+    "legacyPath": "GIAN/Leisure_images/campusNight.jpg",
+    "fileName": "campusNight.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 105959,
+    "sha256": "0a22d4ae35b6a39ee64cdb19f3e4f2e2b3ef08fb06c4582b1041836167763165",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/campusNight.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/cruise_Rajmahal.jpg",
+    "legacyPath": "GIAN/Leisure_images/cruise_Rajmahal.jpg",
+    "fileName": "cruise_Rajmahal.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 6361,
+    "sha256": "5d303523bed11f7d537ea9dc5cac17df8e5e7be3b684194ee1cb3f32c452fd06",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/cruise_Rajmahal.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/Dibru_Saikhuwa_National_Park.jpg",
+    "legacyPath": "GIAN/Leisure_images/Dibru_Saikhuwa_National_Park.jpg",
+    "fileName": "Dibru_Saikhuwa_National_Park.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 12497,
+    "sha256": "45923bd2700eee4a229aa93a67bbab3f9c4e77b32baaa2fece0f53591f96d559",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/Dibru_Saikhuwa_National_Park.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/iitggate.jpg",
+    "legacyPath": "GIAN/Leisure_images/iitggate.jpg",
+    "fileName": "iitggate.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 130448,
+    "sha256": "0e67dff00e4d365fda1d0699947c73f74eb4fd6af4b8b7c1e1de3f524c826fff",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/iitggate.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/kalashetra.jpg",
+    "legacyPath": "GIAN/Leisure_images/kalashetra.jpg",
+    "fileName": "kalashetra.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 9751,
+    "sha256": "cc30f33e915b02500b9ea9acd7b3d4200ef1364b5c7dc5716be83b6326f0b4cb",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/kalashetra.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/Kamakhya.jpg",
+    "legacyPath": "GIAN/Leisure_images/Kamakhya.jpg",
+    "fileName": "Kamakhya.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 22714,
+    "sha256": "f105ba9ea1bac0fd11661fa33c5a976a1cbe882fcf06fa09b53eb6fc9f42e97e",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/Kamakhya.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/Kaziranga.jpg",
+    "legacyPath": "GIAN/Leisure_images/Kaziranga.jpg",
+    "fileName": "Kaziranga.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 42368,
+    "sha256": "a9dcc5167750652187288333a71b929e88c6169dfa6fd2e4148ab2404b74534a",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/Kaziranga.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/krangsuri.jpg",
+    "legacyPath": "GIAN/Leisure_images/krangsuri.jpg",
+    "fileName": "krangsuri.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 604328,
+    "sha256": "c576b78c380ff28f5a6641ff410e49bfdaab15b05733f82bd2217bc962b8cf5b",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/krangsuri.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/lakeGuestHouse.jpg",
+    "legacyPath": "GIAN/Leisure_images/lakeGuestHouse.jpg",
+    "fileName": "lakeGuestHouse.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 56737,
+    "sha256": "414052da3b188d732b9dcf7e7af104aafc6d62fcb2299419dbb805db6ab87b02",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/lakeGuestHouse.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/Manas.jpg",
+    "legacyPath": "GIAN/Leisure_images/Manas.jpg",
+    "fileName": "Manas.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 16733,
+    "sha256": "89d8c41e86748c5488ca41d555f0dc2569c7b4d42c8949ccf8cab9aacc0f5afa",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/Manas.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/Nameri.jpg",
+    "legacyPath": "GIAN/Leisure_images/Nameri.jpg",
+    "fileName": "Nameri.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 4693,
+    "sha256": "e2cf02cb02461dbb831caf2f94d0bd44f504f84d0563f04a40170b7df18072f5",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/Nameri.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/nartiang.jpg",
+    "legacyPath": "GIAN/Leisure_images/nartiang.jpg",
+    "fileName": "nartiang.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 705867,
+    "sha256": "4d115d51b13e5a1d586fe19fff99f6bff3e56a69ff812ed1ec2231212b7aca75",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/nartiang.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/Orang.jpg",
+    "legacyPath": "GIAN/Leisure_images/Orang.jpg",
+    "fileName": "Orang.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 14823,
+    "sha256": "8eb6e23747739ec7be23c4db5647518079eaee33eee7dc13cbede5dd1a20ca10",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/Orang.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/pobitora1.jpg",
+    "legacyPath": "GIAN/Leisure_images/pobitora1.jpg",
+    "fileName": "pobitora1.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 7088,
+    "sha256": "7c0f16847ccb6ce8ca2c71020e57f45ce0109b705c9c84a6aa5614d08a7b2b4b",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/pobitora1.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/serpentine.jpg",
+    "legacyPath": "GIAN/Leisure_images/serpentine.jpg",
+    "fileName": "serpentine.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 216967,
+    "sha256": "06c867abdbf1c8f4bfedcab3e6c8aa0060d6f50d05df65c0d504044d92bb4dd5",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/serpentine.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/tawang.jpg",
+    "legacyPath": "GIAN/Leisure_images/tawang.jpg",
+    "fileName": "tawang.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 42964,
+    "sha256": "d6acd66c6b52ae1e0d0c8ca2750537672385b036ac6ac19963d3e324f73ff63d",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/tawang.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/tea_garden.jpg",
+    "legacyPath": "GIAN/Leisure_images/tea_garden.jpg",
+    "fileName": "tea_garden.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 50106,
+    "sha256": "5efd47cad92b6cb0beafda74a130d7cbfb11ab439ab592a737ab2776f73d64a9",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/tea_garden.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/umananda-temple.jpg",
+    "legacyPath": "GIAN/Leisure_images/umananda-temple.jpg",
+    "fileName": "umananda-temple.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 14253,
+    "sha256": "27f9125dccd7a71855c3943543b6a9840a661479ae91b2c8ab73a6f6eaa9393d",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/umananda-temple.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/viewpoint.jpg",
+    "legacyPath": "GIAN/Leisure_images/viewpoint.jpg",
+    "fileName": "viewpoint.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 66237,
+    "sha256": "fcd9d0645e9ef7276fa6fe7f371d58f19cd22ead331957a2cf0cb6769c48dc13",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/viewpoint.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/Leisure_images/waterfalls.jpg",
+    "legacyPath": "GIAN/Leisure_images/waterfalls.jpg",
+    "fileName": "waterfalls.jpg",
+    "ext": "jpg",
+    "group": "TOURISM",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Guwahati / campus tourism photo: not portfolio content",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 24863,
+    "sha256": "54f224504d9e12e4e24b93c736aa4f65031ae0457c63d9ff462470f809c74653",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/waterfalls.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/tourist.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/maurizio.jpg",
+    "legacyPath": "GIAN/maurizio.jpg",
+    "fileName": "maurizio.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 57936,
+    "sha256": "4a2c4f8f51792f389bc7b336f8f56abb62276f081d5074244c03d961c694724f",
+    "duplicateOf": null,
+    "publicPath": "/files/GIAN/maurizio.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/maurizio.jpg"
+    ],
+    "linkedFrom": [
+      "GIAN/gian2017.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-GIAN/new.gif",
+    "legacyPath": "GIAN/new.gif",
+    "fileName": "new.gif",
+    "ext": "gif",
+    "group": "ICON",
+    "visibility": "IGNORED",
+    "reviewReason": "Decorative \"NEW\" badge; not carried over",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 867,
+    "sha256": "d6b78fa250c6a464a1b9639a373b883bd51ab59c4912acdaa782c745bf94fa74",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/GIAN/new.gif"
+    ],
+    "linkedFrom": [
+      "GIAN/gian2017.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-iit_logo.jpg",
+    "legacyPath": "iit_logo.jpg",
+    "fileName": "iit_logo.jpg",
+    "ext": "jpg",
+    "group": "LOGO",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 38636,
+    "sha256": "4f84fa948678f15f456e907981fed9df92c62119dbf8f70500675f86c5cb3f16",
+    "duplicateOf": null,
+    "publicPath": "/files/iit_logo.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/iit_logo.jpg",
+      "https://www.iitg.ac.in/johnjose/iit_logo.jpg"
+    ],
+    "linkedFrom": [
+      "news.html",
+      "publications.html",
+      "students.html",
+      "teaching.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/abhijith.png",
+    "legacyPath": "Images/abhijith.png",
+    "fileName": "abhijith.png",
+    "ext": "png",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 131945,
+    "sha256": "4882974c3a6d2b0876c0dd10dc2310e02f3663b1a86118c3bcf6f1eab34aac5e",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/abhijith.png",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/abhijith.png"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Abhishek.jpg",
+    "legacyPath": "Images/Abhishek.jpg",
+    "fileName": "Abhishek.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 16025,
+    "sha256": "7c9780c82e25c260c72005bc86fafeaa5a281b7cd3a89c422fe3b510e0314b80",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Abhishek.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Abhishek.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Adil.jpg",
+    "legacyPath": "Images/Adil.jpg",
+    "fileName": "Adil.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 202253,
+    "sha256": "14f3ae3fc0da14b9ba3e7e1f9a6da240b01b47477898152082a87860dc6adac3",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Adil.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Adil.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Adwaith.jpg",
+    "legacyPath": "Images/Adwaith.jpg",
+    "fileName": "Adwaith.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 95577,
+    "sha256": "de9bae625f05ab4ded927954f03297187efdfa99a439966565e19a97e508717d",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Adwaith.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Adwaith.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Akansh_Khandelwal.jpeg",
+    "legacyPath": "Images/Akansh_Khandelwal.jpeg",
+    "fileName": "Akansh_Khandelwal.jpeg",
+    "ext": "jpeg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 262892,
+    "sha256": "ffc88a26a8f594dcdb1375475eac2432c9a3a561e5c20fe7fba16a3c408cc214",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Akansh_Khandelwal.jpeg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Akansh_Khandelwal.jpeg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Amit.jpg",
+    "legacyPath": "Images/Amit.jpg",
+    "fileName": "Amit.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "REVIEW",
+    "reviewReason": "Two different source files share this name (assets/ keeps only one); may show the wrong person. Re-download from the live site before publishing.",
+    "status": "PRESENT",
+    "ambiguousFile": true,
+    "bytes": 26819,
+    "sha256": "f310315d57e8deb697f4c9b2a35ac20ecdfa00ec70940a898a48af669bff6b43",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Amit.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Ankit.jpg",
+    "legacyPath": "Images/Ankit.jpg",
+    "fileName": "Ankit.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 823684,
+    "sha256": "cedc5bca53e97f970a9e20269ea5860a4a2cf8de9b85c5429f0983e050ebc27d",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Ankit.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Ankit.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Anubhab_Dutta.jpeg",
+    "legacyPath": "Images/Anubhab_Dutta.jpeg",
+    "fileName": "Anubhab_Dutta.jpeg",
+    "ext": "jpeg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1399506,
+    "sha256": "a589e10cc48b968698938f3e9c61d8f2e592c9b0cbd6b04211f5b17d49fcd7f5",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Anubhab_Dutta.jpeg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Anubhab_Dutta.jpeg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Aprajit.jpg",
+    "legacyPath": "Images/Aprajit.jpg",
+    "fileName": "Aprajit.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 19487,
+    "sha256": "b90beae02fc7073a9273ad1d9a715ddcc21de892d10daf7cb953e433c93b9982",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Aprajit.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Aprajit.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Arpita.jpg",
+    "legacyPath": "Images/Arpita.jpg",
+    "fileName": "Arpita.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 31966,
+    "sha256": "b020e00bed13166447e283c1d75703f462594ba926394a3624408721b3892cf7",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Arpita.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Arpita.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Arya.jpg",
+    "legacyPath": "Images/Arya.jpg",
+    "fileName": "Arya.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 28411,
+    "sha256": "0ccbc67e3f95e30090f2effc162df77009b932f133e230d6c984fcb1220a6ed8",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Arya.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Arya.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/D_HAYAGRIVAN.jpeg",
+    "legacyPath": "Images/D_HAYAGRIVAN.jpeg",
+    "fileName": "D_HAYAGRIVAN.jpeg",
+    "ext": "jpeg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 125300,
+    "sha256": "dc3beb3fcc08224bd7d7595109340771b347b09e9faa1da869a3608ab62735c2",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/D_HAYAGRIVAN.jpeg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/D_HAYAGRIVAN.jpeg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/DeepikaS.JPG",
+    "legacyPath": "Images/DeepikaS.JPG",
+    "fileName": "DeepikaS.JPG",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 67962,
+    "sha256": "894926cd4208113afbd71110da23e799ce3ccc8f48cc8094758aacac281533f7",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/DeepikaS.JPG",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/DeepikaS.JPG"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Dipika.jpeg",
+    "legacyPath": "Images/Dipika.jpeg",
+    "fileName": "Dipika.jpeg",
+    "ext": "jpeg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 32708,
+    "sha256": "df7e2cf09446e28d1fd43291f2152494bea8ddf67472ab48ec66fdac397c8041",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Dipika.jpeg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Dipika.jpeg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Gunjan.jpg",
+    "legacyPath": "Images/Gunjan.jpg",
+    "fileName": "Gunjan.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 492633,
+    "sha256": "d543cc913d52330c8f638f17c90ad4f1a011eab6e81fbb092c9728918b07d0f4",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Gunjan.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Gunjan.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/HIMANK_BOHARA.jpeg",
+    "legacyPath": "Images/HIMANK_BOHARA.jpeg",
+    "fileName": "HIMANK_BOHARA.jpeg",
+    "ext": "jpeg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 2144608,
+    "sha256": "86e1d8c9605fe70b1514a0cba4fb17a399e292a71c62b1d8ab2892ce619919fd",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/HIMANK_BOHARA.jpeg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/HIMANK_BOHARA.jpeg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Humam.jpeg",
+    "legacyPath": "Images/Humam.jpeg",
+    "fileName": "Humam.jpeg",
+    "ext": "jpeg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 142400,
+    "sha256": "1e4f924a4492668648ec5e1535f06fd3e02b975f6e3b8e1bdccba255a0e096b6",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Humam.jpeg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Humam.jpeg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Kailash.jpg",
+    "legacyPath": "Images/Kailash.jpg",
+    "fileName": "Kailash.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 83914,
+    "sha256": "dcd901c70fab594b86fceb02497648ee07547bdc532fe054836318ac36ee135f",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Kailash.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Kailash.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Kanishk_Mehta.jpg",
+    "legacyPath": "Images/Kanishk_Mehta.jpg",
+    "fileName": "Kanishk_Mehta.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 353708,
+    "sha256": "af723acd0f2a32702b277ec38f4820d0385660799a658940c85c449c82cf9fc7",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Kanishk_Mehta.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Kanishk_Mehta.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Kartheek.jpg",
+    "legacyPath": "Images/Kartheek.jpg",
+    "fileName": "Kartheek.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 143133,
+    "sha256": "16f044855fa6d6388ffb12c505aa51635ac8001e5f097ed17b2909473c18640d",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Kartheek.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Kartheek.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Khader.jpg",
+    "legacyPath": "Images/Khader.jpg",
+    "fileName": "Khader.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 16775,
+    "sha256": "9fef8bf8de6712aeb11a231e102e186ceff1b8b5f3b565958172093d3a01f506",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Khader.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Khader.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Mani.jpg",
+    "legacyPath": "Images/Mani.jpg",
+    "fileName": "Mani.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 63167,
+    "sha256": "32545e7a733f5a2acb1e18ada24be74e2b395c369fc902ffd0c4190b129532a8",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Mani.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Mani.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Manju.jpg",
+    "legacyPath": "Images/Manju.jpg",
+    "fileName": "Manju.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 532258,
+    "sha256": "7edf29fca2d6182040577e40d6d0d76de9b9099e3c0144b0d2cc25c2032c396f",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Manju.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Manju.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Mayank.jpg",
+    "legacyPath": "Images/Mayank.jpg",
+    "fileName": "Mayank.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 23157,
+    "sha256": "9ab9192f4c15a46e5ca7ab1c27509937d6577767313d254e60c7899c7c3d0cb8",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Mayank.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Mayank.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Nandan.jpg",
+    "legacyPath": "Images/Nandan.jpg",
+    "fileName": "Nandan.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 8540,
+    "sha256": "a2612ed136bd290f0d082ab3a69b92c3a8c012439128663b2ffc6b30242d8dc9",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Nandan.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Nandan.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Navneet.jpg",
+    "legacyPath": "Images/Navneet.jpg",
+    "fileName": "Navneet.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 39586,
+    "sha256": "64974ba7e5e2c2ee40c5c0aa2ca07d60a31364401b34931d19d399c08201758f",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Navneet.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Navneet.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/nidhika.jpg",
+    "legacyPath": "Images/nidhika.jpg",
+    "fileName": "nidhika.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 13850,
+    "sha256": "efe7156cc2c6c6d9fc88968fa287eb1ac2e2d96edab80ae174b54b2212c667dd",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/nidhika.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/nidhika.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/NikhilSingh.jpg",
+    "legacyPath": "Images/NikhilSingh.jpg",
+    "fileName": "NikhilSingh.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 89716,
+    "sha256": "75e8a346a873ec15cf6f645b393a952a480829f6acf2c60fe0771b74bc0a40a3",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/NikhilSingh.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/NikhilSingh.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Phrang.jpeg",
+    "legacyPath": "Images/Phrang.jpeg",
+    "fileName": "Phrang.jpeg",
+    "ext": "jpeg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 4842,
+    "sha256": "7478398f2e4b0a0b9ae9bea5cc5b324e56e2478b1a8f6840ed75d9f62b967b20",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Phrang.jpeg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Phrang.jpeg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Qualcomm.jpg",
+    "legacyPath": "Images/Qualcomm.jpg",
+    "fileName": "Qualcomm.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 128741,
+    "sha256": "fe129355b871c7918d01b172aeb8562a76f07681feafcac6055fdab2c408394d",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Qualcomm.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Qualcomm.jpg"
+    ],
+    "linkedFrom": [
+      "news.html"
+    ],
+    "linkTexts": [
+      "2021 Qualcomm Faculty Award"
+    ]
+  },
+  {
+    "seedKey": "asset-Images/Rajeswari.jpg",
+    "legacyPath": "Images/Rajeswari.jpg",
+    "fileName": "Rajeswari.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 199830,
+    "sha256": "1bfe18b025fabc1618857bd2cdfa310b09cdd48085a0362c67927bc2561e4bd5",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Rajeswari.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Rajeswari.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Rajsekhar.jpg",
+    "legacyPath": "Images/Rajsekhar.jpg",
+    "fileName": "Rajsekhar.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 19462,
+    "sha256": "da6030ba24050aae86f44ea21b9629cf6fcee0119ec0cd6a57497ab0ff4d1a78",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Rajsekhar.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Rajsekhar.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Ruchika.jpg",
+    "legacyPath": "Images/Ruchika.jpg",
+    "fileName": "Ruchika.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 502211,
+    "sha256": "7cee55ed4db32bde6122f651cb6c7e32acab7e882114a776df222a4de0b9ef9e",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Ruchika.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Ruchika.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Sibarpit.jpg",
+    "legacyPath": "Images/Sibarpit.jpg",
+    "fileName": "Sibarpit.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 21494,
+    "sha256": "7ad7d4496613ef01220382d5240706487770fc50d3c08014326d798ce9344f54",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Sibarpit.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Sibarpit.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/sivakumar.jpg",
+    "legacyPath": "Images/sivakumar.jpg",
+    "fileName": "sivakumar.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 7993,
+    "sha256": "174acc5e54eb772e87e98e56620c24f30ea5334449724224b0e36fc9ab24b5ac",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/sivakumar.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/sivakumar.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/subbulakshmi.jpg",
+    "legacyPath": "Images/subbulakshmi.jpg",
+    "fileName": "subbulakshmi.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 62290,
+    "sha256": "477e84948b2ef67cd3dd32e2316f487e3657d87e3b292114ac544c7e3ac71c7c",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/subbulakshmi.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/subbulakshmi.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Subham.jpeg",
+    "legacyPath": "Images/Subham.jpeg",
+    "fileName": "Subham.jpeg",
+    "ext": "jpeg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 581666,
+    "sha256": "ddadcb66ed7c2ee588f30a35771cdc69824c6167ebe82f582ea623e8979a2cef",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Subham.jpeg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Subham.jpeg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Surankan_De.png",
+    "legacyPath": "Images/Surankan_De.png",
+    "fileName": "Surankan_De.png",
+    "ext": "png",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1025328,
+    "sha256": "5b36a1b9023d12da7c5a76e72d56acc77cc0794a3b4cec81a8299121583ab70b",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Surankan_De.png",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Surankan_De.png"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Syam.jpg",
+    "legacyPath": "Images/Syam.jpg",
+    "fileName": "Syam.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 31336,
+    "sha256": "d6f187170f598fb32c434271e010239edb4a968b3390f17557a3b994f24633e2",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Syam.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Syam.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Vani.jpeg",
+    "legacyPath": "Images/Vani.jpeg",
+    "fileName": "Vani.jpeg",
+    "ext": "jpeg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 49807,
+    "sha256": "52b84e2c4db8f8120874237f3e0f6bcaf12a0d39dc59626c66da03968687bd6c",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Vani.jpeg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Vani.jpeg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Vedika.jpeg",
+    "legacyPath": "Images/Vedika.jpeg",
+    "fileName": "Vedika.jpeg",
+    "ext": "jpeg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 51917,
+    "sha256": "51fbe8e8fef81283717e8259cc862f4010573d15cc8e265d8ea243a50bb2820b",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Vedika.jpeg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Vedika.jpeg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Vivekananda.jpg",
+    "legacyPath": "Images/Vivekananda.jpg",
+    "fileName": "Vivekananda.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 278628,
+    "sha256": "f18830b7341d62be75109aec4b54df86ff34bba310323b5a6a9b893f02abd49b",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Vivekananda.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Vivekananda.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/xx.jpg",
+    "legacyPath": "Images/xx.jpg",
+    "fileName": "xx.jpg",
+    "ext": "jpg",
+    "group": "PLACEHOLDER",
+    "visibility": "IGNORED",
+    "reviewReason": "Broken \"xx\" placeholder reference in the old page",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/xx.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Images/Yogesh.jpg",
+    "legacyPath": "Images/Yogesh.jpg",
+    "fileName": "Yogesh.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 267143,
+    "sha256": "0261abda5a1f5dfe9a281b023f28327b297a1e872b8e162a655253ff5e3f4848",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/Yogesh.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Images/Yogesh.jpg"
+    ],
+    "linkedFrom": [
+      "students.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-INAE1/Endorsement_Form.docx",
+    "legacyPath": "INAE1/Endorsement_Form.docx",
+    "fileName": "Endorsement_Form.docx",
+    "ext": "docx",
+    "group": "FORM",
+    "visibility": "REVIEW",
+    "reviewReason": "Administrative form (NOC / application / endorsement)",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/INAE1/Endorsement_Form.docx"
+    ],
+    "linkedFrom": [
+      "inae.html"
+    ],
+    "linkTexts": [
+      "DOCX"
+    ]
+  },
+  {
+    "seedKey": "asset-INAE1/Endorsement_Form.pdf",
+    "legacyPath": "INAE1/Endorsement_Form.pdf",
+    "fileName": "Endorsement_Form.pdf",
+    "ext": "pdf",
+    "group": "FORM",
+    "visibility": "REVIEW",
+    "reviewReason": "Administrative form (NOC / application / endorsement)",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 166307,
+    "sha256": "ad91a63732939fec7746bd04ce70f2f213156789acb32c7e77f8616a9e6a2e77",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/INAE1/Endorsement_Form.pdf"
+    ],
+    "linkedFrom": [
+      "inae.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-INAE1/Final_List.pdf",
+    "legacyPath": "INAE1/Final_List.pdf",
+    "fileName": "Final_List.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Candidate / participant list: names of private individuals",
+    "status": "PRESENT",
+    "ambiguousFile": true,
+    "bytes": 16005,
+    "sha256": "64e3532214a00db9058c8b901ac7f272ae5f7ea0503541744d84707ccc9d508e",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/INAE1/Final_List.pdf"
+    ],
+    "linkedFrom": [
+      "inae.html"
+    ],
+    "linkTexts": [
+      "Click Here"
+    ]
+  },
+  {
+    "seedKey": "asset-INAE1/IITG_logo.png",
+    "legacyPath": "INAE1/IITG_logo.png",
+    "fileName": "IITG_logo.png",
+    "ext": "png",
+    "group": "LOGO",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 791091,
+    "sha256": "764b1736814668cd2cdf2224ceb0c35cda3229b31a4117e2a67172df42dad982",
+    "duplicateOf": null,
+    "publicPath": "/files/INAE1/IITG_logo.png",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/INAE1/IITG_logo.png"
+    ],
+    "linkedFrom": [
+      "inae.html",
+      "inae2.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-INAE1/Inae_logo.jpg",
+    "legacyPath": "INAE1/Inae_logo.jpg",
+    "fileName": "Inae_logo.jpg",
+    "ext": "jpg",
+    "group": "LOGO",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 4821963,
+    "sha256": "fa4ba01cf3ee53f9ed599ab8ec798c8c972f239ea45af4b90cf2170531dd916c",
+    "duplicateOf": null,
+    "publicPath": "/files/INAE1/Inae_logo.jpg",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/INAE1/Inae_logo.jpg"
+    ],
+    "linkedFrom": [
+      "inae.html",
+      "inae2.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-INAE1/INAE_TARE_2024.pdf",
+    "legacyPath": "INAE1/INAE_TARE_2024.pdf",
+    "fileName": "INAE_TARE_2024.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 278739,
+    "sha256": "43c49063cbdfdcec4d6d78a1dfaffa63ce582c1197bcad4c95be353b6e4c8f60",
+    "duplicateOf": null,
+    "publicPath": "/files/INAE1/INAE_TARE_2024.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/INAE1/INAE_TARE_2024.pdf"
+    ],
+    "linkedFrom": [
+      "inae.html",
+      "inae2.html"
+    ],
+    "linkTexts": [
+      "Brochure"
+    ]
+  },
+  {
+    "seedKey": "asset-INAE1/new.gif",
+    "legacyPath": "INAE1/new.gif",
+    "fileName": "new.gif",
+    "ext": "gif",
+    "group": "ICON",
+    "visibility": "IGNORED",
+    "reviewReason": "Decorative \"NEW\" badge; not carried over",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 867,
+    "sha256": "d6b78fa250c6a464a1b9639a373b883bd51ab59c4912acdaa782c745bf94fa74",
+    "duplicateOf": "GIAN/new.gif",
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/INAE1/new.gif"
+    ],
+    "linkedFrom": [
+      "inae.html",
+      "inae2.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-INAE1/Program_final.pdf",
+    "legacyPath": "INAE1/Program_final.pdf",
+    "fileName": "Program_final.pdf",
+    "ext": "pdf",
+    "group": "PROGRAMME",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 104910,
+    "sha256": "830f208a08b61064bff1d31a53f58b79b4da165613a76d7ba9b8b45c3f2aa96b",
+    "duplicateOf": null,
+    "publicPath": "/files/INAE1/Program_final.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/INAE1/Program_final.pdf"
+    ],
+    "linkedFrom": [
+      "inae.html"
+    ],
+    "linkTexts": [
+      "Click Here"
+    ]
+  },
+  {
+    "seedKey": "asset-INAE1/SERB_logo.png",
+    "legacyPath": "INAE1/SERB_logo.png",
+    "fileName": "SERB_logo.png",
+    "ext": "png",
+    "group": "LOGO",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 6038,
+    "sha256": "aa0e9142e5594040838a160e93437699b1793d2aab3e30fdc0ba154dd0615edd",
+    "duplicateOf": null,
+    "publicPath": "/files/INAE1/SERB_logo.png",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/INAE1/SERB_logo.png"
+    ],
+    "linkedFrom": [
+      "inae.html",
+      "inae2.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-INAE2/CampusBus.PDF",
+    "legacyPath": "INAE2/CampusBus.PDF",
+    "fileName": "CampusBus.PDF",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/INAE2/CampusBus.PDF"
+    ],
+    "linkedFrom": [
+      "inae2.html"
+    ],
+    "linkTexts": [
+      "Campus Bus Timings to City and Return"
+    ]
+  },
+  {
+    "seedKey": "asset-INAE2/List_Final.pdf",
+    "legacyPath": "INAE2/List_Final.pdf",
+    "fileName": "List_Final.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Candidate / participant list: names of private individuals",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 52069,
+    "sha256": "879ebe30de37aef6722bfbd17c0ba7cfaff892ec07b4e9dcd02d7f98913f9e99",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/INAE2/List_Final.pdf"
+    ],
+    "linkedFrom": [
+      "inae2.html"
+    ],
+    "linkTexts": [
+      "Final List of candidates attending the workshop"
+    ]
+  },
+  {
+    "seedKey": "asset-INAE2/Program.pdf",
+    "legacyPath": "INAE2/Program.pdf",
+    "fileName": "Program.pdf",
+    "ext": "pdf",
+    "group": "PROGRAMME",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": true,
+    "bytes": 20776,
+    "sha256": "4c9ff97c7c627b1fd3f404efc5d72308a8fcec00faef842eda2765cbf7c36e49",
+    "duplicateOf": null,
+    "publicPath": "/files/INAE2/Program.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/INAE2/Program.pdf"
+    ],
+    "linkedFrom": [
+      "inae2.html"
+    ],
+    "linkTexts": [
+      "Workshop Program Schedule"
+    ]
+  },
+  {
+    "seedKey": "asset-ISEA_AHS/Documents/ISEA_List_External.pdf",
+    "legacyPath": "ISEA_AHS/Documents/ISEA_List_External.pdf",
+    "fileName": "ISEA_List_External.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Candidate / participant list: names of private individuals",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 77858,
+    "sha256": "89f37742934a2dd8316cd8407d8424ddeeb65e1dbbaad73b2bf83ab27d15509a",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/ISEA_AHS/Documents/ISEA_List_External.pdf"
+    ],
+    "linkedFrom": [
+      "isea_ahs.html"
+    ],
+    "linkTexts": [
+      "List of External Candidates."
+    ]
+  },
+  {
+    "seedKey": "asset-ISEA_AHS/Documents/ISEA_List_Internal.pdf",
+    "legacyPath": "ISEA_AHS/Documents/ISEA_List_Internal.pdf",
+    "fileName": "ISEA_List_Internal.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Candidate / participant list: names of private individuals",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 68756,
+    "sha256": "b66e85e631ec7967fc85e5988769423fe13de8ba5d2b1f904914b99af60bd939",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/ISEA_AHS/Documents/ISEA_List_Internal.pdf"
+    ],
+    "linkedFrom": [
+      "isea_ahs.html"
+    ],
+    "linkTexts": [
+      "List of Internal Candidates."
+    ]
+  },
+  {
+    "seedKey": "asset-ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Brochure.pdf",
+    "legacyPath": "ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Brochure.pdf",
+    "fileName": "ISEA-Workshop-IITG-2019-Brochure.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 658114,
+    "sha256": "6085b8de739884a50908122fe0d7a9611c3476b6cf9352de49f314d9cb1cf45c",
+    "duplicateOf": null,
+    "publicPath": "/files/ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Brochure.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Brochure.pdf"
+    ],
+    "linkedFrom": [
+      "isea_ahs.html"
+    ],
+    "linkTexts": [
+      "Brochure"
+    ]
+  },
+  {
+    "seedKey": "asset-ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Form.docx",
+    "legacyPath": "ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Form.docx",
+    "fileName": "ISEA-Workshop-IITG-2019-Form.docx",
+    "ext": "docx",
+    "group": "FORM",
+    "visibility": "REVIEW",
+    "reviewReason": "Administrative form (NOC / application / endorsement)",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Form.docx"
+    ],
+    "linkedFrom": [
+      "isea_ahs.html"
+    ],
+    "linkTexts": [
+      "Application Form",
+      "DOCX"
+    ]
+  },
+  {
+    "seedKey": "asset-ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Form.pdf",
+    "legacyPath": "ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Form.pdf",
+    "fileName": "ISEA-Workshop-IITG-2019-Form.pdf",
+    "ext": "pdf",
+    "group": "FORM",
+    "visibility": "REVIEW",
+    "reviewReason": "Administrative form (NOC / application / endorsement)",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 332457,
+    "sha256": "95d650935ae7fcf0f174218c016e105ac49b5dd096876b8caf1a5d6565b8ffa1",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Form.pdf"
+    ],
+    "linkedFrom": [
+      "isea_ahs.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-ISEA_AHS/Images/logo.jpg",
+    "legacyPath": "ISEA_AHS/Images/logo.jpg",
+    "fileName": "logo.jpg",
+    "ext": "jpg",
+    "group": "LOGO",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 374765,
+    "sha256": "add9e1bf9d9a61b7bdbe49f1428cea7f2c85b6713bff4874cb86ebee972b26c9",
+    "duplicateOf": null,
+    "publicPath": "/files/ISEA_AHS/Images/logo.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/ISEA_AHS/Images/logo.jpg"
+    ],
+    "linkedFrom": [
+      "isea_ahs.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-ISEA_AHS/Images/new.gif",
+    "legacyPath": "ISEA_AHS/Images/new.gif",
+    "fileName": "new.gif",
+    "ext": "gif",
+    "group": "ICON",
+    "visibility": "IGNORED",
+    "reviewReason": "Decorative \"NEW\" badge; not carried over",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 867,
+    "sha256": "d6b78fa250c6a464a1b9639a373b883bd51ab59c4912acdaa782c745bf94fa74",
+    "duplicateOf": "GIAN/new.gif",
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/ISEA_AHS/Images/new.gif"
+    ],
+    "linkedFrom": [
+      "isea_ahs.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-ISEA_AHS/Images/prabhat.jpg",
+    "legacyPath": "ISEA_AHS/Images/prabhat.jpg",
+    "fileName": "prabhat.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 756371,
+    "sha256": "624b7ec0d319c656b4b45bc30c51ff3be8153e8e65ef267a0cb7dcf157c3b7cd",
+    "duplicateOf": null,
+    "publicPath": "/files/ISEA_AHS/Images/prabhat.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/ISEA_AHS/Images/prabhat.jpg"
+    ],
+    "linkedFrom": [
+      "isea_ahs.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-John_2020.jpg",
+    "legacyPath": "John_2020.jpg",
+    "fileName": "John_2020.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 35755,
+    "sha256": "374d15d7f32f9402849b50ce85d5e797959584c00093f45a1beffc446632b07a",
+    "duplicateOf": null,
+    "publicPath": "/files/John_2020.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/John_2020.jpg",
+      "https://www.iitg.ac.in/johnjose/John_2020.jpg"
+    ],
+    "linkedFrom": [
+      "news.html",
+      "publications.html",
+      "students.html",
+      "teaching.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-new.gif",
+    "legacyPath": "new.gif",
+    "fileName": "new.gif",
+    "ext": "gif",
+    "group": "ICON",
+    "visibility": "IGNORED",
+    "reviewReason": "Decorative \"NEW\" badge; not carried over",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 867,
+    "sha256": "d6b78fa250c6a464a1b9639a373b883bd51ab59c4912acdaa782c745bf94fa74",
+    "duplicateOf": "GIAN/new.gif",
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/new.gif",
+      "https://www.iitg.ac.in/johnjose/new.gif"
+    ],
+    "linkedFrom": [
+      "news.html",
+      "publications.html",
+      "sparc5.html",
+      "teqip3.html",
+      "teqip3b.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-Publications/C1_NocArc2011_John.pdf",
+    "legacyPath": "Publications/C1_NocArc2011_John.pdf",
+    "fileName": "C1_NocArc2011_John.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 354733,
+    "sha256": "80cc556cb73ab0154f542c8c2a397456882e056ff58001ca423a41305b7f580e",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C1_NocArc2011_John.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C1_NocArc2011_John.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C10_VLSID2015_Reenu.pdf",
+    "legacyPath": "Publications/C10_VLSID2015_Reenu.pdf",
+    "fileName": "C10_VLSID2015_Reenu.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 327795,
+    "sha256": "2eec220c08426b4d90d1621254058da59e447a4141fc1667563ac7a006ec62ac",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C10_VLSID2015_Reenu.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C10_VLSID2015_Reenu.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C11_ICACC2015_Simi.pdf",
+    "legacyPath": "Publications/C11_ICACC2015_Simi.pdf",
+    "fileName": "C11_ICACC2015_Simi.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 248358,
+    "sha256": "6ee197d405e3e79850d207c5a48ee616104ccf1d452899d4a298717d7c2578e0",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C11_ICACC2015_Simi.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C11_ICACC2015_Simi.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C12_VLSISOC2015_Joe.pdf",
+    "legacyPath": "Publications/C12_VLSISOC2015_Joe.pdf",
+    "fileName": "C12_VLSISOC2015_Joe.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 560264,
+    "sha256": "59ba870e246f4c85e29e9c4cecf8a98750325dac756d95602bc9cdc7dc1eb39f",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C12_VLSISOC2015_Joe.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C12_VLSISOC2015_Joe.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C13_ICCACC2016_Arun.pdf",
+    "legacyPath": "Publications/C13_ICCACC2016_Arun.pdf",
+    "fileName": "C13_ICCACC2016_Arun.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 368626,
+    "sha256": "95ee87eff3edc3c7e63802b1c687725235f2a0b331d738711db76013d7ced16e",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C13_ICCACC2016_Arun.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C13_ICCACC2016_Arun.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C14_VDAT2017_Aswathy.pdf",
+    "legacyPath": "Publications/C14_VDAT2017_Aswathy.pdf",
+    "fileName": "C14_VDAT2017_Aswathy.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 428178,
+    "sha256": "6a4a89690227f66ffa035f1b8268e516c246922992d63dea0f9c16b4d094f27a",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C14_VDAT2017_Aswathy.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C14_VDAT2017_Aswathy.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C15_ICACC2017_Aswathy.pdf",
+    "legacyPath": "Publications/C15_ICACC2017_Aswathy.pdf",
+    "fileName": "C15_ICACC2017_Aswathy.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 468077,
+    "sha256": "6b084a6e5dc8ec77f1e8f6cd9e72da2b0509d6d9562c6506d69d276bba2dbba1",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C15_ICACC2017_Aswathy.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C15_ICACC2017_Aswathy.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C16_VLSISOC2017_Abhijit.pdf",
+    "legacyPath": "Publications/C16_VLSISOC2017_Abhijit.pdf",
+    "fileName": "C16_VLSISOC2017_Abhijit.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 224278,
+    "sha256": "4b913afc6576a5b190ce97cd30a116ea768de746e130edb990c7d1870d1e891a",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C16_VLSISOC2017_Abhijit.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C16_VLSISOC2017_Abhijit.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C17_VLSID2018_Abhijit.pdf",
+    "legacyPath": "Publications/C17_VLSID2018_Abhijit.pdf",
+    "fileName": "C17_VLSID2018_Abhijit.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 204584,
+    "sha256": "b75dda43cf28a3a07938b59c8d277582facc1d914df5dcbf6391e6f8098e3aab",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C17_VLSID2018_Abhijit.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C17_VLSID2018_Abhijit.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C18_MECO2018_Mau.pdf",
+    "legacyPath": "Publications/C18_MECO2018_Mau.pdf",
+    "fileName": "C18_MECO2018_Mau.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 178944,
+    "sha256": "fe58cb66e89d11b5d616430dc9017f0589081582779f77ecd8be76355ec7eb86",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C18_MECO2018_Mau.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C18_MECO2018_Mau.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C19_VDAT2018_Akshay.pdf",
+    "legacyPath": "Publications/C19_VDAT2018_Akshay.pdf",
+    "fileName": "C19_VDAT2018_Akshay.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 499806,
+    "sha256": "a08b858eb03024d95374cb4ee0efc136865c29f4e114c5527d8665899255d0d7",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C19_VDAT2018_Akshay.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C19_VDAT2018_Akshay.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C2_ICCAD2012_John.pdf",
+    "legacyPath": "Publications/C2_ICCAD2012_John.pdf",
+    "fileName": "C2_ICCAD2012_John.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 344890,
+    "sha256": "4abf49d4fc1715c92ccd39cad8a185131361fc7498832941982434e9191ad8b4",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C2_ICCAD2012_John.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C2_ICCAD2012_John.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C20_VDAT2018_Midhula.pdf",
+    "legacyPath": "Publications/C20_VDAT2018_Midhula.pdf",
+    "fileName": "C20_VDAT2018_Midhula.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 294300,
+    "sha256": "cf2b7fd6f3096a5a0c5c02d626571b25690877dc8e7fdbaaee694634370b6d0a",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C20_VDAT2018_Midhula.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C20_VDAT2018_Midhula.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C21_VDAT2018_Sujay.pdf",
+    "legacyPath": "Publications/C21_VDAT2018_Sujay.pdf",
+    "fileName": "C21_VDAT2018_Sujay.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 870948,
+    "sha256": "5303f76479d0ed548a440350064c4c2b45e15694645ee63e103303800070c733",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C21_VDAT2018_Sujay.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C21_VDAT2018_Sujay.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C22_NOCS2018_Abhijit.pdf",
+    "legacyPath": "Publications/C22_NOCS2018_Abhijit.pdf",
+    "fileName": "C22_NOCS2018_Abhijit.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 216882,
+    "sha256": "facdc3d7dfa24d20cf5c935ac7e6fbc28904f4e47a887f36b971672f1cac8042",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C22_NOCS2018_Abhijit.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C22_NOCS2018_Abhijit.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C23_VLSISOC2018_Simi.pdf",
+    "legacyPath": "Publications/C23_VLSISOC2018_Simi.pdf",
+    "fileName": "C23_VLSISOC2018_Simi.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 385263,
+    "sha256": "6159418d956a0029a9d11a2c532226a86e2a785db29c4da3c262f24c459853fb",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C23_VLSISOC2018_Simi.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C23_VLSISOC2018_Simi.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C24_DCIS2018_Mau.pdf",
+    "legacyPath": "Publications/C24_DCIS2018_Mau.pdf",
+    "fileName": "C24_DCIS2018_Mau.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 444310,
+    "sha256": "c870ea43dff3709110419381f815d0ec5163de42db97dc36f2285fab74a9677b",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C24_DCIS2018_Mau.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C24_DCIS2018_Mau.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C25_ISED2018_Rose.pdf",
+    "legacyPath": "Publications/C25_ISED2018_Rose.pdf",
+    "fileName": "C25_ISED2018_Rose.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 237242,
+    "sha256": "14a275b72ad282c56d99d2c638a5fc81745079cccc8eb2fbb4a07d6379047dd8",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C25_ISED2018_Rose.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C25_ISED2018_Rose.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C27_VDAT2019_Rose.pdf",
+    "legacyPath": "Publications/C27_VDAT2019_Rose.pdf",
+    "fileName": "C27_VDAT2019_Rose.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1177375,
+    "sha256": "a0e3588fc10ee1bd67dfff4f668a231572db0a0ceefb76e6299ce3a280371fdc",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C27_VDAT2019_Rose.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C27_VDAT2019_Rose.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C28_NOCS2019_Mau.pdf",
+    "legacyPath": "Publications/C28_NOCS2019_Mau.pdf",
+    "fileName": "C28_NOCS2019_Mau.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 682177,
+    "sha256": "8218b1c27830ddfd749f22bccf88950a73719ab207aa1d1d4c656604d009cf1b",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C28_NOCS2019_Mau.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C28_NOCS2019_Mau.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C29_NoCArc2019_Rose.pdf",
+    "legacyPath": "Publications/C29_NoCArc2019_Rose.pdf",
+    "fileName": "C29_NoCArc2019_Rose.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 689876,
+    "sha256": "bb20aff71c0bb01136cf49599550e933d6a344755cbc0293bfad206c838e9bd6",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C29_NoCArc2019_Rose.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C29_NoCArc2019_Rose.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C3_DATE2013_John.pdf",
+    "legacyPath": "Publications/C3_DATE2013_John.pdf",
+    "fileName": "C3_DATE2013_John.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 279030,
+    "sha256": "d91efec8b8aabe70a5074a593a676e4afa06ba6b6d10b98c4f4a861710b6db41",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C3_DATE2013_John.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C3_DATE2013_John.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C30_TENCON2019_Rose.pdf",
+    "legacyPath": "Publications/C30_TENCON2019_Rose.pdf",
+    "fileName": "C30_TENCON2019_Rose.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1033658,
+    "sha256": "6131b842739f583c06fda5ef5631f088f5029bb768c1a1caaa34f9fba08dc699",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C30_TENCON2019_Rose.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C30_TENCON2019_Rose.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C31_IOTSMS2019_Mau.pdf",
+    "legacyPath": "Publications/C31_IOTSMS2019_Mau.pdf",
+    "fileName": "C31_IOTSMS2019_Mau.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1571064,
+    "sha256": "4b4499d65263d0e6c1263dc3b0a5d44f634ca4efdef8dc563df24e96ea5e53fa",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C31_IOTSMS2019_Mau.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C31_IOTSMS2019_Mau.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C32_IPDPSW_Mau.pdf",
+    "legacyPath": "Publications/C32_IPDPSW_Mau.pdf",
+    "fileName": "C32_IPDPSW_Mau.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 793405,
+    "sha256": "68847548ae557d24a8ba10b9af5b052bc0bf81da820420293273360adf8f9531",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C32_IPDPSW_Mau.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C32_IPDPSW_Mau.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C32_ISVLSI2020_Abhijit.pdf",
+    "legacyPath": "Publications/C32_ISVLSI2020_Abhijit.pdf",
+    "fileName": "C32_ISVLSI2020_Abhijit.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 575296,
+    "sha256": "2c5aea32712ff58e1d173c49cae498b28b9324d1a8e646a7aafddef2e48f3e02",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C32_ISVLSI2020_Abhijit.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C32_ISVLSI2020_Abhijit.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C34_NOCS2020_Manju.pdf",
+    "legacyPath": "Publications/C34_NOCS2020_Manju.pdf",
+    "fileName": "C34_NOCS2020_Manju.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 269457,
+    "sha256": "4ba91f33c4c5db0b2fd28abf0a52f51506fbfef92a4fd68837269cdb863f9b33",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C34_NOCS2020_Manju.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C34_NOCS2020_Manju.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C35_ICCD2020_Joe.pdf",
+    "legacyPath": "Publications/C35_ICCD2020_Joe.pdf",
+    "fileName": "C35_ICCD2020_Joe.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1108616,
+    "sha256": "8227a6c1437d89ab139faf54406405ed957434dfd4e9d70ee7441a0fb1ccae2f",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C35_ICCD2020_Joe.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C35_ICCD2020_Joe.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C36_ICCD2020_Abhijit.pdf",
+    "legacyPath": "Publications/C36_ICCD2020_Abhijit.pdf",
+    "fileName": "C36_ICCD2020_Abhijit.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 230237,
+    "sha256": "4812e75bd893cba856d32c400c94fa1b8ec98c4a3dd7f0df4d8dc800099ca522",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C36_ICCD2020_Abhijit.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C36_ICCD2020_Abhijit.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C37_GLSVLSI2021_Sivakumar.pdf",
+    "legacyPath": "Publications/C37_GLSVLSI2021_Sivakumar.pdf",
+    "fileName": "C37_GLSVLSI2021_Sivakumar.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1200621,
+    "sha256": "8650ca5b4fba78e3b308af2a366dd9e4cc827a473fd71a8106dcd0b75be32765",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C37_GLSVLSI2021_Sivakumar.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C37_GLSVLSI2021_Sivakumar.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C38_NOCS2021_Vedika.pdf",
+    "legacyPath": "Publications/C38_NOCS2021_Vedika.pdf",
+    "fileName": "C38_NOCS2021_Vedika.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1166009,
+    "sha256": "b5ccf80b2e0350d7c3aab03438ddba6927b3c56aead167c034273347a314c355",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C38_NOCS2021_Vedika.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C38_NOCS2021_Vedika.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C39_NoCArc2021_Humam.pdf",
+    "legacyPath": "Publications/C39_NoCArc2021_Humam.pdf",
+    "fileName": "C39_NoCArc2021_Humam.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 900359,
+    "sha256": "c1ec6c2070f460ba17da1426e9351cc2a7c51a12ebd0c9214daf1a6355198923",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C39_NoCArc2021_Humam.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C39_NoCArc2021_Humam.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C4_ICCD2013_Bhawna.pdf",
+    "legacyPath": "Publications/C4_ICCD2013_Bhawna.pdf",
+    "fileName": "C4_ICCD2013_Bhawna.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 220665,
+    "sha256": "177115a936f9bc28874a30c741c4afd64ff7ed58d215b9a0eb966c6bffbaef38",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C4_ICCD2013_Bhawna.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C4_ICCD2013_Bhawna.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C40_INDICON2021_Thejaswini.pdf",
+    "legacyPath": "Publications/C40_INDICON2021_Thejaswini.pdf",
+    "fileName": "C40_INDICON2021_Thejaswini.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1158482,
+    "sha256": "7b801517dff8f40dd5b840090bc75a30f7ed6b862467779d9b61e501e758a40c",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C40_INDICON2021_Thejaswini.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C40_INDICON2021_Thejaswini.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C41_ISDCS2022_Sachin.pdf",
+    "legacyPath": "Publications/C41_ISDCS2022_Sachin.pdf",
+    "fileName": "C41_ISDCS2022_Sachin.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 873361,
+    "sha256": "d7bf1400c84114fe3ed27a92c6375820ba3a732ae79dbdc00cd072aa177b8c6e",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C41_ISDCS2022_Sachin.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C41_ISDCS2022_Sachin.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C42_ISDCS2022_Siva.pdf",
+    "legacyPath": "Publications/C42_ISDCS2022_Siva.pdf",
+    "fileName": "C42_ISDCS2022_Siva.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 2571602,
+    "sha256": "c6adde3112b40d207f4d788b45d47a711f9d90aa18a26e65dea075844b36233f",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C42_ISDCS2022_Siva.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C42_ISDCS2022_Siva.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C43_GLSVLSI22_Rose.pdf",
+    "legacyPath": "Publications/C43_GLSVLSI22_Rose.pdf",
+    "fileName": "C43_GLSVLSI22_Rose.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 748520,
+    "sha256": "f886706bd928a4399519c954ada6111d3a23c984dadab344651553bbb044933f",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C43_GLSVLSI22_Rose.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C43_GLSVLSI22_Rose.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C44_GLSVLSI2022_Ruchika.pdf",
+    "legacyPath": "Publications/C44_GLSVLSI2022_Ruchika.pdf",
+    "fileName": "C44_GLSVLSI2022_Ruchika.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1826816,
+    "sha256": "1ef57820de48cc2da425e77cc3316a6e990c4d5145eb9d3df6c3769fb5ba9cf0",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C44_GLSVLSI2022_Ruchika.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C44_GLSVLSI2022_Ruchika.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C45_ISVLSI022_Manju.pdf",
+    "legacyPath": "Publications/C45_ISVLSI022_Manju.pdf",
+    "fileName": "C45_ISVLSI022_Manju.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C45_ISVLSI022_Manju.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C46_ISVLSI022_Abhijit.pdf",
+    "legacyPath": "Publications/C46_ISVLSI022_Abhijit.pdf",
+    "fileName": "C46_ISVLSI022_Abhijit.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C46_ISVLSI022_Abhijit.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C47_VLSISOC2022_Yogesh.pdf",
+    "legacyPath": "Publications/C47_VLSISOC2022_Yogesh.pdf",
+    "fileName": "C47_VLSISOC2022_Yogesh.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 4826364,
+    "sha256": "26d237b485bc006a5b14d723cd331f31391d4164443e7e75e55fd94a3ffdf790",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C47_VLSISOC2022_Yogesh.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C47_VLSISOC2022_Yogesh.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C48_VLSISOC2022_Akshay.pdf",
+    "legacyPath": "Publications/C48_VLSISOC2022_Akshay.pdf",
+    "fileName": "C48_VLSISOC2022_Akshay.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 475950,
+    "sha256": "b528ee7719d87008977385bae90301b58c779c840c510198aec52e2c41b9687f",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C48_VLSISOC2022_Akshay.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C48_VLSISOC2022_Akshay.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C49_VLSISOC2022_Humam.pdf",
+    "legacyPath": "Publications/C49_VLSISOC2022_Humam.pdf",
+    "fileName": "C49_VLSISOC2022_Humam.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 910563,
+    "sha256": "2ad2d0a0bd40cdcf222d8eca7417eae621a2519fae8a0295ead3397ee41c41ed",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C49_VLSISOC2022_Humam.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C49_VLSISOC2022_Humam.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C5_DATE2014_Gnaneswar.pdf",
+    "legacyPath": "Publications/C5_DATE2014_Gnaneswar.pdf",
+    "fileName": "C5_DATE2014_Gnaneswar.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 644713,
+    "sha256": "1e94c475cfa6f4edd4e217b3f86abe58c34a9ffea7e9ac0731b4a1b559c59d64",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C5_DATE2014_Gnaneswar.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C5_DATE2014_Gnaneswar.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C50_NOCARC2022_Manju.pdf",
+    "legacyPath": "Publications/C50_NOCARC2022_Manju.pdf",
+    "fileName": "C50_NOCARC2022_Manju.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C50_NOCARC2022_Manju.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C51_NOCARC2022_Manjari.pdf",
+    "legacyPath": "Publications/C51_NOCARC2022_Manjari.pdf",
+    "fileName": "C51_NOCARC2022_Manjari.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C51_NOCARC2022_Manjari.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C54_IPDPSW_Mau.pdf",
+    "legacyPath": "Publications/C54_IPDPSW_Mau.pdf",
+    "fileName": "C54_IPDPSW_Mau.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C54_IPDPSW_Mau.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C55_VLSISOC2023_Sivakumar.pdf",
+    "legacyPath": "Publications/C55_VLSISOC2023_Sivakumar.pdf",
+    "fileName": "C55_VLSISOC2023_Sivakumar.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C55_VLSISOC2023_Sivakumar.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C56_SBACPAD2023_Amit.pdf",
+    "legacyPath": "Publications/C56_SBACPAD2023_Amit.pdf",
+    "fileName": "C56_SBACPAD2023_Amit.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C56_SBACPAD2023_Amit.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C57_ISOCC2023_Syam.pdf",
+    "legacyPath": "Publications/C57_ISOCC2023_Syam.pdf",
+    "fileName": "C57_ISOCC2023_Syam.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C57_ISOCC2023_Syam.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C58_TENCON2023_Thejaswini.pdf",
+    "legacyPath": "Publications/C58_TENCON2023_Thejaswini.pdf",
+    "fileName": "C58_TENCON2023_Thejaswini.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C58_TENCON2023_Thejaswini.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C59_MCSoC2023_Josna.pdf",
+    "legacyPath": "Publications/C59_MCSoC2023_Josna.pdf",
+    "fileName": "C59_MCSoC2023_Josna.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C59_MCSoC2023_Josna.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C6_GLSVLSI2014_Simi.pdf",
+    "legacyPath": "Publications/C6_GLSVLSI2014_Simi.pdf",
+    "fileName": "C6_GLSVLSI2014_Simi.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 116863,
+    "sha256": "92035f3604f371cdb90b500d0f8c8d65e99a468d0feb9357f889042c553b8484",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C6_GLSVLSI2014_Simi.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C6_GLSVLSI2014_Simi.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C60_MCSoC2023_Amit.pdf",
+    "legacyPath": "Publications/C60_MCSoC2023_Amit.pdf",
+    "fileName": "C60_MCSoC2023_Amit.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C60_MCSoC2023_Amit.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C61_MCSoC2023_Syam.pdf",
+    "legacyPath": "Publications/C61_MCSoC2023_Syam.pdf",
+    "fileName": "C61_MCSoC2023_Syam.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C61_MCSoC2023_Syam.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C62_MCSoC2023_Sachin.pdf",
+    "legacyPath": "Publications/C62_MCSoC2023_Sachin.pdf",
+    "fileName": "C62_MCSoC2023_Sachin.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C62_MCSoC2023_Sachin.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C63_SIGSIMPADS2024_Amit.pdf",
+    "legacyPath": "Publications/C63_SIGSIMPADS2024_Amit.pdf",
+    "fileName": "C63_SIGSIMPADS2024_Amit.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C63_SIGSIMPADS2024_Amit.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C64_COINS_Manju.pdf",
+    "legacyPath": "Publications/C64_COINS_Manju.pdf",
+    "fileName": "C64_COINS_Manju.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 525811,
+    "sha256": "1028929f15a6500a4bb1197f73355fb314554823bd96b97b3cf7b39f7b2809ac",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C64_COINS_Manju.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C64_COINS_Manju.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C65_ISDCS_Srikar.pdf",
+    "legacyPath": "Publications/C65_ISDCS_Srikar.pdf",
+    "fileName": "C65_ISDCS_Srikar.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C65_ISDCS_Srikar.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C66_GCON_Prajwal.pdf",
+    "legacyPath": "Publications/C66_GCON_Prajwal.pdf",
+    "fileName": "C66_GCON_Prajwal.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C66_GCON_Prajwal.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C67_GCON_Sudharshan.pdf",
+    "legacyPath": "Publications/C67_GCON_Sudharshan.pdf",
+    "fileName": "C67_GCON_Sudharshan.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C67_GCON_Sudharshan.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C68_ISVLSI_Rajeswari.pdf",
+    "legacyPath": "Publications/C68_ISVLSI_Rajeswari.pdf",
+    "fileName": "C68_ISVLSI_Rajeswari.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C68_ISVLSI_Rajeswari.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C69_COMSNETS_Adil.pdf",
+    "legacyPath": "Publications/C69_COMSNETS_Adil.pdf",
+    "fileName": "C69_COMSNETS_Adil.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C69_COMSNETS_Adil.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C7_ICACC2014_Reenu.pdf",
+    "legacyPath": "Publications/C7_ICACC2014_Reenu.pdf",
+    "fileName": "C7_ICACC2014_Reenu.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 372315,
+    "sha256": "cda647f1acc912687a2c30989224858e3d62d4a7e7dd16c6f401915937cf9e88",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C7_ICACC2014_Reenu.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C7_ICACC2014_Reenu.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C8_ICACCI2014_Teena.pdf",
+    "legacyPath": "Publications/C8_ICACCI2014_Teena.pdf",
+    "fileName": "C8_ICACCI2014_Teena.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1340043,
+    "sha256": "7230679202b9edfe8522a53bd6d500ce6cf4470cda7f70b041cd13034e03274a",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C8_ICACCI2014_Teena.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C8_ICACCI2014_Teena.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/C9_NoCArc014_Bivil.pdf",
+    "legacyPath": "Publications/C9_NoCArc014_Bivil.pdf",
+    "fileName": "C9_NoCArc014_Bivil.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1188627,
+    "sha256": "6af031bab845fe28a6fb1f5fef93dc0e4ca53ea5915bb266ed6015790475e7a3",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/C9_NoCArc014_Bivil.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/C9_NoCArc014_Bivil.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J1_TODAES2014_John.pdf",
+    "legacyPath": "Publications/J1_TODAES2014_John.pdf",
+    "fileName": "J1_TODAES2014_John.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 267128,
+    "sha256": "9b9495d3c97a59d894400bfceebadf725a2aed7703db25faf171137e70eedd25",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/J1_TODAES2014_John.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J1_TODAES2014_John.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J10_IEEETC_Abhijit.pdf",
+    "legacyPath": "Publications/J10_IEEETC_Abhijit.pdf",
+    "fileName": "J10_IEEETC_Abhijit.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 2944009,
+    "sha256": "472babc9a5eceae805bcc7b0d4fb2142013d5cf2735060556ac0e3d17503e8bc",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/J10_IEEETC_Abhijit.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J10_IEEETC_Abhijit.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J11_IEEETVLSI_Abhijit.pdf",
+    "legacyPath": "Publications/J11_IEEETVLSI_Abhijit.pdf",
+    "fileName": "J11_IEEETVLSI_Abhijit.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 354124,
+    "sha256": "10b869134a1cb7bcb7d2c9318b3ceed37269b4e6a9bf8e5284aa87e306b4db8b",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/J11_IEEETVLSI_Abhijit.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J11_IEEETVLSI_Abhijit.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J12_IEEETPDS_Dipika.pdf",
+    "legacyPath": "Publications/J12_IEEETPDS_Dipika.pdf",
+    "fileName": "J12_IEEETPDS_Dipika.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 2292690,
+    "sha256": "175f3e7924bf70ae55a6493df1e48a44de98a07896fcc75c66cf8039b67c5080",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/J12_IEEETPDS_Dipika.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J12_IEEETPDS_Dipika.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J13_IEEECEM_Abhijit.pdf",
+    "legacyPath": "Publications/J13_IEEECEM_Abhijit.pdf",
+    "fileName": "J13_IEEECEM_Abhijit.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 833559,
+    "sha256": "148525fb2394b873aead7c738f65fd181b6d82ac15e164e06a4308e16bfb293a",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/J13_IEEECEM_Abhijit.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J13_IEEECEM_Abhijit.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J14_IEEEDT_Sudeep.pdf",
+    "legacyPath": "Publications/J14_IEEEDT_Sudeep.pdf",
+    "fileName": "J14_IEEEDT_Sudeep.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J14_IEEEDT_Sudeep.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J15_SNCS_Rose.pdf",
+    "legacyPath": "Publications/J15_SNCS_Rose.pdf",
+    "fileName": "J15_SNCS_Rose.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J15_SNCS_Rose.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J16_ACMTODAES_Sivakumar.pdf",
+    "legacyPath": "Publications/J16_ACMTODAES_Sivakumar.pdf",
+    "fileName": "J16_ACMTODAES_Sivakumar.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J16_ACMTODAES_Sivakumar.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J17_ACMTECS_Dipika.pdf",
+    "legacyPath": "Publications/J17_ACMTECS_Dipika.pdf",
+    "fileName": "J17_ACMTECS_Dipika.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J17_ACMTECS_Dipika.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J18_IEEEDT_Neethu.pdf",
+    "legacyPath": "Publications/J18_IEEEDT_Neethu.pdf",
+    "fileName": "J18_IEEEDT_Neethu.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J18_IEEEDT_Neethu.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J19_JSA_Manju.pdf",
+    "legacyPath": "Publications/J19_JSA_Manju.pdf",
+    "fileName": "J19_JSA_Manju.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J19_JSA_Manju.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J2_IJCISIM2017_Elizabeth.pdf",
+    "legacyPath": "Publications/J2_IJCISIM2017_Elizabeth.pdf",
+    "fileName": "J2_IJCISIM2017_Elizabeth.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 478171,
+    "sha256": "22511357ff1b64d53d50f0730666240a3fd99264dd341e8ca75cd292b3d81f14",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/J2_IJCISIM2017_Elizabeth.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J2_IJCISIM2017_Elizabeth.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J20_ACMTODAES_Syam.pdf",
+    "legacyPath": "Publications/J20_ACMTODAES_Syam.pdf",
+    "fileName": "J20_ACMTODAES_Syam.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J20_ACMTODAES_Syam.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J21_IEEEESL_Syam.pdf",
+    "legacyPath": "Publications/J21_IEEEESL_Syam.pdf",
+    "fileName": "J21_IEEEESL_Syam.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J21_IEEEESL_Syam.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J22_JCSC_Rose.pdf",
+    "legacyPath": "Publications/J22_JCSC_Rose.pdf",
+    "fileName": "J22_JCSC_Rose.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J22_JCSC_Rose.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J23_ACMTODAES_Sivakumar2.pdf",
+    "legacyPath": "Publications/J23_ACMTODAES_Sivakumar2.pdf",
+    "fileName": "J23_ACMTODAES_Sivakumar2.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J23_ACMTODAES_Sivakumar2.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J24_ACMJETC_Amit.pdf",
+    "legacyPath": "Publications/J24_ACMJETC_Amit.pdf",
+    "fileName": "J24_ACMJETC_Amit.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J24_ACMJETC_Amit.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J25_ACMTODAES_Manju.pdf",
+    "legacyPath": "Publications/J25_ACMTODAES_Manju.pdf",
+    "fileName": "J25_ACMTODAES_Manju.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J25_ACMTODAES_Manju.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J3_IJEG_Elizabeth.pdf",
+    "legacyPath": "Publications/J3_IJEG_Elizabeth.pdf",
+    "fileName": "J3_IJEG_Elizabeth.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 2309420,
+    "sha256": "1857bb958b8fb2078142705757e4068916d8696a2bfe840e96a9ace1c22e635d",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/J3_IJEG_Elizabeth.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J3_IJEG_Elizabeth.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J4_IETCDT_Simi.pdf",
+    "legacyPath": "Publications/J4_IETCDT_Simi.pdf",
+    "fileName": "J4_IETCDT_Simi.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 4547262,
+    "sha256": "89a1342d87bbe3275e4f8053f2bbf17c66cb0bea6403f28bcdb2f6c2ec3e1a4e",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/J4_IETCDT_Simi.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J4_IETCDT_Simi.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J5_JPDC_Dipika.pdf",
+    "legacyPath": "Publications/J5_JPDC_Dipika.pdf",
+    "fileName": "J5_JPDC_Dipika.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1454938,
+    "sha256": "c82ffa81a5793064a7e6982e06fc4783becb78c54333aced29737b18c7cbac88",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/J5_JPDC_Dipika.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J5_JPDC_Dipika.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J6_IET_CDT_Dipika.pdf",
+    "legacyPath": "Publications/J6_IET_CDT_Dipika.pdf",
+    "fileName": "J6_IET_CDT_Dipika.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 2308827,
+    "sha256": "f338ceff1d91a939bc3639d4e722cf37fea17959f8d11281e3506374987791e2",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/J6_IET_CDT_Dipika.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J6_IET_CDT_Dipika.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J7_ACMJETC_Mau.pdf",
+    "legacyPath": "Publications/J7_ACMJETC_Mau.pdf",
+    "fileName": "J7_ACMJETC_Mau.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 2627927,
+    "sha256": "28a7f6a20881ea09be13e5adb18d45d768f2562162505ded30f27ec7e6af857e",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/J7_ACMJETC_Mau.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J7_ACMJETC_Mau.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J8_ACMJETC_Mau.pdf",
+    "legacyPath": "Publications/J8_ACMJETC_Mau.pdf",
+    "fileName": "J8_ACMJETC_Mau.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J8_ACMJETC_Mau.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-Publications/J9_NANOCOMNET_Rose.pdf",
+    "legacyPath": "Publications/J9_NANOCOMNET_Rose.pdf",
+    "fileName": "J9_NANOCOMNET_Rose.pdf",
+    "ext": "pdf",
+    "group": "PUBLICATION_PDF",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 3157157,
+    "sha256": "d9d470b1450c7d1335694c6a1682ce2d219f22c807ec60654abea369d5f1a513",
+    "duplicateOf": null,
+    "publicPath": "/files/Publications/J9_NANOCOMNET_Rose.pdf",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/Publications/J9_NANOCOMNET_Rose.pdf"
+    ],
+    "linkedFrom": [
+      "publications.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC1/Certificate_Delivered_23June.pdf",
+    "legacyPath": "SPARC1/Certificate_Delivered_23June.pdf",
+    "fileName": "Certificate_Delivered_23June.pdf",
+    "ext": "pdf",
+    "group": "CERTIFICATE",
+    "visibility": "REVIEW",
+    "reviewReason": "Certificate / attendee list: names of participants",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 115860,
+    "sha256": "7477e44db56556bb2dca1567aa67a2f16006546022b719924230b32a428ccdd0",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC1/Certificate_Delivered_23June.pdf"
+    ],
+    "linkedFrom": [
+      "sparc1.html"
+    ],
+    "linkTexts": [
+      "Final List of Attendees"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC1/Cilardo_Day_1.pdf",
+    "legacyPath": "SPARC1/Cilardo_Day_1.pdf",
+    "fileName": "Cilardo_Day_1.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 11052512,
+    "sha256": "1cf85925d28cdf861f2829c468971a1c1df26810b08a9494efc514873659dcb7",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC1/Cilardo_Day_1.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC1/Cilardo_Day_1.pdf"
+    ],
+    "linkedFrom": [
+      "sparc1.html"
+    ],
+    "linkTexts": [
+      "Lecture Slides: Day-1"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC1/Cilardo_Day_2.pdf",
+    "legacyPath": "SPARC1/Cilardo_Day_2.pdf",
+    "fileName": "Cilardo_Day_2.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 11325101,
+    "sha256": "02f5d36ed1b4924fdca44b38a55c9c0d2efda2b7afd47e776ae659b74a0bac85",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC1/Cilardo_Day_2.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC1/Cilardo_Day_2.pdf"
+    ],
+    "linkedFrom": [
+      "sparc1.html"
+    ],
+    "linkTexts": [
+      "Lecture Slides: Day-2"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC1/Cilardo_Day_3.pdf",
+    "legacyPath": "SPARC1/Cilardo_Day_3.pdf",
+    "fileName": "Cilardo_Day_3.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 11567002,
+    "sha256": "6793378a1b3ae830156deebb74731df89479d0fabc04c6fb35623d9b36881363",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC1/Cilardo_Day_3.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC1/Cilardo_Day_3.pdf"
+    ],
+    "linkedFrom": [
+      "sparc1.html"
+    ],
+    "linkTexts": [
+      "Lecture Slides: Day-3"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC1/Cilardo_Day_4.pdf",
+    "legacyPath": "SPARC1/Cilardo_Day_4.pdf",
+    "fileName": "Cilardo_Day_4.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 5532177,
+    "sha256": "fac56632a786fd27b70a7a02ad39c843110e3721ef9f3dd5fed2c33a36950f97",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC1/Cilardo_Day_4.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC1/Cilardo_Day_4.pdf"
+    ],
+    "linkedFrom": [
+      "sparc1.html"
+    ],
+    "linkTexts": [
+      "Lecture Slides: Day-4"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC1/cilardo.jpg",
+    "legacyPath": "SPARC1/cilardo.jpg",
+    "fileName": "cilardo.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 56942,
+    "sha256": "118420d068ccf6c1bbd8710e7029c53cfeaaf389b1d6f21c4c002d76ec92cf27",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC1/cilardo.jpg",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC1/cilardo.jpg"
+    ],
+    "linkedFrom": [
+      "sparc1.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-SPARC1/Final_List.pdf",
+    "legacyPath": "SPARC1/Final_List.pdf",
+    "fileName": "Final_List.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Candidate / participant list: names of private individuals",
+    "status": "PRESENT",
+    "ambiguousFile": true,
+    "bytes": 16005,
+    "sha256": "64e3532214a00db9058c8b901ac7f272ae5f7ea0503541744d84707ccc9d508e",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC1/Final_List.pdf"
+    ],
+    "linkedFrom": [
+      "sparc1.html"
+    ],
+    "linkTexts": [
+      "Final List of Confirmed Candidates"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC1/new.gif",
+    "legacyPath": "SPARC1/new.gif",
+    "fileName": "new.gif",
+    "ext": "gif",
+    "group": "ICON",
+    "visibility": "IGNORED",
+    "reviewReason": "Decorative \"NEW\" badge; not carried over",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 867,
+    "sha256": "d6b78fa250c6a464a1b9639a373b883bd51ab59c4912acdaa782c745bf94fa74",
+    "duplicateOf": "GIAN/new.gif",
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC1/new.gif"
+    ],
+    "linkedFrom": [
+      "sparc1.html",
+      "sparc2.html",
+      "sparc3.html",
+      "sparc4.html",
+      "sparc6.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-SPARC1/sparc_logo.png",
+    "legacyPath": "SPARC1/sparc_logo.png",
+    "fileName": "sparc_logo.png",
+    "ext": "png",
+    "group": "LOGO",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 19748,
+    "sha256": "fe652d23e1d1bf081f6d28fe1246198cc6524315f6f23ef980baac192cc3a7a6",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC1/sparc_logo.png",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC1/sparc_logo.png"
+    ],
+    "linkedFrom": [
+      "sparc1.html",
+      "sparc2.html",
+      "sparc3.html",
+      "sparc4.html",
+      "sparc5.html",
+      "sparc6.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-SPARC1/SPARC1_Brochure.pdf",
+    "legacyPath": "SPARC1/SPARC1_Brochure.pdf",
+    "fileName": "SPARC1_Brochure.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 131870,
+    "sha256": "d480aa1058308d4de3033311431132755e0a2f6c519c4641abe622c695773a09",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC1/SPARC1_Brochure.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC1/SPARC1_Brochure.pdf"
+    ],
+    "linkedFrom": [
+      "sparc1.html"
+    ],
+    "linkTexts": [
+      "Workshop Brochure."
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC2/Certificate_Delivered_19July.pdf",
+    "legacyPath": "SPARC2/Certificate_Delivered_19July.pdf",
+    "fileName": "Certificate_Delivered_19July.pdf",
+    "ext": "pdf",
+    "group": "CERTIFICATE",
+    "visibility": "REVIEW",
+    "reviewReason": "Certificate / attendee list: names of participants",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 79408,
+    "sha256": "3ac37dc9d2be4ad7f46edd76d6a7e854163a2e34810e4cab0ca70218a02f9eb6",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC2/Certificate_Delivered_19July.pdf"
+    ],
+    "linkedFrom": [
+      "sparc2.html"
+    ],
+    "linkTexts": [
+      "Final List of Attendees"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC2/Final_Confirmed_List.pdf",
+    "legacyPath": "SPARC2/Final_Confirmed_List.pdf",
+    "fileName": "Final_Confirmed_List.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Candidate / participant list: names of private individuals",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 91011,
+    "sha256": "5251680f19fa93b339ba202629bff6c2b27b1c14c5693e3bcd2b4c8ceb9e5d86",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC2/Final_Confirmed_List.pdf"
+    ],
+    "linkedFrom": [
+      "sparc2.html"
+    ],
+    "linkTexts": [
+      "Final List of Confirmed Candidates"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC2/lecture1-dsa_intro.pdf",
+    "legacyPath": "SPARC2/lecture1-dsa_intro.pdf",
+    "fileName": "lecture1-dsa_intro.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 2100639,
+    "sha256": "b148200f8ed205f9d7d92389144ca666725725f1759df2ecdfa7518b8c87fa4d",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC2/lecture1-dsa_intro.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC2/lecture1-dsa_intro.pdf"
+    ],
+    "linkedFrom": [
+      "sparc2.html"
+    ],
+    "linkTexts": [
+      "Lecture Slides: Day-1"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC2/lecture2-dnn_computation.pdf",
+    "legacyPath": "SPARC2/lecture2-dnn_computation.pdf",
+    "fileName": "lecture2-dnn_computation.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 4463571,
+    "sha256": "6513a365c09109ae2aefe0dc4067532e7a26b21b4fcc85ee8959eea60d0d37da",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC2/lecture2-dnn_computation.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC2/lecture2-dnn_computation.pdf"
+    ],
+    "linkedFrom": [
+      "sparc2.html"
+    ],
+    "linkTexts": [
+      "Lecture Slides: Day-2"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC2/lecture3-dataflow.pdf",
+    "legacyPath": "SPARC2/lecture3-dataflow.pdf",
+    "fileName": "lecture3-dataflow.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 2487446,
+    "sha256": "6b86db61952e181a14dec6127c8959d29c6e473a55bd009b52496a980b207344",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC2/lecture3-dataflow.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC2/lecture3-dataflow.pdf"
+    ],
+    "linkedFrom": [
+      "sparc2.html"
+    ],
+    "linkTexts": [
+      "Lecture Slides: Day-3"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC2/lecture4-simba_and_compression.pdf",
+    "legacyPath": "SPARC2/lecture4-simba_and_compression.pdf",
+    "fileName": "lecture4-simba_and_compression.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 4392498,
+    "sha256": "bfdeec923ebc269a3dc9265a67a1b7295927f04e78168a300a7a022a5901ccd5",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC2/lecture4-simba_and_compression.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC2/lecture4-simba_and_compression.pdf"
+    ],
+    "linkedFrom": [
+      "sparc2.html"
+    ],
+    "linkTexts": [
+      "Lecture Slides: Day-4"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC2/Mau.jpg",
+    "legacyPath": "SPARC2/Mau.jpg",
+    "fileName": "Mau.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 5449,
+    "sha256": "a74396c42c82cb3f50ea75d03affe784b7e858070617579fa178477d88c7500e",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC2/Mau.jpg",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC2/Mau.jpg"
+    ],
+    "linkedFrom": [
+      "sparc2.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-SPARC2/Workshop_SPARC_Maurizio.pdf",
+    "legacyPath": "SPARC2/Workshop_SPARC_Maurizio.pdf",
+    "fileName": "Workshop_SPARC_Maurizio.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 142808,
+    "sha256": "e90ead29d957443c99dcb6a50aa1e0a5db868525b30f27866beb908cf1fa4d93",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC2/Workshop_SPARC_Maurizio.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC2/Workshop_SPARC_Maurizio.pdf"
+    ],
+    "linkedFrom": [
+      "sparc2.html"
+    ],
+    "linkTexts": [
+      "Workshop Brochure."
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC3/Amit.jpg",
+    "legacyPath": "SPARC3/Amit.jpg",
+    "fileName": "Amit.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "REVIEW",
+    "reviewReason": "Two different source files share this name (assets/ keeps only one); may show the wrong person. Re-download from the live site before publishing.",
+    "status": "PRESENT",
+    "ambiguousFile": true,
+    "bytes": 26819,
+    "sha256": "f310315d57e8deb697f4c9b2a35ac20ecdfa00ec70940a898a48af669bff6b43",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC3/Amit.jpg"
+    ],
+    "linkedFrom": [
+      "sparc3.html",
+      "sparc5.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-SPARC3/DTOptimizations.pdf",
+    "legacyPath": "SPARC3/DTOptimizations.pdf",
+    "fileName": "DTOptimizations.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1702579,
+    "sha256": "652295c5e9a19c04aae7f301e53f957d6b331b65ed912bb3a783c485e53f3689",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC3/DTOptimizations.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC3/DTOptimizations.pdf"
+    ],
+    "linkedFrom": [
+      "sparc3.html"
+    ],
+    "linkTexts": [
+      "Design Time Optimizations"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC3/Future.pdf",
+    "legacyPath": "SPARC3/Future.pdf",
+    "fileName": "Future.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 205782,
+    "sha256": "6077e2fcbdf885a6bf90e94bd51a714e9b86035c1efbfdd8bba624014a59eb23",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC3/Future.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC3/Future.pdf"
+    ],
+    "linkedFrom": [
+      "sparc3.html"
+    ],
+    "linkTexts": [
+      "Envisioned Future"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC3/Introduction.pdf",
+    "legacyPath": "SPARC3/Introduction.pdf",
+    "fileName": "Introduction.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1664905,
+    "sha256": "a11cc880acc2973eee8a32687c1db6c1e9e4d3cc73243b0309953ef8b3316b0c",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC3/Introduction.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC3/Introduction.pdf"
+    ],
+    "linkedFrom": [
+      "sparc3.html"
+    ],
+    "linkTexts": [
+      "Introduction"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC3/NGMES.pdf",
+    "legacyPath": "SPARC3/NGMES.pdf",
+    "fileName": "NGMES.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 2010959,
+    "sha256": "868269add4422cb7c3cea48d5ef8a9383fe6d80a1228996d2833fbe685d31494",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC3/NGMES.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC3/NGMES.pdf"
+    ],
+    "linkedFrom": [
+      "sparc3.html"
+    ],
+    "linkTexts": [
+      "Next Generation Embedded Systems"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC3/Prog_Demo.pdf",
+    "legacyPath": "SPARC3/Prog_Demo.pdf",
+    "fileName": "Prog_Demo.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 539370,
+    "sha256": "3b010a7f06e6335384355e7620fd9029475d1a3c745bfdea33bcc6102074ef3a",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC3/Prog_Demo.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC3/Prog_Demo.pdf"
+    ],
+    "linkedFrom": [
+      "sparc3.html"
+    ],
+    "linkTexts": [
+      "Programming Demonstrations"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC3/RTOptimizations.pdf",
+    "legacyPath": "SPARC3/RTOptimizations.pdf",
+    "fileName": "RTOptimizations.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 2375964,
+    "sha256": "ef6f5020011f37ea757722b9dbf8c9c999014d45b86d0dd6590efa8421bb1f49",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC3/RTOptimizations.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC3/RTOptimizations.pdf"
+    ],
+    "linkedFrom": [
+      "sparc3.html"
+    ],
+    "linkTexts": [
+      "Run Time Optimizations"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC3/SPARC3_Certificate_List.pdf",
+    "legacyPath": "SPARC3/SPARC3_Certificate_List.pdf",
+    "fileName": "SPARC3_Certificate_List.pdf",
+    "ext": "pdf",
+    "group": "CERTIFICATE",
+    "visibility": "REVIEW",
+    "reviewReason": "Certificate / attendee list: names of participants",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 46260,
+    "sha256": "eaa8acf4b8f6f1862108d4dc865df6147755bfe52ce54f426ea610128bb75e22",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC3/SPARC3_Certificate_List.pdf"
+    ],
+    "linkedFrom": [
+      "sparc3.html"
+    ],
+    "linkTexts": [
+      "Final List of Attendees"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC3/SPARC3_Confirmation_List.pdf",
+    "legacyPath": "SPARC3/SPARC3_Confirmation_List.pdf",
+    "fileName": "SPARC3_Confirmation_List.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Candidate / participant list: names of private individuals",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 96719,
+    "sha256": "9f12092d59623bb4c01d02062c084b01f52b3342a9ff1ccf664cf9075b7c6ad3",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC3/SPARC3_Confirmation_List.pdf"
+    ],
+    "linkedFrom": [
+      "sparc3.html"
+    ],
+    "linkTexts": [
+      "Final List of Confirmed Candidates"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC3/Workshop_SPARC_Amit.pdf",
+    "legacyPath": "SPARC3/Workshop_SPARC_Amit.pdf",
+    "fileName": "Workshop_SPARC_Amit.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": true,
+    "bytes": 138440,
+    "sha256": "4082d8e56e4418fd5e4f98eb4812cebb917a92f108408b03525cd3468f12f5d1",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC3/Workshop_SPARC_Amit.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC3/Workshop_SPARC_Amit.pdf"
+    ],
+    "linkedFrom": [
+      "sparc3.html"
+    ],
+    "linkTexts": [
+      "Workshop Brochure."
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC4/BlockChain_SPARC _DAY2.pdf",
+    "legacyPath": "SPARC4/BlockChain_SPARC _DAY2.pdf",
+    "fileName": "BlockChain_SPARC _DAY2.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 4845801,
+    "sha256": "f7a9a819813786e7a0c4fab8b25ba0abe24e7bbe4c425b8135d22e6496dea2f0",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC4/BlockChain_SPARC _DAY2.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC4/BlockChain_SPARC%20_DAY2.pdf"
+    ],
+    "linkedFrom": [
+      "sparc4.html"
+    ],
+    "linkTexts": [
+      "Lecture Slides: Day-II"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC4/BlockChain_SPARC_day1.pdf",
+    "legacyPath": "SPARC4/BlockChain_SPARC_day1.pdf",
+    "fileName": "BlockChain_SPARC_day1.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 6252220,
+    "sha256": "6b5d4568bb3bdee51b4e6d44693105c5ce88b423e039e5c799eec14a878e763b",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC4/BlockChain_SPARC_day1.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC4/BlockChain_SPARC_day1.pdf"
+    ],
+    "linkedFrom": [
+      "sparc4.html"
+    ],
+    "linkTexts": [
+      "Lecture Slides: Day-I"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC4/Davide_Patti.jpg",
+    "legacyPath": "SPARC4/Davide_Patti.jpg",
+    "fileName": "Davide_Patti.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 6188,
+    "sha256": "1beefc4a4c21ac6b890dd92b742be389c27193dc63a3e46825010cc3fc4d5d22",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC4/Davide_Patti.jpg",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC4/Davide_Patti.jpg"
+    ],
+    "linkedFrom": [
+      "sparc4.html",
+      "sparc6.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-SPARC4/SPARC4_Certificate_List.pdf",
+    "legacyPath": "SPARC4/SPARC4_Certificate_List.pdf",
+    "fileName": "SPARC4_Certificate_List.pdf",
+    "ext": "pdf",
+    "group": "CERTIFICATE",
+    "visibility": "REVIEW",
+    "reviewReason": "Certificate / attendee list: names of participants",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 84988,
+    "sha256": "0ce1bbc507a398729d7beadc4bd8ba15c24d719a9b7ea0ab780a0bf9590912bc",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC4/SPARC4_Certificate_List.pdf"
+    ],
+    "linkedFrom": [
+      "sparc4.html"
+    ],
+    "linkTexts": [
+      "Final List of Attendees"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC4/SPARC4_ConfirmationList.pdf",
+    "legacyPath": "SPARC4/SPARC4_ConfirmationList.pdf",
+    "fileName": "SPARC4_ConfirmationList.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Candidate / participant list: names of private individuals",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 81817,
+    "sha256": "ce5f044fc81076393fdcdb71e2690a32907f3aab286b28eaefc6f2e6eb124be4",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC4/SPARC4_ConfirmationList.pdf"
+    ],
+    "linkedFrom": [
+      "sparc4.html"
+    ],
+    "linkTexts": [
+      "Final List of Confirmed Candidates"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC4/Workshop_SPARC4_Davide.pdf",
+    "legacyPath": "SPARC4/Workshop_SPARC4_Davide.pdf",
+    "fileName": "Workshop_SPARC4_Davide.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 185424,
+    "sha256": "459afff6b236b29ace2e7973be7f4611c9b9761f1cb3c2e893627a6247cb81d4",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC4/Workshop_SPARC4_Davide.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC4/Workshop_SPARC4_Davide.pdf"
+    ],
+    "linkedFrom": [
+      "sparc4.html"
+    ],
+    "linkTexts": [
+      "Workshop Brochure."
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC5/Day1.pdf",
+    "legacyPath": "SPARC5/Day1.pdf",
+    "fileName": "Day1.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1158399,
+    "sha256": "8c0aaccaf4172c88e2250e37bfb70dbd473b8b56a8c76682c68404f994ae24c0",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC5/Day1.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC5/Day1.pdf"
+    ],
+    "linkedFrom": [
+      "sparc5.html"
+    ],
+    "linkTexts": [
+      "Introduction"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC5/Day2.pdf",
+    "legacyPath": "SPARC5/Day2.pdf",
+    "fileName": "Day2.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 977835,
+    "sha256": "058e46de1ba31c0b02ec04f1915414575471f1692a556155efdf1ab10f9710db",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC5/Day2.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC5/Day2.pdf"
+    ],
+    "linkedFrom": [
+      "sparc5.html"
+    ],
+    "linkTexts": [
+      "Intelligence"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC5/Day3.pdf",
+    "legacyPath": "SPARC5/Day3.pdf",
+    "fileName": "Day3.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 1074205,
+    "sha256": "a6812d850865c0d1bfcfc17ae73ef139611683514c6d9863f9f366dc0dcb478e",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC5/Day3.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC5/Day3.pdf"
+    ],
+    "linkedFrom": [
+      "sparc5.html"
+    ],
+    "linkTexts": [
+      "Online ML based Intelligence"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC5/SPARC5_ Certificate_List.pdf",
+    "legacyPath": "SPARC5/SPARC5_ Certificate_List.pdf",
+    "fileName": "SPARC5_ Certificate_List.pdf",
+    "ext": "pdf",
+    "group": "CERTIFICATE",
+    "visibility": "REVIEW",
+    "reviewReason": "Certificate / attendee list: names of participants",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 83148,
+    "sha256": "3b3db05b2ee76e61c0be5d38500393e714dd54a36ab6fd66e09532f2fd27bfd7",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC5/SPARC5_%20Certificate_List.pdf"
+    ],
+    "linkedFrom": [
+      "sparc5.html"
+    ],
+    "linkTexts": [
+      "Final List of Eligible Candidates"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC5/SPARC5_Confirmed_List1.pdf",
+    "legacyPath": "SPARC5/SPARC5_Confirmed_List1.pdf",
+    "fileName": "SPARC5_Confirmed_List1.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Candidate / participant list: names of private individuals",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 37481,
+    "sha256": "1e638acbe9f5b1068ec8732f663642c787a6ae03ea0637a7afec4e3ab9fb7dbd",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC5/SPARC5_Confirmed_List1.pdf"
+    ],
+    "linkedFrom": [
+      "sparc5.html"
+    ],
+    "linkTexts": [
+      "Confirmed List of Candidates"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC5/Workshop_SPARC_Amit.pdf",
+    "legacyPath": "SPARC5/Workshop_SPARC_Amit.pdf",
+    "fileName": "Workshop_SPARC_Amit.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": true,
+    "bytes": 138440,
+    "sha256": "4082d8e56e4418fd5e4f98eb4812cebb917a92f108408b03525cd3468f12f5d1",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC5/Workshop_SPARC_Amit.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC5/Workshop_SPARC_Amit.pdf"
+    ],
+    "linkedFrom": [
+      "sparc5.html"
+    ],
+    "linkTexts": [
+      "Workshop Brochure."
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC6/ScalingBlockchains_Day1.pdf",
+    "legacyPath": "SPARC6/ScalingBlockchains_Day1.pdf",
+    "fileName": "ScalingBlockchains_Day1.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 5704775,
+    "sha256": "a5ea01d0bc52b30a82b8553ef676827dca73bdc142520536d3b5d30171bd934a",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC6/ScalingBlockchains_Day1.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC6/ScalingBlockchains_Day1.pdf"
+    ],
+    "linkedFrom": [
+      "sparc6.html"
+    ],
+    "linkTexts": [
+      "Day-1"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC6/ScalingBlockchains_Day2.pdf",
+    "legacyPath": "SPARC6/ScalingBlockchains_Day2.pdf",
+    "fileName": "ScalingBlockchains_Day2.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 2981783,
+    "sha256": "b7b508a026b4b048ef1caca30f264580ae4c8b3b756254411908cb057ecdf26b",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC6/ScalingBlockchains_Day2.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC6/ScalingBlockchains_Day2.pdf"
+    ],
+    "linkedFrom": [
+      "sparc6.html"
+    ],
+    "linkTexts": [
+      "Day-2"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC6/ScalingBlockchains_Day3.pdf",
+    "legacyPath": "SPARC6/ScalingBlockchains_Day3.pdf",
+    "fileName": "ScalingBlockchains_Day3.pdf",
+    "ext": "pdf",
+    "group": "SLIDES",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 2552376,
+    "sha256": "1907037dcdd360a6a2d897243bcb98bca9add669bdef2080cd947e9716dc96ee",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC6/ScalingBlockchains_Day3.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC6/ScalingBlockchains_Day3.pdf"
+    ],
+    "linkedFrom": [
+      "sparc6.html"
+    ],
+    "linkTexts": [
+      "Day-3"
+    ]
+  },
+  {
+    "seedKey": "asset-SPARC6/Workshop_SPARC6_Davide.pdf",
+    "legacyPath": "SPARC6/Workshop_SPARC6_Davide.pdf",
+    "fileName": "Workshop_SPARC6_Davide.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 215688,
+    "sha256": "0ac0b0a38a7b7a4614d831620394ccdaa7419f757fd2d7b1e2e40ff9cefe9ebf",
+    "duplicateOf": null,
+    "publicPath": "/files/SPARC6/Workshop_SPARC6_Davide.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/SPARC6/Workshop_SPARC6_Davide.pdf"
+    ],
+    "linkedFrom": [
+      "sparc6.html"
+    ],
+    "linkTexts": [
+      "Workshop Brochure."
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/Application_Final.pdf",
+    "legacyPath": "TEQIP-3/Application_Final.pdf",
+    "fileName": "Application_Final.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Candidate / participant list: names of private individuals",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/Application_Final.pdf"
+    ],
+    "linkedFrom": [
+      "teqip3.html"
+    ],
+    "linkTexts": [
+      "Final List of Candidates"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/CET_logo.jpg",
+    "legacyPath": "TEQIP-3/CET_logo.jpg",
+    "fileName": "CET_logo.jpg",
+    "ext": "jpg",
+    "group": "LOGO",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": true,
+    "bytes": 46213,
+    "sha256": "5b112f1ec75559e9d1ec6048e4375f958cbde88427a41e3f0ebda62c2ed51bc0",
+    "duplicateOf": null,
+    "publicPath": "/files/TEQIP-3/CET_logo.jpg",
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/CET_logo.jpg"
+    ],
+    "linkedFrom": [
+      "teqip3.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-TEQIP-3/CET_logo1.jpg",
+    "legacyPath": "TEQIP-3/CET_logo1.jpg",
+    "fileName": "CET_logo1.jpg",
+    "ext": "jpg",
+    "group": "LOGO",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/CET_logo1.jpg"
+    ],
+    "linkedFrom": [
+      "teqip3b.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-TEQIP-3/GuestHouseList.pdf",
+    "legacyPath": "TEQIP-3/GuestHouseList.pdf",
+    "fileName": "GuestHouseList.pdf",
+    "ext": "pdf",
+    "group": "LOGISTICS",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Event-specific accommodation list: logistics for a past event",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/GuestHouseList.pdf"
+    ],
+    "linkedFrom": [
+      "teqip3.html"
+    ],
+    "linkTexts": [
+      "Accommodation List"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/HotelList.pdf",
+    "legacyPath": "TEQIP-3/HotelList.pdf",
+    "fileName": "HotelList.pdf",
+    "ext": "pdf",
+    "group": "LOGISTICS",
+    "visibility": "ARCHIVE",
+    "reviewReason": "Event-specific accommodation list: logistics for a past event",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/HotelList.pdf"
+    ],
+    "linkedFrom": [
+      "teqip3.html"
+    ],
+    "linkTexts": [
+      "Accommodation List"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/program.pdf",
+    "legacyPath": "TEQIP-3/program.pdf",
+    "fileName": "program.pdf",
+    "ext": "pdf",
+    "group": "PROGRAMME",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": true,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/program.pdf"
+    ],
+    "linkedFrom": [
+      "teqip3.html"
+    ],
+    "linkTexts": [
+      "Detailed Daywise Program"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/PWET2019/List_R4_30May.pdf",
+    "legacyPath": "TEQIP-3/PWET2019/List_R4_30May.pdf",
+    "fileName": "List_R4_30May.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Candidate / participant list: names of private individuals",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/List_R4_30May.pdf"
+    ],
+    "linkedFrom": [
+      "teqip3b.html"
+    ],
+    "linkTexts": [
+      "Final List of Candidates"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/PWET2019/Pedagogy_Workshop_June19_Brochure.pdf",
+    "legacyPath": "TEQIP-3/PWET2019/Pedagogy_Workshop_June19_Brochure.pdf",
+    "fileName": "Pedagogy_Workshop_June19_Brochure.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/Pedagogy_Workshop_June19_Brochure.pdf"
+    ],
+    "linkedFrom": [
+      "teqip3b.html"
+    ],
+    "linkTexts": [
+      "Brochure"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/PWET2019/ProgramSchedule.pdf",
+    "legacyPath": "TEQIP-3/PWET2019/ProgramSchedule.pdf",
+    "fileName": "ProgramSchedule.pdf",
+    "ext": "pdf",
+    "group": "PROGRAMME",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/ProgramSchedule.pdf"
+    ],
+    "linkedFrom": [
+      "teqip3b.html"
+    ],
+    "linkTexts": [
+      "Daywise Program"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/PWET2019/TEQIP3_PWET_AF.doc",
+    "legacyPath": "TEQIP-3/PWET2019/TEQIP3_PWET_AF.doc",
+    "fileName": "TEQIP3_PWET_AF.doc",
+    "ext": "doc",
+    "group": "FORM",
+    "visibility": "REVIEW",
+    "reviewReason": "Administrative form (NOC / application / endorsement)",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/TEQIP3_PWET_AF.doc"
+    ],
+    "linkedFrom": [
+      "teqip3b.html"
+    ],
+    "linkTexts": [
+      "Application Form",
+      "DOC"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/PWET2019/TEQIP3_PWET_AF.pdf",
+    "legacyPath": "TEQIP-3/PWET2019/TEQIP3_PWET_AF.pdf",
+    "fileName": "TEQIP3_PWET_AF.pdf",
+    "ext": "pdf",
+    "group": "FORM",
+    "visibility": "REVIEW",
+    "reviewReason": "Administrative form (NOC / application / endorsement)",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/TEQIP3_PWET_AF.pdf"
+    ],
+    "linkedFrom": [
+      "teqip3b.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/PWET2019/TEQIP3_PWET_EF.doc",
+    "legacyPath": "TEQIP-3/PWET2019/TEQIP3_PWET_EF.doc",
+    "fileName": "TEQIP3_PWET_EF.doc",
+    "ext": "doc",
+    "group": "FORM",
+    "visibility": "REVIEW",
+    "reviewReason": "Administrative form (NOC / application / endorsement)",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/TEQIP3_PWET_EF.doc"
+    ],
+    "linkedFrom": [
+      "teqip3b.html"
+    ],
+    "linkTexts": [
+      "Endorsement Form",
+      "DOC"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/PWET2019/TEQIP3_PWET_EF.pdf",
+    "legacyPath": "TEQIP-3/PWET2019/TEQIP3_PWET_EF.pdf",
+    "fileName": "TEQIP3_PWET_EF.pdf",
+    "ext": "pdf",
+    "group": "FORM",
+    "visibility": "REVIEW",
+    "reviewReason": "Administrative form (NOC / application / endorsement)",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/TEQIP3_PWET_EF.pdf"
+    ],
+    "linkedFrom": [
+      "teqip3b.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/TEQIP3_ACA_AF.doc",
+    "legacyPath": "TEQIP-3/TEQIP3_ACA_AF.doc",
+    "fileName": "TEQIP3_ACA_AF.doc",
+    "ext": "doc",
+    "group": "FORM",
+    "visibility": "REVIEW",
+    "reviewReason": "Administrative form (NOC / application / endorsement)",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/TEQIP3_ACA_AF.doc"
+    ],
+    "linkedFrom": [
+      "teqip3.html"
+    ],
+    "linkTexts": [
+      "Application Form",
+      "DOC"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/TEQIP3_ACA_AF.pdf",
+    "legacyPath": "TEQIP-3/TEQIP3_ACA_AF.pdf",
+    "fileName": "TEQIP3_ACA_AF.pdf",
+    "ext": "pdf",
+    "group": "FORM",
+    "visibility": "REVIEW",
+    "reviewReason": "Administrative form (NOC / application / endorsement)",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/TEQIP3_ACA_AF.pdf"
+    ],
+    "linkedFrom": [
+      "teqip3.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/TEQIP3_ACA_Brochure.pdf",
+    "legacyPath": "TEQIP-3/TEQIP3_ACA_Brochure.pdf",
+    "fileName": "TEQIP3_ACA_Brochure.pdf",
+    "ext": "pdf",
+    "group": "BROCHURE",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/TEQIP3_ACA_Brochure.pdf"
+    ],
+    "linkedFrom": [
+      "teqip3.html"
+    ],
+    "linkTexts": [
+      "Brochure"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/TEQIP3_ACA_EF.doc",
+    "legacyPath": "TEQIP-3/TEQIP3_ACA_EF.doc",
+    "fileName": "TEQIP3_ACA_EF.doc",
+    "ext": "doc",
+    "group": "FORM",
+    "visibility": "REVIEW",
+    "reviewReason": "Administrative form (NOC / application / endorsement)",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/TEQIP3_ACA_EF.doc"
+    ],
+    "linkedFrom": [
+      "teqip3.html"
+    ],
+    "linkTexts": [
+      "Endorsement Form",
+      "DOC"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP-3/TEQIP3_ACA_EF.pdf",
+    "legacyPath": "TEQIP-3/TEQIP3_ACA_EF.pdf",
+    "fileName": "TEQIP3_ACA_EF.pdf",
+    "ext": "pdf",
+    "group": "FORM",
+    "visibility": "REVIEW",
+    "reviewReason": "Administrative form (NOC / application / endorsement)",
+    "status": "MISSING",
+    "ambiguousFile": false,
+    "bytes": null,
+    "sha256": null,
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "http://www.iitg.ac.in/johnjose/TEQIP-3/TEQIP3_ACA_EF.pdf"
+    ],
+    "linkedFrom": [
+      "teqip3.html"
+    ],
+    "linkTexts": [
+      "PDF"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP/CET_logo.jpg",
+    "legacyPath": "TEQIP/CET_logo.jpg",
+    "fileName": "CET_logo.jpg",
+    "ext": "jpg",
+    "group": "LOGO",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": true,
+    "bytes": 46213,
+    "sha256": "5b112f1ec75559e9d1ec6048e4375f958cbde88427a41e3f0ebda62c2ed51bc0",
+    "duplicateOf": null,
+    "publicPath": "/files/TEQIP/CET_logo.jpg",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/TEQIP/CET_logo.jpg"
+    ],
+    "linkedFrom": [
+      "TEQIP/accomodation.html",
+      "TEQIP/contact.html",
+      "TEQIP/fin_supp.html",
+      "TEQIP/teqip_raca16.html",
+      "TEQIP/updates.html"
+    ],
+    "linkTexts": []
+  },
+  {
+    "seedKey": "asset-TEQIP/final_non-teqip_display.pdf",
+    "legacyPath": "TEQIP/final_non-teqip_display.pdf",
+    "fileName": "final_non-teqip_display.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Candidate / participant list: names of private individuals",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 193283,
+    "sha256": "07fbea05e221d5b45217c99a7d6c483cc5d6fe827effd3a8dcfcecf199f6907e",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/TEQIP/final_non-teqip_display.pdf"
+    ],
+    "linkedFrom": [
+      "TEQIP/teqip_raca16.html",
+      "TEQIP/updates.html"
+    ],
+    "linkTexts": [
+      "Final List of Participants From Non-TEQIP Institutions"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP/final_teqip_display.pdf",
+    "legacyPath": "TEQIP/final_teqip_display.pdf",
+    "fileName": "final_teqip_display.pdf",
+    "ext": "pdf",
+    "group": "PARTICIPANT_LIST",
+    "visibility": "REVIEW",
+    "reviewReason": "Candidate / participant list: names of private individuals",
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 194599,
+    "sha256": "cc5766374dbead97cca5be86247c3f72356cff5f4bce274fba24e87716702d0b",
+    "duplicateOf": null,
+    "publicPath": null,
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/TEQIP/final_teqip_display.pdf"
+    ],
+    "linkedFrom": [
+      "TEQIP/teqip_raca16.html",
+      "TEQIP/updates.html"
+    ],
+    "linkTexts": [
+      "Final List of Participants From TEQIP Mapped Institutions"
+    ]
+  },
+  {
+    "seedKey": "asset-TEQIP/RACA-program.pdf",
+    "legacyPath": "TEQIP/RACA-program.pdf",
+    "fileName": "RACA-program.pdf",
+    "ext": "pdf",
+    "group": "PROGRAMME",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 21094,
+    "sha256": "8d805bab318f7814469c183237b83969a0dfde1132996634cbb13c697832584c",
+    "duplicateOf": null,
+    "publicPath": "/files/TEQIP/RACA-program.pdf",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/TEQIP/RACA-program.pdf"
+    ],
+    "linkedFrom": [
+      "TEQIP/teqip_raca16.html"
+    ],
+    "linkTexts": [
+      "Detailed Technical Programme"
+    ]
+  }
+]

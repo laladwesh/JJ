@@ -1,0 +1,1715 @@
+[
+  {
+    "seedKey": "news-102",
+    "sourceOrder": 1,
+    "rawDate": "04.04.2025",
+    "date": "2025-04-04",
+    "dateValid": true,
+    "year": 2025,
+    "dateNote": null,
+    "text": "Rajeswari is visiting University of Catania for 2-months as parrt of ongoing collaboration in EU funded Quadrature Project.",
+    "links": [],
+    "category": "TALK",
+    "categoryRule": "talk/visit keywords"
+  },
+  {
+    "seedKey": "news-101",
+    "sourceOrder": 2,
+    "rawDate": "25.03.2025",
+    "date": "2025-03-25",
+    "dateValid": true,
+    "year": 2025,
+    "dateNote": null,
+    "text": "Paper by Amit Puri et al. accepted for publication in ACM JETC.",
+    "links": [
+      {
+        "text": "ACM JETC",
+        "url": "https://dl.acm.org/doi/10.1145/3725218"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-100",
+    "sourceOrder": 3,
+    "rawDate": "29.01.2025",
+    "date": "2025-01-29",
+    "dateValid": true,
+    "year": 2025,
+    "dateNote": null,
+    "text": "Amit Puri defended his Ph D. thesis. Congratulations Dr. Amit.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-99",
+    "sourceOrder": 4,
+    "rawDate": "29.01.2025",
+    "date": "2025-01-29",
+    "dateValid": true,
+    "year": 2025,
+    "dateNote": null,
+    "text": "Sivakumar S. defended his Ph D. thesis. Congratulations Dr. Sivakumar.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-98",
+    "sourceOrder": 5,
+    "rawDate": "28.01.2025",
+    "date": "2025-01-28",
+    "dateValid": true,
+    "year": 2025,
+    "dateNote": null,
+    "text": "Syam Sankar defended his Ph D. thesis. Congratulations Dr. Syam.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-97",
+    "sourceOrder": 6,
+    "rawDate": "15.01.2025",
+    "date": "2025-01-15",
+    "dateValid": true,
+    "year": 2025,
+    "dateNote": null,
+    "text": "ISEA FDP on 5G-V2X and Network Security, 24-27, Feb.2025. [Application deadline: 09.02.2025].",
+    "links": [
+      {
+        "text": "5G-V2X and Network Security",
+        "url": "https://isea.gov.in/event.php/IVP20250122AQQD"
+      }
+    ],
+    "category": "EVENT",
+    "categoryRule": "event keywords"
+  },
+  {
+    "seedKey": "news-96",
+    "sourceOrder": 7,
+    "rawDate": "16.12.2024",
+    "date": "2024-12-16",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "John Jose took charge as Head, Center For Career Development, IIT Guwahati.",
+    "links": [
+      {
+        "text": "Center For Career Development,",
+        "url": "https://www.iitg.ac.in/ccd/ccd_team.html"
+      }
+    ],
+    "category": "APPOINTMENT",
+    "categoryRule": "role keywords"
+  },
+  {
+    "seedKey": "news-95",
+    "sourceOrder": 8,
+    "rawDate": "10.12.2024",
+    "date": "2024-12-10",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Skill Enhancement Workshop in Teaching and Research, 28.02.25 - 01.03.25.",
+    "links": [
+      {
+        "text": "Skill Enhancement Workshop in Teaching and Research",
+        "url": "https://www.iitg.ac.in/johnjose/inae2.html"
+      }
+    ],
+    "category": "EVENT",
+    "categoryRule": "event keywords"
+  },
+  {
+    "seedKey": "news-94",
+    "sourceOrder": 9,
+    "rawDate": "26.10.2024",
+    "date": "2024-10-26",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "John Jose is inducted as a core member in VLSI Society of India, North East chapter.",
+    "links": [
+      {
+        "text": "VLSI Society of India,",
+        "url": "https://vsi.org.in/"
+      }
+    ],
+    "category": "APPOINTMENT",
+    "categoryRule": "role keywords"
+  },
+  {
+    "seedKey": "news-93",
+    "sourceOrder": 10,
+    "rawDate": "22.10.2024",
+    "date": "2024-10-22",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Submissions by Sivakumar S. and Syam Sankar accepted for presentation in SRF track of VLSI Design 2025.",
+    "links": [
+      {
+        "text": "VLSI Design 2025",
+        "url": "https://vlsid.org/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-92",
+    "sourceOrder": 11,
+    "rawDate": "13.09.2024",
+    "date": "2024-09-13",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Manju R. defended her Ph D. thesis. Congratulations Dr. Manju.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-91",
+    "sourceOrder": 12,
+    "rawDate": "22.08.2024",
+    "date": "2024-08-22",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Amit Puri submitted his Ph.D thesis.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-90",
+    "sourceOrder": 13,
+    "rawDate": "22.08.2024",
+    "date": "2024-08-22",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Sivakumar S. submitted his Ph.D thesis.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-89",
+    "sourceOrder": 14,
+    "rawDate": "01.18.2024",
+    "date": null,
+    "dateValid": false,
+    "year": 2024,
+    "dateNote": "Invalid calendar date \"01.18.2024\" (read as DD.MM.YYYY). Looks like MM.DD.YYYY (2024-01-18) but its position in the list suggests a different date; owner should confirm.",
+    "text": "John Jose is serving as the Student Research Forum Chair of VLSI Design 2025.",
+    "links": [
+      {
+        "text": "VLSI Design 2025",
+        "url": "https://vlsid.org/committee/"
+      }
+    ],
+    "category": "APPOINTMENT",
+    "categoryRule": "role keywords"
+  },
+  {
+    "seedKey": "news-88",
+    "sourceOrder": 15,
+    "rawDate": "18.07.2024",
+    "date": "2024-07-18",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Syam Sankar submitted his Ph.D thesis.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-87",
+    "sourceOrder": 16,
+    "rawDate": "15.07.2024",
+    "date": "2024-07-15",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Syam Sankar rejoined NSSCE Palakkad after his Ph.D leave under QIP scheme.",
+    "links": [
+      {
+        "text": "NSSCE Palakkad",
+        "url": "https://www.nssce.ac.in/faculty-cse.php"
+      }
+    ],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-86",
+    "sourceOrder": 17,
+    "rawDate": "13.05.2024",
+    "date": "2024-05-13",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Amit Puri joined AMD Bangalore as Senior Silicon Design Engineer.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-85",
+    "sourceOrder": 18,
+    "rawDate": "01.06.2024",
+    "date": "2024-06-01",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Paper by Manju et al. accepted for publication in IEEE COINS 2024.",
+    "links": [
+      {
+        "text": "IEEE COINS 2024",
+        "url": "https://ieeexplore.ieee.org/document/10622599"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-84",
+    "sourceOrder": 19,
+    "rawDate": "01.06.2024",
+    "date": "2024-06-01",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "John Jose joined as Co-PI in ISEA Phase-3 for the thematic cluster Security in Distributed Wireless Networks.",
+    "links": [
+      {
+        "text": "ISEA Phase-3",
+        "url": "https://isea.gov.in/"
+      }
+    ],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-83",
+    "sourceOrder": 20,
+    "rawDate": "01.05.2024",
+    "date": "2024-05-01",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Phrangboklang Lyngton Thangkhiew joined as Assistant Professor at CSE department, IIT Guwahati.",
+    "links": [
+      {
+        "text": "CSE department, IIT Guwahati.",
+        "url": "https://www.iitg.ac.in/cse/internet-pages/phrangboklang"
+      }
+    ],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-82",
+    "sourceOrder": 21,
+    "rawDate": "24.04.2024",
+    "date": "2024-04-24",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Manju R. submitted her Ph.D thesis.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-81",
+    "sourceOrder": 22,
+    "rawDate": "04.04.2024",
+    "date": "2024-04-04",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Paper by Sivakumar et al. accepted for publication in ACM TODAES.",
+    "links": [
+      {
+        "text": "ACM TODAES",
+        "url": "https://dl.acm.org/doi/10.1145/3639821"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-80",
+    "sourceOrder": 23,
+    "rawDate": "01.04.2024",
+    "date": "2024-04-01",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "John Jose is nominated as Local Organizing Chair of IEEE ANTS 2024.",
+    "links": [
+      {
+        "text": "IEEE ANTS 2024",
+        "url": "https://ants2024.ieee-ants.org/committees/organizing-committee"
+      }
+    ],
+    "category": "APPOINTMENT",
+    "categoryRule": "role keywords"
+  },
+  {
+    "seedKey": "news-79",
+    "sourceOrder": 24,
+    "rawDate": "30.03.2024",
+    "date": "2024-03-30",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Paper by Amit Puri et al. accepted for publication in 38th ACM SIGSIM-PADS 2024.",
+    "links": [
+      {
+        "text": "38th ACM SIGSIM-PADS 2024",
+        "url": "https://sigsim.acm.org/conf/pads/2024/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-78",
+    "sourceOrder": 25,
+    "rawDate": "23.02.2024",
+    "date": "2024-02-23",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Amit Puri received an offer from AMD Bangalore as Senior Silicon Design Engineer.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-77",
+    "sourceOrder": 26,
+    "rawDate": "11.02.2024",
+    "date": "2024-02-11",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "John Jose received the COMSYS Young Achiever Award.",
+    "links": [
+      {
+        "text": "COMSYS Young Achiever Award",
+        "url": "https://comsystrust.org/comsys-foundation-day-2024-celebrations/"
+      }
+    ],
+    "category": "AWARD",
+    "categoryRule": "award keywords"
+  },
+  {
+    "seedKey": "news-76",
+    "sourceOrder": 27,
+    "rawDate": "01.02.2024",
+    "date": "2024-02-01",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "John Jose is organizing INAE-SERB Pedagogy workshop on Teaching and Research during 15-16 March, 2024.",
+    "links": [
+      {
+        "text": "INAE-SERB Pedagogy workshop on Teaching and Research",
+        "url": "https://www.iitg.ac.in/johnjose/inae.html"
+      }
+    ],
+    "category": "EVENT",
+    "categoryRule": "event keywords"
+  },
+  {
+    "seedKey": "news-75",
+    "sourceOrder": 28,
+    "rawDate": "04.02.2024",
+    "date": "2024-02-04",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "John Jose is re-appointed as the Vice Chair-Industry Academia Collaboration of IEEE India Council for the year 2024.",
+    "links": [
+      {
+        "text": "IEEE India Council",
+        "url": "https://ieeeindiacouncil.org/executive-committee-2023/"
+      }
+    ],
+    "category": "APPOINTMENT",
+    "categoryRule": "role keywords"
+  },
+  {
+    "seedKey": "news-74",
+    "sourceOrder": 29,
+    "rawDate": "13.01.2024",
+    "date": "2024-01-13",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Paper by Rose Kunthara et al. accepted in World Scientific Journal of Circuits, Systems & Computers",
+    "links": [
+      {
+        "text": "Journal of Circuits, Systems & Computers",
+        "url": "https://www.worldscientific.com/doi/epdf/10.1142/S0218126624502074"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-73",
+    "sourceOrder": 30,
+    "rawDate": "12.01.2024",
+    "date": "2024-01-12",
+    "dateValid": true,
+    "year": 2024,
+    "dateNote": null,
+    "text": "Work submitted by Syam Sankar accepted in Ph.D Forum of DATE 2024 Valencia, Spain.",
+    "links": [
+      {
+        "text": "DATE 2024",
+        "url": "https://www.date-conference.com/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-72",
+    "sourceOrder": 31,
+    "rawDate": "19.12.2023",
+    "date": "2023-12-19",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "John Jose served as a session chair in MCSoC-2023 conference held at SUTD, Singapore.",
+    "links": [
+      {
+        "text": "MCSoC-2023",
+        "url": "https://www.mcsoc-forum.org/"
+      }
+    ],
+    "category": "TALK",
+    "categoryRule": "talk/visit keywords"
+  },
+  {
+    "seedKey": "news-71",
+    "sourceOrder": 32,
+    "rawDate": "18.12.2023",
+    "date": "2023-12-18",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "MARS Lab team consiting of John Jose, Ruchika Gupta, Amit Puri and Syam Sankar visited NUS Singapore for invited talks.",
+    "links": [],
+    "category": "TALK",
+    "categoryRule": "talk/visit keywords"
+  },
+  {
+    "seedKey": "news-70",
+    "sourceOrder": 33,
+    "rawDate": "12.12.2023",
+    "date": "2023-12-12",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Paper by Syam Sankar et al. accepted for publication in ACM-TODAES.",
+    "links": [
+      {
+        "text": "ACM-TODAES",
+        "url": "https://dl.acm.org/doi/10.1145/3639821"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-69",
+    "sourceOrder": 34,
+    "rawDate": "01.11.2023",
+    "date": "2023-11-01",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "John Jose is serving as Fellowship co-chair of VLSI Design conference to be held at Kolkata from 6 to 10, January 2024.",
+    "links": [],
+    "category": "APPOINTMENT",
+    "categoryRule": "role keywords"
+  },
+  {
+    "seedKey": "news-68",
+    "sourceOrder": 35,
+    "rawDate": "31.10.2023",
+    "date": "2023-10-31",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Paper by Sachin Bagga et al. accepted in MCSoC-2023 to be held in Singapore.",
+    "links": [
+      {
+        "text": "MCSoC-2023",
+        "url": "https://www.mcsoc-forum.org/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-67",
+    "sourceOrder": 36,
+    "rawDate": "30.10.2023",
+    "date": "2023-10-30",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Paper by Syam Sankar et al. accepted for publication in IEEE-ESL.",
+    "links": [
+      {
+        "text": "IEEE-ESL",
+        "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4563995"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-66",
+    "sourceOrder": 37,
+    "rawDate": "28.09.2023",
+    "date": "2023-09-28",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Paper by Manju R. et al. accepted for publication in Elsevier-JSA.",
+    "links": [
+      {
+        "text": "Elsevier-JSA",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1383762123001856"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-65",
+    "sourceOrder": 38,
+    "rawDate": "20.09.2023",
+    "date": "2023-09-20",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Paper by Dipika Deb et al. received best paper award in CASES @ ESWEEK held in Hamburg, Germany.",
+    "links": [
+      {
+        "text": "CASES @ ESWEEK",
+        "url": "https://esweek.org/archive/"
+      }
+    ],
+    "category": "AWARD",
+    "categoryRule": "award keywords"
+  },
+  {
+    "seedKey": "news-64",
+    "sourceOrder": 39,
+    "rawDate": "23.08.2022",
+    "date": "2022-08-23",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": "Out of sequence: list is newest-first but this date (23.08.2022) sits 360 days away from its neighbours; possible typo.",
+    "text": "Paper by Sivakumar et al. accepted in Ph.D Forum Track of VLSI-SoC-2023.",
+    "links": [
+      {
+        "text": "VLSI-SoC-2023",
+        "url": "https://sites.google.com/view/vlsi-soc2023/home"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-63",
+    "sourceOrder": 40,
+    "rawDate": "18.08.2023",
+    "date": "2023-08-18",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Paper by Syam Sankar et al accepted in ISOCC-2023 to be held in Jeju Island, South Korea.",
+    "links": [
+      {
+        "text": "ISOCC-2023",
+        "url": "https://isocc.org/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-62",
+    "sourceOrder": 41,
+    "rawDate": "11.08.2023",
+    "date": "2023-08-11",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Paper by Amit Puri et al. accepted in SBAC-PAD-2023 to be held in Porto Alegre, Brazil.",
+    "links": [
+      {
+        "text": "SBAC-PAD-2023",
+        "url": "https://cradrs.github.io/sbacpad2023/venue/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-61",
+    "sourceOrder": 42,
+    "rawDate": "10.08.2023",
+    "date": "2023-08-10",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Papers by Syam Sankar et al., Amit Puri et al., and Josna V.R. et al. accepted in MCSoC-2023 to be held in Singapore.",
+    "links": [
+      {
+        "text": "MCSoC-2023",
+        "url": "https://www.mcsoc-forum.org/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-60",
+    "sourceOrder": 43,
+    "rawDate": "09.08.2023",
+    "date": "2023-08-09",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Amit Puri and Syam Sankar received travel grant from CEDA for attending Ph.D Forum @ ESWEEKin Hamburg, Germany.",
+    "links": [
+      {
+        "text": "Ph.D Forum @ ESWEEK",
+        "url": "https://esweek.org/cases/"
+      }
+    ],
+    "category": "AWARD",
+    "categoryRule": "award keywords"
+  },
+  {
+    "seedKey": "news-59",
+    "sourceOrder": 44,
+    "rawDate": "08.08.2023",
+    "date": "2023-08-08",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Paper by Sivakumar S. et al acccepted for publication in ACM-TODAES.",
+    "links": [
+      {
+        "text": "ACM-TODAES",
+        "url": "https://dl.acm.org/journal/todaes"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-58",
+    "sourceOrder": 45,
+    "rawDate": "05.08.2023",
+    "date": "2023-08-05",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "John Jose was invited for a presentation at CSA department, IISc Bangalore as an invited speaker.",
+    "links": [
+      {
+        "text": "CSA department, IISc Bangalore",
+        "url": "https://www.csa.iisc.ac.in/"
+      }
+    ],
+    "category": "TALK",
+    "categoryRule": "talk/visit keywords"
+  },
+  {
+    "seedKey": "news-57",
+    "sourceOrder": 46,
+    "rawDate": "04.08.2023",
+    "date": "2023-08-04",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "MoU signed between between Qualcomm India and IEEE India Council under the aegis of John Jose, IEEE IC Vice-Chair.",
+    "links": [],
+    "category": "PROJECT",
+    "categoryRule": "project/funding keywords"
+  },
+  {
+    "seedKey": "news-56",
+    "sourceOrder": 47,
+    "rawDate": "23.07.2023",
+    "date": "2023-07-23",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "NPTEL Online Course on Multicore Computer Architecture [Last date of Enrollment: 31.08.2022]",
+    "links": [
+      {
+        "text": "Multicore Computer Architecture",
+        "url": "https://onlinecourses.nptel.ac.in/noc23_cs113/preview"
+      }
+    ],
+    "category": "COURSE",
+    "categoryRule": "NPTEL"
+  },
+  {
+    "seedKey": "news-55",
+    "sourceOrder": 48,
+    "rawDate": "21.07.2023",
+    "date": "2023-07-21",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Works by Syam Sankar, Amit Puri and Dipika Deb acccepted in Ph.D Forum @ ESWEEK 2023 in Hamburg, Germany.",
+    "links": [
+      {
+        "text": "Ph.D Forum @ ESWEEK 2023",
+        "url": "https://esweek.org/esweek-ph-d-forum-and-recruitment-events/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-54",
+    "sourceOrder": 49,
+    "rawDate": "14.07.2023",
+    "date": "2023-07-14",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Paper by Thejaswini P. et al acccepted in TENCON-2023 to be held in Chiang Mai, Thailand.",
+    "links": [
+      {
+        "text": "TENCON-2023",
+        "url": "https://www.tencon2023.org/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-53",
+    "sourceOrder": 50,
+    "rawDate": "01.07.2023",
+    "date": "2023-07-01",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Paper by Dipika Deb et al acccepted as best paper candidate in CASES @ ESWEEK to be held in Hamburg, Germany.",
+    "links": [
+      {
+        "text": "CASES @ ESWEEK",
+        "url": "https://esweek.org/cases/"
+      }
+    ],
+    "category": "AWARD",
+    "categoryRule": "award keywords"
+  },
+  {
+    "seedKey": "news-52",
+    "sourceOrder": 51,
+    "rawDate": "25.06.2023",
+    "date": "2023-06-25",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Syam Sankar received the best student research forum poster in IEEE GCON-2023. Congrats Syam.",
+    "links": [
+      {
+        "text": "IEEE GCON-2023",
+        "url": "https://event.iitg.ac.in/GCON2023/"
+      }
+    ],
+    "category": "AWARD",
+    "categoryRule": "award keywords"
+  },
+  {
+    "seedKey": "news-51",
+    "sourceOrder": 52,
+    "rawDate": "17.04.2023",
+    "date": "2023-04-17",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Sivakumar S. joined as senior engineer in Vayavya Labs, Bangalore. Best wishes Siva.",
+    "links": [
+      {
+        "text": "Vayavya Labs",
+        "url": "https://vayavyalabs.com/"
+      }
+    ],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-50",
+    "sourceOrder": 53,
+    "rawDate": "03.03.2023",
+    "date": "2023-03-03",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "Paper by Maurizio Palesi et al. accepted in ADOPT-23 workshop held in conjucntion with IEEE-IPDPS-2023..",
+    "links": [
+      {
+        "text": "ADOPT-23 workshop held in conjucntion with IEEE-IPDPS-2023.",
+        "url": "https://www.ipdps.org/ipdps2023/2023-workshops.html"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-49",
+    "sourceOrder": 54,
+    "rawDate": "03.02.2023",
+    "date": "2023-02-03",
+    "dateValid": true,
+    "year": 2023,
+    "dateNote": null,
+    "text": "John Jose is re-appointed as the Vice Chair-Industry Academia Collaboration of IEEE India Council for the year 2023.",
+    "links": [
+      {
+        "text": "IEEE India Council",
+        "url": "https://ieeeindiacouncil.org/executive-committee-2023/"
+      }
+    ],
+    "category": "APPOINTMENT",
+    "categoryRule": "role keywords"
+  },
+  {
+    "seedKey": "news-48",
+    "sourceOrder": 55,
+    "rawDate": "12.12.2022",
+    "date": "2022-12-12",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Joint project in Hardware Security with Dr. Manimeghalai R., PSGiTech, Coimbatore got R&D funding under SERB - TARE scheme.",
+    "links": [],
+    "category": "PROJECT",
+    "categoryRule": "project/funding keywords"
+  },
+  {
+    "seedKey": "news-47",
+    "sourceOrder": 56,
+    "rawDate": "11.11.2022",
+    "date": "2022-11-11",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "John Jose is moderating the panel discussion on IEEE India Council Industrial Conclave at Chandigarh University.",
+    "links": [
+      {
+        "text": "IEEE India Council Industrial Conclave",
+        "url": "http://www.iitg.ac.in/johnjose/Brochures/IEEE_CU.jfif"
+      }
+    ],
+    "category": "EVENT",
+    "categoryRule": "event keywords"
+  },
+  {
+    "seedKey": "news-46",
+    "sourceOrder": 57,
+    "rawDate": "24.10.2022",
+    "date": "2022-10-24",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Paper by Amit Puri et al. accepted in IEEE HPCC-2022.",
+    "links": [
+      {
+        "text": "IEEE HPCC-2022",
+        "url": "http://www.ieee-hpcc.org/2022/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-45",
+    "sourceOrder": 58,
+    "rawDate": "28.09.2022",
+    "date": "2022-09-28",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Paper by Neethu K. et al. is accepted in IEEE INDICON-2022.",
+    "links": [
+      {
+        "text": "IEEE INDICON-2022",
+        "url": "https://www.indicon2022.org/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-44",
+    "sourceOrder": 59,
+    "rawDate": "30.08.2022",
+    "date": "2022-08-30",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Paper by Sudeep Paricha et al. is accepted in NOCS-2022 and publication in IEEE-Design and Test journal.",
+    "links": [
+      {
+        "text": "NOCS-2022",
+        "url": "https://nocs2022.github.io/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-43",
+    "sourceOrder": 60,
+    "rawDate": "18.08.2022",
+    "date": "2022-08-18",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Papers by Manjari Saha et al. and Manju R. et al accepted in NoCArc-2022.",
+    "links": [
+      {
+        "text": "NoCArc-2022",
+        "url": "https://www.nocarc.org/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-42",
+    "sourceOrder": 61,
+    "rawDate": "10.08.2022",
+    "date": "2022-08-10",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "SPARC Workshop on Scaling Blockchains: From Bitcoin to the Lightning Network, August 23-25, 2022.",
+    "links": [
+      {
+        "text": "Scaling Blockchains: From Bitcoin to the Lightning Network",
+        "url": "https://www.iitg.ac.in/johnjose/sparc6.html"
+      }
+    ],
+    "category": "EVENT",
+    "categoryRule": "event keywords"
+  },
+  {
+    "seedKey": "news-41",
+    "sourceOrder": 62,
+    "rawDate": "16.07.2022",
+    "date": "2022-07-16",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Papers by Mohammad H. Khan et al., Yogesh Kumar et al. and Akshay Sarman et al. accepted in VLSI-SoC-2022.",
+    "links": [
+      {
+        "text": "VLSI-SoC-2022",
+        "url": "https://vlsisoc2022.com/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-40",
+    "sourceOrder": 63,
+    "rawDate": "25.06.2022",
+    "date": "2022-06-25",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "NPTEL Online Course on Multicore Computer Architecture - Storage and Interconnects [Last date of Enrollment: 01.08.2022]",
+    "links": [
+      {
+        "text": "Multicore Computer Architecture - Storage and Interconnects",
+        "url": "https://onlinecourses.nptel.ac.in/noc22_cs110/preview"
+      }
+    ],
+    "category": "COURSE",
+    "categoryRule": "NPTEL"
+  },
+  {
+    "seedKey": "news-39",
+    "sourceOrder": 64,
+    "rawDate": "23.06.2022",
+    "date": "2022-06-23",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "John Jose is serving as TPC Co-chair of 15th International Workshop on NoC [NoCArc-2022] to be held at Chicago, USA.",
+    "links": [
+      {
+        "text": "[NoCArc-2022]",
+        "url": "http://www.iitg.ac.in/johnjose/Brochures/NoCArc22_CFP_Flyer.pdf"
+      }
+    ],
+    "category": "EVENT",
+    "categoryRule": "event keywords"
+  },
+  {
+    "seedKey": "news-38",
+    "sourceOrder": 65,
+    "rawDate": "17.06.2022",
+    "date": "2022-06-17",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Abhijit Das received the Best Ph.D thesis (CSE) in the 24th convocation of IIT Guwahati.",
+    "links": [],
+    "category": "AWARD",
+    "categoryRule": "award keywords"
+  },
+  {
+    "seedKey": "news-37",
+    "sourceOrder": 66,
+    "rawDate": "23.06.2022",
+    "date": "2022-06-23",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Ruchika Gupta presented in Young Researcher's Forum of IVPC-2022 on 23.06.2022.",
+    "links": [
+      {
+        "text": "IVPC-2022",
+        "url": "https://iseapmu.in/virtualconclave/ivpc2022"
+      }
+    ],
+    "category": "OTHER",
+    "categoryRule": "no rule matched"
+  },
+  {
+    "seedKey": "news-36",
+    "sourceOrder": 67,
+    "rawDate": "02.06.2022",
+    "date": "2022-06-02",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Dipika Deb received an offer for the post of Assistant Professor at IIT Mandi.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-35",
+    "sourceOrder": 68,
+    "rawDate": "25.05.2022",
+    "date": "2022-05-25",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "ISEA Project Security workshops at JSSATE Bengaluru & JSSSTU Mysuru.",
+    "links": [
+      {
+        "text": "JSSATE Bengaluru",
+        "url": "http://www.iitg.ac.in/johnjose/Brochures/ISEA_JSSATEB.pdf"
+      },
+      {
+        "text": "JSSSTU Mysuru",
+        "url": "http://www.iitg.ac.in/johnjose/Brochures/ISEA_ISEA_JSSSTU.pdf"
+      }
+    ],
+    "category": "EVENT",
+    "categoryRule": "event keywords"
+  },
+  {
+    "seedKey": "news-34",
+    "sourceOrder": 69,
+    "rawDate": "22.05.2022",
+    "date": "2022-05-22",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Paper by Abhijit Das et al. accepted in Student Research Forum Track of ISVLSI-2022.",
+    "links": [
+      {
+        "text": "Student Research Forum Track of ISVLSI-2022",
+        "url": "http://www.eng.ucy.ac.cy/theocharides/isvlsi22/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-33",
+    "sourceOrder": 70,
+    "rawDate": "17.05.2022",
+    "date": "2022-05-17",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Dipika Deb defended her Ph D. thesis. Congratulations Dr. Dipika.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-32",
+    "sourceOrder": 71,
+    "rawDate": "08.05.2022",
+    "date": "2022-05-08",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Paper by Manju R. et al. accepted for publication in ISVLSI-2022.",
+    "links": [
+      {
+        "text": "ISVLSI-2022",
+        "url": "http://www.eng.ucy.ac.cy/theocharides/isvlsi22/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-31",
+    "sourceOrder": 72,
+    "rawDate": "25.04.2022",
+    "date": "2022-04-25",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "ISEA Project Security workshop at Cochin University.",
+    "links": [
+      {
+        "text": "Cochin University",
+        "url": "http://www.iitg.ac.in/johnjose/Brochures/ISEA_CUSAT_May2022.pdf"
+      }
+    ],
+    "category": "EVENT",
+    "categoryRule": "event keywords"
+  },
+  {
+    "seedKey": "news-30",
+    "sourceOrder": 73,
+    "rawDate": "12.04.2022",
+    "date": "2022-04-12",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Syam Sankar selected as The Prime Minister's Researh Fellow (PMRF) of December 2021 cycle.",
+    "links": [
+      {
+        "text": "The Prime Minister's Researh Fellow (PMRF)",
+        "url": "https://www.pmrf.in/"
+      }
+    ],
+    "category": "AWARD",
+    "categoryRule": "award keywords"
+  },
+  {
+    "seedKey": "news-29",
+    "sourceOrder": 74,
+    "rawDate": "01.04.2022",
+    "date": "2022-04-01",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Papers by Ruchika Gupta et al. and Rose G. Kunthara et al. accepted for publication in GLSVLSI-2022.",
+    "links": [
+      {
+        "text": "GLSVLSI-2022",
+        "url": "https://www.glsvlsi.org/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-28",
+    "sourceOrder": 75,
+    "rawDate": "15.03.2022",
+    "date": "2022-03-15",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "ISEA Project Security workshops at BIT Meerut and SRMIST Ghaziabad.",
+    "links": [
+      {
+        "text": "BIT Meerut",
+        "url": "http://www.iitg.ac.in/johnjose/Brochures/ISEA_BITMeerut.pdf"
+      },
+      {
+        "text": "SRMIST Ghaziabad",
+        "url": "http://www.iitg.ac.in/johnjose/Brochures/ISEA-SRMIST.pdf"
+      }
+    ],
+    "category": "EVENT",
+    "categoryRule": "event keywords"
+  },
+  {
+    "seedKey": "news-27",
+    "sourceOrder": 76,
+    "rawDate": "10.03.2022",
+    "date": "2022-03-10",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Papers by Sivakumar S. et al. and Sachin Bagga et al. accepted for publication in ISDCS-2022.",
+    "links": [],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-26",
+    "sourceOrder": 77,
+    "rawDate": "25.02.2022",
+    "date": "2022-02-25",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "NoC security project received SERB-Core Research Grant approval for 50.72 lakhs.",
+    "links": [],
+    "category": "PROJECT",
+    "categoryRule": "project/funding keywords"
+  },
+  {
+    "seedKey": "news-25",
+    "sourceOrder": 78,
+    "rawDate": "10.02.2022",
+    "date": "2022-02-10",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "Promotional Video of MARS Lab released Watch It Here.",
+    "links": [
+      {
+        "text": "Watch It Here",
+        "url": "https://tinyurl.com/y9qs9jl6"
+      }
+    ],
+    "category": "EVENT",
+    "categoryRule": "event keywords"
+  },
+  {
+    "seedKey": "news-24",
+    "sourceOrder": 79,
+    "rawDate": "09.02.2022",
+    "date": "2022-02-09",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "SPARC Workshop on Intelligent Multi-Core Systems, Feb 22-24, 2022.",
+    "links": [
+      {
+        "text": "Intelligent Multi-Core Systems",
+        "url": "https://www.iitg.ac.in/johnjose/sparc5.html"
+      }
+    ],
+    "category": "EVENT",
+    "categoryRule": "event keywords"
+  },
+  {
+    "seedKey": "news-23",
+    "sourceOrder": 80,
+    "rawDate": "01.02.2022",
+    "date": "2022-02-01",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "NPTEL Online Course on Advanced Computer Architecture",
+    "links": [
+      {
+        "text": "Advanced Computer Architecture",
+        "url": "https://onlinecourses.nptel.ac.in/noc22_cs10/preview"
+      }
+    ],
+    "category": "COURSE",
+    "categoryRule": "NPTEL"
+  },
+  {
+    "seedKey": "news-22",
+    "sourceOrder": 81,
+    "rawDate": "01.02.2022",
+    "date": "2022-02-01",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "John Jose joined the Editorial Board of IEEE-Embedded System Letters as Associate Editor.",
+    "links": [
+      {
+        "text": "Editorial Board of IEEE-Embedded System Letters",
+        "url": "https://ieee-ceda.org/publication/esl-publication/esl-editorial-board"
+      }
+    ],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-21",
+    "sourceOrder": 82,
+    "rawDate": "22.01.2022",
+    "date": "2022-01-22",
+    "dateValid": true,
+    "year": 2022,
+    "dateNote": null,
+    "text": "John Jose is appointed as the Vice Chair of IEEE India Council .",
+    "links": [
+      {
+        "text": "IEEE India Council",
+        "url": "https://site.ieee.org/indiacouncil/executive-committee-2022/"
+      }
+    ],
+    "category": "APPOINTMENT",
+    "categoryRule": "role keywords"
+  },
+  {
+    "seedKey": "news-20",
+    "sourceOrder": 83,
+    "rawDate": "26.12.2021",
+    "date": "2021-12-26",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Abhijit Das joined INRIA France as Post Doctoral Fellow.",
+    "links": [
+      {
+        "text": "INRIA France",
+        "url": "https://www.inria.fr/en"
+      }
+    ],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-19",
+    "sourceOrder": 84,
+    "rawDate": "01.12.2021",
+    "date": "2021-12-01",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Dipika Deb job joined Intel, Bangalore as Performance Architect.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-18",
+    "sourceOrder": 85,
+    "rawDate": "12.10.2021",
+    "date": "2021-10-12",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Abhijit Das defended his Ph D. thesis. Congratulations Dr. Abhijit.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-17",
+    "sourceOrder": 86,
+    "rawDate": "06.10.2021",
+    "date": "2021-10-06",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Paper by Mohammed Humam et al. is accepted for publication in NoCArc-2021.",
+    "links": [
+      {
+        "text": "NoCArc-2021",
+        "url": "https://www.nocarc.org/program"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-16",
+    "sourceOrder": 87,
+    "rawDate": "02.10.2021",
+    "date": "2021-10-02",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Paper by Thejaswini et al. is accepted for publication in INDICON-2021.",
+    "links": [
+      {
+        "text": "INDICON-2021",
+        "url": "https://www.ewh.ieee.org/r10/calcutta/indicon2021/index.html"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-15",
+    "sourceOrder": 88,
+    "rawDate": "24.07.2021",
+    "date": "2021-07-24",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Paper by Vedika J. Kulkarni et al. is accepted for publication in NOCS-2021.",
+    "links": [
+      {
+        "text": "NOCS-2021",
+        "url": "https://esweek.org/nocs/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-14",
+    "sourceOrder": 89,
+    "rawDate": "23.07.2021",
+    "date": "2021-07-23",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Dipika Deb submitted her Ph.D thesis.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-13",
+    "sourceOrder": 90,
+    "rawDate": "19.07.2021",
+    "date": "2021-07-19",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Abhijit Das joined AMD Bangalore as Silicon Design Engineer.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-12",
+    "sourceOrder": 91,
+    "rawDate": "01.07.2021",
+    "date": "2021-07-01",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Abhijit Das submitted his Ph.D thesis.",
+    "links": [],
+    "category": "STUDENTS",
+    "categoryRule": "student milestone keywords"
+  },
+  {
+    "seedKey": "news-11",
+    "sourceOrder": 92,
+    "rawDate": "09.06.2021",
+    "date": "2021-06-09",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Paper by Abhijit Das et al. is accepted for publication in IEEE Transactions on Very Large Scale Integration Systems..",
+    "links": [
+      {
+        "text": "IEEE Transactions on Very Large Scale Integration Systems.",
+        "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=92"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-10",
+    "sourceOrder": 93,
+    "rawDate": "07.06.2021",
+    "date": "2021-06-07",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Paper by Dipika Deb et al. is accepted for publication in IEEE Transactions on Parallel and Distributed Systems..",
+    "links": [
+      {
+        "text": "IEEE Transactions on Parallel and Distributed Systems.",
+        "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=71"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-9",
+    "sourceOrder": 94,
+    "rawDate": "07.06.2021",
+    "date": "2021-06-07",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Paper by Sivakumar S. et al. is accepted for publication in Great Lakes Symposium on VLSI..",
+    "links": [
+      {
+        "text": "Great Lakes Symposium on VLSI.",
+        "url": "https://www.glsvlsi.org/"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-8",
+    "sourceOrder": 95,
+    "rawDate": "15.05.2021",
+    "date": "2021-05-15",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Springer book chapter by Manju R. et al. is now available online.",
+    "links": [],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-7",
+    "sourceOrder": 96,
+    "rawDate": "07.04.2021",
+    "date": "2021-04-07",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "John Jose receives 2021 Qualcomm Faculty Award with a gift funding of US$ 15,000.",
+    "links": [
+      {
+        "text": "2021 Qualcomm Faculty Award",
+        "url": "http://www.iitg.ac.in/johnjose/Images/Qualcomm.jpg"
+      }
+    ],
+    "category": "AWARD",
+    "categoryRule": "award keywords"
+  },
+  {
+    "seedKey": "news-6",
+    "sourceOrder": 97,
+    "rawDate": "21.03.2021",
+    "date": "2021-03-21",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Paper by Abhijit Das et al. is accepted for publication in IEEE Transactions on Computers.",
+    "links": [
+      {
+        "text": "IEEE Transactions on Computers",
+        "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=12"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-5",
+    "sourceOrder": 98,
+    "rawDate": "01.03.2021",
+    "date": "2021-03-01",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Paper by by Rose G. Kunthara et al. is accepted for publication in Elsevier Nano Communication Networks.",
+    "links": [
+      {
+        "text": "Elsevier Nano Communication Networks",
+        "url": "https://www.journals.elsevier.com/nano-communication-networks"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-4",
+    "sourceOrder": 99,
+    "rawDate": "20.02.2021",
+    "date": "2021-02-20",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Paper by Abhijit Das et al. is accepted for publication in IEEE Consumer Electronics Magazine.",
+    "links": [
+      {
+        "text": "IEEE Consumer Electronics Magazine",
+        "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962380"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-3",
+    "sourceOrder": 100,
+    "rawDate": "05.01.2021",
+    "date": "2021-01-05",
+    "dateValid": true,
+    "year": 2021,
+    "dateNote": null,
+    "text": "Paper by Dipika Deb et al. is accepted for publication in ACM Transactions on Design Automation of Electronic Systems.",
+    "links": [
+      {
+        "text": "ACM Transactions on Design Automation of Electronic Systems",
+        "url": "https://dl.acm.org/journal/todaes"
+      }
+    ],
+    "category": "PUBLICATION",
+    "categoryRule": "accepted-paper keywords"
+  },
+  {
+    "seedKey": "news-2",
+    "sourceOrder": 101,
+    "rawDate": "17.06.2020",
+    "date": "2020-06-17",
+    "dateValid": true,
+    "year": 2020,
+    "dateNote": null,
+    "text": "Abhishek Kumar received the best M.Tech thesis (CSE) award from 2019-20 batch in the 22nd Convocation of IITG.",
+    "links": [],
+    "category": "AWARD",
+    "categoryRule": "award keywords"
+  },
+  {
+    "seedKey": "news-1",
+    "sourceOrder": 102,
+    "rawDate": "01.01.2020",
+    "date": "2020-01-01",
+    "dateValid": true,
+    "year": 2020,
+    "dateNote": null,
+    "text": "NPTEL Courses Playlists - Advanced Computer Architecture || Multi-Core Computer Architecture - Storage and Interconnects",
+    "links": [
+      {
+        "text": "Advanced Computer Architecture",
+        "url": "https://tinyurl.com/ycung9kz"
+      },
+      {
+        "text": "Multi-Core Computer Architecture - Storage and Interconnects",
+        "url": "https://tinyurl.com/uq748cn"
+      }
+    ],
+    "category": "COURSE",
+    "categoryRule": "NPTEL"
+  }
+]

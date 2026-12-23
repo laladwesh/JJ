@@ -1,0 +1,3409 @@
+{
+  "generatedAt": "2026-12-22T15:10:27.735Z",
+  "pages": [
+    {
+      "url": "https://www.iitg.ac.in/johnjose/",
+      "title": "John Jose",
+      "headings": [
+        {
+          "level": 2,
+          "text": "JOHN JOSE"
+        },
+        {
+          "level": 3,
+          "text": "Contact Details"
+        }
+      ],
+      "tableCount": 8,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/iit_logo.jpg",
+        "https://www.iitg.ac.in/johnjose/John_2020.jpg"
+      ],
+      "linkCount": 24,
+      "canonical": "",
+      "links": [
+        {
+          "text": "Home",
+          "href": "http://www.iitg.ac.in/johnjose/index.html"
+        },
+        {
+          "text": "News & Updates",
+          "href": "http://www.iitg.ac.in/johnjose/news.html"
+        },
+        {
+          "text": "Research",
+          "href": "http://www.iitg.ac.in/johnjose/publications.html"
+        },
+        {
+          "text": "Courses",
+          "href": "http://www.iitg.ac.in/johnjose/teaching.html"
+        },
+        {
+          "text": "Students",
+          "href": "http://www.iitg.ac.in/johnjose/students.html"
+        },
+        {
+          "text": "MARS Lab Video",
+          "href": "https://tinyurl.com/y9qs9jl6"
+        },
+        {
+          "text": "Short CV",
+          "href": "https://www.iitg.ac.in/johnjose/Brochures/John_shortprofile_2025.pdf"
+        },
+        {
+          "text": "DBLP",
+          "href": "http://dblp.uni-trier.de/pers/hd/j/Jose:John"
+        },
+        {
+          "text": "Google Scholar",
+          "href": "https://scholar.google.co.in/citations?hl=en&user=Zp4X1NsAAAAJ&view_op=list_works&gmla=AJsN-F7q-r-xt0S1lomjmEJCpjYUex81Sya5JSOuiTHKbCnE_T38nCO3eVt_sR7xMfKjTxfa6EzKzsamzNrh25JGepUyu7QDwA"
+        },
+        {
+          "text": "Scopus Author Profile",
+          "href": "https://www.scopus.com/authid/detail.uri?authorId=54882122100"
+        },
+        {
+          "text": "IRINS Faculty Profile",
+          "href": "https://iitg.irins.org/profile/128280"
+        },
+        {
+          "text": "(MARS) Lab",
+          "href": "https://www.iitg.ac.in/cseweb/marslab/"
+        },
+        {
+          "text": "here",
+          "href": "https://tinyurl.com/y9qs9jl6"
+        },
+        {
+          "text": "click here.",
+          "href": "http://www.iitg.ac.in/johnjose/publications.html"
+        },
+        {
+          "text": "Indian Institute of Technology Madras",
+          "href": "http://www.cse.iitm.ac.in/"
+        },
+        {
+          "text": "Vellore Institute of Technology",
+          "href": "http://www.vit.ac.in/"
+        },
+        {
+          "text": "College of Engineering Adoor",
+          "href": "http://www.ceadoor.ihrd.ac.in/"
+        },
+        {
+          "text": "Cochin University",
+          "href": "http://www.cusat.ac.in/"
+        },
+        {
+          "text": "IIT Guwahati,",
+          "href": "http://www.iitg.ac.in/cse/"
+        },
+        {
+          "text": "IIT Guwahati,",
+          "href": "http://www.iitg.ac.in/cse/"
+        },
+        {
+          "text": "IIT Guwahati,",
+          "href": "http://www.iitg.ac.in/cse/"
+        },
+        {
+          "text": "Rajagiri School of Engineering & Technology",
+          "href": "http://www.rajagiritech.ac.in/Home/Index.asp"
+        },
+        {
+          "text": "IIT Madras",
+          "href": "http://www.cse.iitm.ac.in/"
+        },
+        {
+          "text": "Viswajyothi College of Engineering and Technology",
+          "href": "http://vjcet.ac.in/"
+        }
+      ]
+    },
+    {
+      "url": "http://www.iitg.ac.in/johnjose/index.html",
+      "title": "John Jose",
+      "headings": [
+        {
+          "level": 2,
+          "text": "JOHN JOSE"
+        },
+        {
+          "level": 3,
+          "text": "Contact Details"
+        }
+      ],
+      "tableCount": 8,
+      "images": [
+        "http://www.iitg.ac.in/johnjose/iit_logo.jpg",
+        "http://www.iitg.ac.in/johnjose/John_2020.jpg"
+      ],
+      "linkCount": 24,
+      "canonical": "",
+      "links": [
+        {
+          "text": "Home",
+          "href": "http://www.iitg.ac.in/johnjose/index.html"
+        },
+        {
+          "text": "News & Updates",
+          "href": "http://www.iitg.ac.in/johnjose/news.html"
+        },
+        {
+          "text": "Research",
+          "href": "http://www.iitg.ac.in/johnjose/publications.html"
+        },
+        {
+          "text": "Courses",
+          "href": "http://www.iitg.ac.in/johnjose/teaching.html"
+        },
+        {
+          "text": "Students",
+          "href": "http://www.iitg.ac.in/johnjose/students.html"
+        },
+        {
+          "text": "MARS Lab Video",
+          "href": "https://tinyurl.com/y9qs9jl6"
+        },
+        {
+          "text": "Short CV",
+          "href": "http://www.iitg.ac.in/johnjose/Brochures/John_shortprofile_2025.pdf"
+        },
+        {
+          "text": "DBLP",
+          "href": "http://dblp.uni-trier.de/pers/hd/j/Jose:John"
+        },
+        {
+          "text": "Google Scholar",
+          "href": "https://scholar.google.co.in/citations?hl=en&user=Zp4X1NsAAAAJ&view_op=list_works&gmla=AJsN-F7q-r-xt0S1lomjmEJCpjYUex81Sya5JSOuiTHKbCnE_T38nCO3eVt_sR7xMfKjTxfa6EzKzsamzNrh25JGepUyu7QDwA"
+        },
+        {
+          "text": "Scopus Author Profile",
+          "href": "https://www.scopus.com/authid/detail.uri?authorId=54882122100"
+        },
+        {
+          "text": "IRINS Faculty Profile",
+          "href": "https://iitg.irins.org/profile/128280"
+        },
+        {
+          "text": "(MARS) Lab",
+          "href": "https://www.iitg.ac.in/cseweb/marslab/"
+        },
+        {
+          "text": "here",
+          "href": "https://tinyurl.com/y9qs9jl6"
+        },
+        {
+          "text": "click here.",
+          "href": "http://www.iitg.ac.in/johnjose/publications.html"
+        },
+        {
+          "text": "Indian Institute of Technology Madras",
+          "href": "http://www.cse.iitm.ac.in/"
+        },
+        {
+          "text": "Vellore Institute of Technology",
+          "href": "http://www.vit.ac.in/"
+        },
+        {
+          "text": "College of Engineering Adoor",
+          "href": "http://www.ceadoor.ihrd.ac.in/"
+        },
+        {
+          "text": "Cochin University",
+          "href": "http://www.cusat.ac.in/"
+        },
+        {
+          "text": "IIT Guwahati,",
+          "href": "http://www.iitg.ac.in/cse/"
+        },
+        {
+          "text": "IIT Guwahati,",
+          "href": "http://www.iitg.ac.in/cse/"
+        },
+        {
+          "text": "IIT Guwahati,",
+          "href": "http://www.iitg.ac.in/cse/"
+        },
+        {
+          "text": "Rajagiri School of Engineering & Technology",
+          "href": "http://www.rajagiritech.ac.in/Home/Index.asp"
+        },
+        {
+          "text": "IIT Madras",
+          "href": "http://www.cse.iitm.ac.in/"
+        },
+        {
+          "text": "Viswajyothi College of Engineering and Technology",
+          "href": "http://vjcet.ac.in/"
+        }
+      ]
+    },
+    {
+      "url": "http://www.iitg.ac.in/johnjose/news.html",
+      "title": "John Jose",
+      "headings": [
+        {
+          "level": 2,
+          "text": "JOHN JOSE"
+        },
+        {
+          "level": 3,
+          "text": "Contact Details"
+        }
+      ],
+      "tableCount": 3,
+      "images": [
+        "http://www.iitg.ac.in/johnjose/iit_logo.jpg",
+        "http://www.iitg.ac.in/johnjose/John_2020.jpg",
+        "http://www.iitg.ac.in/johnjose/new.gif"
+      ],
+      "linkCount": 84,
+      "canonical": "news.html",
+      "links": [
+        {
+          "text": "Home",
+          "href": "http://www.iitg.ac.in/johnjose/index.html"
+        },
+        {
+          "text": "News & Updates",
+          "href": "http://www.iitg.ac.in/johnjose/news.html"
+        },
+        {
+          "text": "Research",
+          "href": "http://www.iitg.ac.in/johnjose/publications.html"
+        },
+        {
+          "text": "Courses",
+          "href": "http://www.iitg.ac.in/johnjose/teaching.html"
+        },
+        {
+          "text": "Students",
+          "href": "http://www.iitg.ac.in/johnjose/students.html"
+        },
+        {
+          "text": "MARS Lab Video",
+          "href": "https://tinyurl.com/y9qs9jl6"
+        },
+        {
+          "text": "ACM JETC",
+          "href": "https://dl.acm.org/doi/10.1145/3725218"
+        },
+        {
+          "text": "5G-V2X and Network Security",
+          "href": "https://isea.gov.in/event.php/IVP20250122AQQD"
+        },
+        {
+          "text": "Center For Career Development,",
+          "href": "https://www.iitg.ac.in/ccd/ccd_team.html"
+        },
+        {
+          "text": "Skill Enhancement Workshop in Teaching and Research",
+          "href": "https://www.iitg.ac.in/johnjose/inae2.html"
+        },
+        {
+          "text": "VLSI Society of India,",
+          "href": "https://vsi.org.in/"
+        },
+        {
+          "text": "VLSI Design 2025",
+          "href": "https://vlsid.org/"
+        },
+        {
+          "text": "VLSI Design 2025",
+          "href": "https://vlsid.org/committee/"
+        },
+        {
+          "text": "NSSCE Palakkad",
+          "href": "https://www.nssce.ac.in/faculty-cse.php"
+        },
+        {
+          "text": "IEEE COINS 2024",
+          "href": "https://ieeexplore.ieee.org/document/10622599"
+        },
+        {
+          "text": "ISEA Phase-3",
+          "href": "https://isea.gov.in/"
+        },
+        {
+          "text": "CSE department, IIT Guwahati.",
+          "href": "https://www.iitg.ac.in/cse/internet-pages/phrangboklang"
+        },
+        {
+          "text": "ACM TODAES",
+          "href": "https://dl.acm.org/doi/10.1145/3639821"
+        },
+        {
+          "text": "IEEE ANTS 2024",
+          "href": "https://ants2024.ieee-ants.org/committees/organizing-committee"
+        },
+        {
+          "text": "38th ACM SIGSIM-PADS 2024",
+          "href": "https://sigsim.acm.org/conf/pads/2024/"
+        },
+        {
+          "text": "COMSYS Young Achiever Award",
+          "href": "https://comsystrust.org/comsys-foundation-day-2024-celebrations/"
+        },
+        {
+          "text": "INAE-SERB Pedagogy workshop on Teaching and Research",
+          "href": "https://www.iitg.ac.in/johnjose/inae.html"
+        },
+        {
+          "text": "IEEE India Council",
+          "href": "https://ieeeindiacouncil.org/executive-committee-2023/"
+        },
+        {
+          "text": "Journal of Circuits, Systems & Computers",
+          "href": "https://www.worldscientific.com/doi/epdf/10.1142/S0218126624502074"
+        },
+        {
+          "text": "DATE 2024",
+          "href": "https://www.date-conference.com/"
+        },
+        {
+          "text": "MCSoC-2023",
+          "href": "https://www.mcsoc-forum.org/"
+        },
+        {
+          "text": "ACM-TODAES",
+          "href": "https://dl.acm.org/doi/10.1145/3639821"
+        },
+        {
+          "text": "MCSoC-2023",
+          "href": "https://www.mcsoc-forum.org/"
+        },
+        {
+          "text": "IEEE-ESL",
+          "href": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4563995"
+        },
+        {
+          "text": "Elsevier-JSA",
+          "href": "https://www.sciencedirect.com/science/article/abs/pii/S1383762123001856"
+        },
+        {
+          "text": "CASES @ ESWEEK",
+          "href": "https://esweek.org/archive/"
+        },
+        {
+          "text": "VLSI-SoC-2023",
+          "href": "https://sites.google.com/view/vlsi-soc2023/home"
+        },
+        {
+          "text": "ISOCC-2023",
+          "href": "https://isocc.org/"
+        },
+        {
+          "text": "SBAC-PAD-2023",
+          "href": "https://cradrs.github.io/sbacpad2023/venue/"
+        },
+        {
+          "text": "MCSoC-2023",
+          "href": "https://www.mcsoc-forum.org/"
+        },
+        {
+          "text": "Ph.D Forum @ ESWEEK",
+          "href": "https://esweek.org/cases/"
+        },
+        {
+          "text": "ACM-TODAES",
+          "href": "https://dl.acm.org/journal/todaes"
+        },
+        {
+          "text": "CSA department, IISc Bangalore",
+          "href": "https://www.csa.iisc.ac.in/"
+        },
+        {
+          "text": "Multicore Computer Architecture",
+          "href": "https://onlinecourses.nptel.ac.in/noc23_cs113/preview"
+        },
+        {
+          "text": "Ph.D Forum @ ESWEEK 2023",
+          "href": "https://esweek.org/esweek-ph-d-forum-and-recruitment-events/"
+        },
+        {
+          "text": "TENCON-2023",
+          "href": "https://www.tencon2023.org/"
+        },
+        {
+          "text": "CASES @ ESWEEK",
+          "href": "https://esweek.org/cases/"
+        },
+        {
+          "text": "IEEE GCON-2023",
+          "href": "https://event.iitg.ac.in/GCON2023/"
+        },
+        {
+          "text": "Vayavya Labs",
+          "href": "https://vayavyalabs.com/"
+        },
+        {
+          "text": "ADOPT-23 workshop held in conjucntion with IEEE-IPDPS-2023.",
+          "href": "https://www.ipdps.org/ipdps2023/2023-workshops.html"
+        },
+        {
+          "text": "IEEE India Council",
+          "href": "https://ieeeindiacouncil.org/executive-committee-2023/"
+        },
+        {
+          "text": "IEEE India Council Industrial Conclave",
+          "href": "http://www.iitg.ac.in/johnjose/Brochures/IEEE_CU.jfif"
+        },
+        {
+          "text": "IEEE HPCC-2022",
+          "href": "http://www.ieee-hpcc.org/2022/"
+        },
+        {
+          "text": "IEEE INDICON-2022",
+          "href": "https://www.indicon2022.org/"
+        },
+        {
+          "text": "NOCS-2022",
+          "href": "https://nocs2022.github.io/"
+        },
+        {
+          "text": "NoCArc-2022",
+          "href": "https://www.nocarc.org/"
+        },
+        {
+          "text": "Scaling Blockchains: From Bitcoin to the Lightning Network",
+          "href": "https://www.iitg.ac.in/johnjose/sparc6.html"
+        },
+        {
+          "text": "VLSI-SoC-2022",
+          "href": "https://vlsisoc2022.com/"
+        },
+        {
+          "text": "Multicore Computer Architecture - Storage and Interconnects",
+          "href": "https://onlinecourses.nptel.ac.in/noc22_cs110/preview"
+        },
+        {
+          "text": "[NoCArc-2022]",
+          "href": "http://www.iitg.ac.in/johnjose/Brochures/NoCArc22_CFP_Flyer.pdf"
+        },
+        {
+          "text": "IVPC-2022",
+          "href": "https://iseapmu.in/virtualconclave/ivpc2022"
+        },
+        {
+          "text": "JSSATE Bengaluru",
+          "href": "http://www.iitg.ac.in/johnjose/Brochures/ISEA_JSSATEB.pdf"
+        },
+        {
+          "text": "JSSSTU Mysuru",
+          "href": "http://www.iitg.ac.in/johnjose/Brochures/ISEA_ISEA_JSSSTU.pdf"
+        },
+        {
+          "text": "Student Research Forum Track of ISVLSI-2022",
+          "href": "http://www.eng.ucy.ac.cy/theocharides/isvlsi22/"
+        },
+        {
+          "text": "ISVLSI-2022",
+          "href": "http://www.eng.ucy.ac.cy/theocharides/isvlsi22/"
+        },
+        {
+          "text": "Cochin University",
+          "href": "http://www.iitg.ac.in/johnjose/Brochures/ISEA_CUSAT_May2022.pdf"
+        },
+        {
+          "text": "The Prime Minister's Researh Fellow (PMRF)",
+          "href": "https://www.pmrf.in/"
+        },
+        {
+          "text": "GLSVLSI-2022",
+          "href": "https://www.glsvlsi.org/"
+        },
+        {
+          "text": "BIT Meerut",
+          "href": "http://www.iitg.ac.in/johnjose/Brochures/ISEA_BITMeerut.pdf"
+        },
+        {
+          "text": "SRMIST Ghaziabad",
+          "href": "http://www.iitg.ac.in/johnjose/Brochures/ISEA-SRMIST.pdf"
+        },
+        {
+          "text": "Watch It Here",
+          "href": "https://tinyurl.com/y9qs9jl6"
+        },
+        {
+          "text": "Intelligent Multi-Core Systems",
+          "href": "https://www.iitg.ac.in/johnjose/sparc5.html"
+        },
+        {
+          "text": "Advanced Computer Architecture",
+          "href": "https://onlinecourses.nptel.ac.in/noc22_cs10/preview"
+        },
+        {
+          "text": "Editorial Board of IEEE-Embedded System Letters",
+          "href": "https://ieee-ceda.org/publication/esl-publication/esl-editorial-board"
+        },
+        {
+          "text": "IEEE India Council",
+          "href": "https://site.ieee.org/indiacouncil/executive-committee-2022/"
+        },
+        {
+          "text": "INRIA France",
+          "href": "https://www.inria.fr/en"
+        },
+        {
+          "text": "NoCArc-2021",
+          "href": "https://www.nocarc.org/program"
+        },
+        {
+          "text": "INDICON-2021",
+          "href": "https://www.ewh.ieee.org/r10/calcutta/indicon2021/index.html"
+        },
+        {
+          "text": "NOCS-2021",
+          "href": "https://esweek.org/nocs/"
+        },
+        {
+          "text": "IEEE Transactions on Very Large Scale Integration Systems.",
+          "href": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=92"
+        },
+        {
+          "text": "IEEE Transactions on Parallel and Distributed Systems.",
+          "href": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=71"
+        },
+        {
+          "text": "Great Lakes Symposium on VLSI.",
+          "href": "https://www.glsvlsi.org/"
+        },
+        {
+          "text": "2021 Qualcomm Faculty Award",
+          "href": "http://www.iitg.ac.in/johnjose/Images/Qualcomm.jpg"
+        },
+        {
+          "text": "IEEE Transactions on Computers",
+          "href": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=12"
+        },
+        {
+          "text": "Elsevier Nano Communication Networks",
+          "href": "https://www.journals.elsevier.com/nano-communication-networks"
+        },
+        {
+          "text": "IEEE Consumer Electronics Magazine",
+          "href": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962380"
+        },
+        {
+          "text": "ACM Transactions on Design Automation of Electronic Systems",
+          "href": "https://dl.acm.org/journal/todaes"
+        },
+        {
+          "text": "Advanced Computer Architecture",
+          "href": "https://tinyurl.com/ycung9kz"
+        },
+        {
+          "text": "Multi-Core Computer Architecture - Storage and Interconnects",
+          "href": "https://tinyurl.com/uq748cn"
+        }
+      ]
+    },
+    {
+      "url": "http://www.iitg.ac.in/johnjose/publications.html",
+      "title": "John Jose",
+      "headings": [
+        {
+          "level": 2,
+          "text": "JOHN JOSE"
+        },
+        {
+          "level": 3,
+          "text": "Contact Details"
+        }
+      ],
+      "tableCount": 6,
+      "images": [
+        "http://www.iitg.ac.in/johnjose/iit_logo.jpg",
+        "http://www.iitg.ac.in/johnjose/John_2020.jpg",
+        "http://www.iitg.ac.in/johnjose/new.gif",
+        "http://www.iitg.ac.in/johnjose/new.gif",
+        "http://www.iitg.ac.in/johnjose/new.gif",
+        "http://www.iitg.ac.in/johnjose/new.gif",
+        "http://www.iitg.ac.in/johnjose/new.gif",
+        "http://www.iitg.ac.in/johnjose/new.gif",
+        "http://www.iitg.ac.in/johnjose/new.gif",
+        "http://www.iitg.ac.in/johnjose/new.gif"
+      ],
+      "linkCount": 224,
+      "canonical": "publications.html",
+      "links": [
+        {
+          "text": "Home",
+          "href": "http://www.iitg.ac.in/johnjose/index.html"
+        },
+        {
+          "text": "News & Updates",
+          "href": "http://www.iitg.ac.in/johnjose/news.html"
+        },
+        {
+          "text": "Research",
+          "href": "http://www.iitg.ac.in/johnjose/publications.html"
+        },
+        {
+          "text": "Courses",
+          "href": "http://www.iitg.ac.in/johnjose/teaching.html"
+        },
+        {
+          "text": "Students",
+          "href": "http://www.iitg.ac.in/johnjose/students.html"
+        },
+        {
+          "text": "MARS Lab Video",
+          "href": "https://tinyurl.com/y9qs9jl6"
+        },
+        {
+          "text": "Information Security Education and Awareness [Phase III]",
+          "href": "https://isea.gov.in/"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Dr. T. Venkatesh",
+          "href": "https://www.iitg.ac.in/t.venkat/"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Dr. Gaurav Trivedi",
+          "href": "https://www.iitg.ac.in/trivedi/"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Dr. Arun Ashok",
+          "href": "https://www.linkedin.com/in/arun-ashok/"
+        },
+        {
+          "text": "Silizium Circuits Pvt. Ltd.",
+          "href": "https://siliziumcircuits.com/"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Prof. Manimeghalai R.",
+          "href": "https://psgitech.irins.org/profile/223442"
+        },
+        {
+          "text": "PSGiTech, Coimbatore.",
+          "href": "http://www.psgitech.ac.in/"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Prof. Sukumar Nandi",
+          "href": "https://www.iitg.ac.in/sukumar/"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Dr. T. Venkatesh",
+          "href": "https://www.iitg.ac.in/t.venkat/"
+        },
+        {
+          "text": "Dr. Alessandro Cilardo",
+          "href": "http://www.cilardo.info/"
+        },
+        {
+          "text": "Dr. Amit Kumar Singh",
+          "href": "https://www.essex.ac.uk/people/singh42308/amit-singh"
+        },
+        {
+          "text": "Dr. Maurizio Palesi",
+          "href": "http://utenti.dieei.unict.it/users/mpalesi/"
+        },
+        {
+          "text": "Dr. Davide Patti",
+          "href": "https://sites.google.com/view/davidepatti/home"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "DBLP",
+          "href": "http://dblp.uni-trier.de/pers/hd/j/Jose:John"
+        },
+        {
+          "text": "Google Scholar",
+          "href": "https://scholar.google.co.in/citations?hl=en&user=Zp4X1NsAAAAJ&view_op=list_works&gmla=AJsN-F7q-r-xt0S1lomjmEJCpjYUex81Sya5JSOuiTHKbCnE_T38nCO3eVt_sR7xMfKjTxfa6EzKzsamzNrh25JGepUyu7QDwA"
+        },
+        {
+          "text": "Dynamic Shielding and Trojan-aware NoC Routing",
+          "href": "https://link.springer.com/chapter/10.1007/978-3-030-69131-8_11"
+        },
+        {
+          "text": "Network-on-Chip Security and Privacy",
+          "href": "https://link.springer.com/chapter/10.1007/978-3-030-69131-8_11"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3810948"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/11432866/"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/11370213"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/11363178"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3744645"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J25_ACMTODAES_Manju.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3725218"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J24_ACMJETC_Amit.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/full/10.1145/3659102"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J23_ACMTODAES_Sivakumar2.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://www.worldscientific.com/doi/epdf/10.1142/S0218126624502074"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J22_JCSC_Rose.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/10319774"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J21_IEEEESL_Syam.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3639821"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J20_ACMTODAES_Syam.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://www.sciencedirect.com/science/article/abs/pii/S1383762123001856"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J19_JSA_Manju.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/10233885"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J18_IEEEDT_Neethu.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3609113"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J17_ACMTECS_Dipika.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/pdf/10.1145/3616871"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J16_ACMTODAES_Sivakumar.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://link.springer.com/article/10.1007/s42979-022-01622-y"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J15_SNCS_Rose.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9869856"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J14_IEEEDT_Sudeep.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9362234"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J13_IEEECEM_Abhijit.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9459512"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J12_IEEETPDS_Dipika.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9481340"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J11_IEEETVLSI_Abhijit.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9392359"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J10_IEEETC_Abhijit.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://www.sciencedirect.com/science/article/pii/S1878778920301034"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J9_NANOCOMNET_Rose.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3428149"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J8_ACMJETC_Mau.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3379448"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J7_ACMJETC_Mau.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://doi.org/10.1049/iet-cdt.2019.0035"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J6_IET_CDT_Dipika.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://www.sciencedirect.com/science/article/pii/S0743731518306737?via%3Dihub"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J5_JPDC_Dipika.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/8353336/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J4_IETCDT_Simi.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://www.inderscienceonline.com/doi/pdf/10.1504/EG.2017.087997"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J3_IJEG_Elizabeth.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "http://www.mirlabs.net/ijcisim/regular_papers_2017/IJCISIM_44.pdf"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J2_IJCISIM2017_Elizabeth.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/citation.cfm?id=2647952"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/J1_TODAES2014_John.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieee-isvlsi.github.io/ISVLSI_2026_Website/program/index.html"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieee-isvlsi.github.io/ISVLSI_2026_Website/program/index.html"
+        },
+        {
+          "text": "DOI",
+          "href": "https://www.computingfrontiers.org/2026/program.html#main"
+        },
+        {
+          "text": "DOI",
+          "href": "https://www.ieee-qcnc.org/2026/accepted-papers.php"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/11418192"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C69_COMSNETS_Adil.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/abstract/document/11130338"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C68_ISVLSI_Rajeswari.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/11173322"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C67_GCON_Sudharshan.pdf"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C66_GCON_Prajwal.pdf"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C65_ISDCS_Srikar.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/10622599"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C64_COINS_Manju.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3615979.3656059"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C63_SIGSIMPADS2024_Amit.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/10387882"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C62_MCSoC2023_Sachin.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/10387909"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C61_MCSoC2023_Syam.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/10387794"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C60_MCSoC2023_Amit.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/10387802"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C59_MCSoC2023_Josna.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/10322428"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C58_TENCON2023_Thejaswini.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/10395933"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C57_ISOCC2023_Syam.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/10306024/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C56_SBACPAD2023_Amit.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3453688.3461488"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C55_VLSISOC2023_Sivakumar.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/10196524"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C54_IPDPSW_Mau.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/10074901"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/10039775"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9911480"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C51_NOCARC2022_Manjari.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9911380"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C50_NOCARC2022_Manju.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9939569"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C49_VLSISOC2022_Humam.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9939590"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C48_VLSISOC2022_Akshay.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9939583"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C47_VLSISOC2022_Yogesh.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9912047"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C46_ISVLSI022_Abhijit.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9912051"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C45_ISVLSI022_Manju.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3526241.3530333"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C44_GLSVLSI2022_Ruchika.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3526241.3530332"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C43_GLSVLSI22_Rose.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://link.springer.com/chapter/10.1007/978-981-99-0055-8_10"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C42_ISDCS2022_Siva.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://link.springer.com/chapter/10.1007/978-981-99-0055-8_19"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C41_ISDCS2022_Sachin.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9691492"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C40_INDICON2021_Thejaswini.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/abs/10.1145/3477231.3490425"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C39_NoCArc2021_Humam.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9634921"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C38_NOCS2021_Vedika.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3453688.3461488"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C37_GLSVLSI2021_Sivakumar.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9283534"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C36_ICCD2020_Abhijit.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9283519"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C35_ICCD2020_Joe.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9241711"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C34_NOCS2020_Manju.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9154953"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C32_ISVLSI2020_Abhijit.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/9150474"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C32_IPDPSW_Mau.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8939236"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C31_IOTSMS2019_Mau.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/8929475"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C30_TENCON2019_Rose.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3356045.3360720"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C29_NoCArc2019_Rose.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/doi/10.1145/3313231.3352375"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C28_NOCS2019_Mau.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://link.springer.com/chapter/10.1007/978-981-32-9767-8_27"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C27_VDAT2019_Rose.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/8710823"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C26_VLSID2019_Dipika"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/8704012"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C25_ISED2018_Rose.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/8681491"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C24_DCIS2018_Mau.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/8645011"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C23_VLSISOC2018_Simi.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/8512164"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C22_NOCS2018_Abhijit.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://www.springer.com/us/book/9789811359491#"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C21_VDAT2018_Sujay.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://www.springer.com/us/book/9789811359491#"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C20_VDAT2018_Midhula.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://www.springer.com/us/book/9789811359491#"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C19_VDAT2018_Akshay.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/8406045/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C18_MECO2018_Mau.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/8326956/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C17_VLSID2018_Abhijit.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://ieeexplore.ieee.org/document/8203461/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C16_VLSISOC2017_Abhijit.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "http://www.sciencedirect.com/science/article/pii/S1877050917319786"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C15_ICACC2017_Aswathy.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://link.springer.com/chapter/10.1007/978-981-10-7470-7_33"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C14_VDAT2017_Aswathy.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "http://www.sciencedirect.com/science/article/pii/S1877050916314533"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C13_ICCACC2016_Arun.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "http://ieeexplore.ieee.org/document/7314441/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C12_VLSISOC2015_Joe.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "http://ieeexplore.ieee.org/document/7433766/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C11_ICACC2015_Simi.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "http://ieeexplore.ieee.org/document/7031780/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C10_VLSID2015_Reenu.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/citation.cfm?id=2685350"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C9_NoCArc014_Bivil.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "http://ieeexplore.ieee.org/document/6968517/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C8_ICACCI2014_Teena.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "http://ieeexplore.ieee.org/document/6906005/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C7_ICACC2014_Reenu.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/citation.cfm?id=2591559"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C6_GLSVLSI2014_Simi.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "http://ieeexplore.ieee.org/abstract/document/6800524/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C5_DATE2014_Gnaneswar.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "http://ieeexplore.ieee.org/document/6657068/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C4_ICCD2013_Bhawna.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "http://ieeexplore.ieee.org/document/6513768/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C3_DATE2013_John.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "http://ieeexplore.ieee.org/document/6386728/"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C2_ICCAD2012_John.pdf"
+        },
+        {
+          "text": "DOI",
+          "href": "https://dl.acm.org/citation.cfm?id=2076506"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/Publications/C1_NocArc2011_John.pdf"
+        }
+      ]
+    },
+    {
+      "url": "http://www.iitg.ac.in/johnjose/teaching.html",
+      "title": "John Jose",
+      "headings": [
+        {
+          "level": 2,
+          "text": "JOHN JOSE"
+        },
+        {
+          "level": 3,
+          "text": "Contact Details"
+        }
+      ],
+      "tableCount": 6,
+      "images": [
+        "http://www.iitg.ac.in/johnjose/iit_logo.jpg",
+        "http://www.iitg.ac.in/johnjose/John_2020.jpg"
+      ],
+      "linkCount": 29,
+      "canonical": "teaching.html",
+      "links": [
+        {
+          "text": "Home",
+          "href": "http://www.iitg.ac.in/johnjose/index.html"
+        },
+        {
+          "text": "News & Updates",
+          "href": "http://www.iitg.ac.in/johnjose/news.html"
+        },
+        {
+          "text": "Research",
+          "href": "http://www.iitg.ac.in/johnjose/publications.html"
+        },
+        {
+          "text": "Courses",
+          "href": "http://www.iitg.ac.in/johnjose/teaching.html"
+        },
+        {
+          "text": "Students",
+          "href": "http://www.iitg.ac.in/johnjose/students.html"
+        },
+        {
+          "text": "MARS Lab Video",
+          "href": "https://tinyurl.com/y9qs9jl6"
+        },
+        {
+          "text": "Workshop Page",
+          "href": "https://www.iitg.ac.in/johnjose/inae.html"
+        },
+        {
+          "text": "Course Page",
+          "href": "https://onlinecourses.nptel.ac.in/noc23_cs113/preview"
+        },
+        {
+          "text": "YouTube Playlist",
+          "href": "https://www.youtube.com/playlist?list=PLwdnzlV3ogoUT7g3BySY2QQesG3eB4dss"
+        },
+        {
+          "text": "Event Page",
+          "href": "https://event.iitg.ac.in/GCON2023/"
+        },
+        {
+          "text": "Course Page",
+          "href": "https://www.iitg.ac.in/johnjose/sparc6.html"
+        },
+        {
+          "text": "Event Page",
+          "href": "https://iseapmu.in/virtualconclave/ivpc2022"
+        },
+        {
+          "text": "Course Page",
+          "href": "https://www.iitg.ac.in/johnjose/sparc5.html"
+        },
+        {
+          "text": "Course Page",
+          "href": "https://www.iitg.ac.in/johnjose/sparc4.html"
+        },
+        {
+          "text": "Course Page",
+          "href": "https://www.iitg.ac.in/johnjose/sparc3.html"
+        },
+        {
+          "text": "Course Page",
+          "href": "https://www.iitg.ac.in/johnjose/sparc2.html"
+        },
+        {
+          "text": "Course Page",
+          "href": "https://www.iitg.ac.in/johnjose/sparc1.html"
+        },
+        {
+          "text": "Course Page",
+          "href": "https://onlinecourses.nptel.ac.in/noc21_cs47/preview"
+        },
+        {
+          "text": "Course Page",
+          "href": "https://onlinecourses.nptel.ac.in/noc20-cs43/preview"
+        },
+        {
+          "text": "Course Page",
+          "href": "https://nptel.ac.in/noc/courses/noc19/SEM2/noc19-cs62/"
+        },
+        {
+          "text": "Course Page",
+          "href": "http://www.iitg.ac.in/johnjose/teqip3b.html"
+        },
+        {
+          "text": "Course Page",
+          "href": "http://www.iitg.ac.in/johnjose/isea_ahs.html"
+        },
+        {
+          "text": "Course Page",
+          "href": "http://www.iitg.ac.in/johnjose/teqip3.html"
+        },
+        {
+          "text": "Course Page",
+          "href": "https://nptel.ac.in/noc/courses/noc18/SEM2/noc18-cs50/"
+        },
+        {
+          "text": "Home page",
+          "href": "http://www.iitg.ac.in/ivau/"
+        },
+        {
+          "text": "Course Page",
+          "href": "http://www.iitg.ac.in/johnjose/GIAN/gian2017.html"
+        },
+        {
+          "text": "Brochure",
+          "href": "http://www.iitg.ac.in/johnjose/Brochures/digital_vlsi_fdp.pdf"
+        },
+        {
+          "text": "Home page",
+          "href": "http://www.iitg.ac.in/ivau/"
+        },
+        {
+          "text": "Course Page",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/teqip_raca16.html"
+        }
+      ]
+    },
+    {
+      "url": "http://www.iitg.ac.in/johnjose/students.html",
+      "title": "John Jose",
+      "headings": [
+        {
+          "level": 2,
+          "text": "JOHN JOSE"
+        },
+        {
+          "level": 3,
+          "text": "Contact Details"
+        }
+      ],
+      "tableCount": 7,
+      "images": [
+        "http://www.iitg.ac.in/johnjose/iit_logo.jpg",
+        "http://www.iitg.ac.in/johnjose/John_2020.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/nidhika.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Adil.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Rajeswari.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Vivekananda.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Subham.jpeg",
+        "http://www.iitg.ac.in/johnjose/Images/NikhilSingh.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/DeepikaS.JPG",
+        "http://www.iitg.ac.in/johnjose/Images/subbulakshmi.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Ruchika.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Arpita.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Phrang.jpeg",
+        "http://www.iitg.ac.in/johnjose/Images/Amit.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/sivakumar.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Syam.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Manju.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Dipika.jpeg",
+        "http://www.iitg.ac.in/johnjose/Images/abhijith.png",
+        "http://www.iitg.ac.in/johnjose/Images/Adwaith.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Ankit.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Navneet.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Abhishek.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Mayank.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Sibarpit.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/xx.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Dipika.jpeg",
+        "http://www.iitg.ac.in/johnjose/Images/D_HAYAGRIVAN.jpeg",
+        "http://www.iitg.ac.in/johnjose/Images/Kanishk_Mehta.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Surankan_De.png",
+        "http://www.iitg.ac.in/johnjose/Images/Akansh_Khandelwal.jpeg",
+        "http://www.iitg.ac.in/johnjose/Images/Anubhab_Dutta.jpeg",
+        "http://www.iitg.ac.in/johnjose/Images/HIMANK_BOHARA.jpeg",
+        "http://www.iitg.ac.in/johnjose/Images/Gunjan.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Arya.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Vani.jpeg",
+        "http://www.iitg.ac.in/johnjose/Images/Kailash.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Kartheek.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Vedika.jpeg",
+        "http://www.iitg.ac.in/johnjose/Images/Humam.jpeg",
+        "http://www.iitg.ac.in/johnjose/Images/Yogesh.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Mani.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/xx",
+        "http://www.iitg.ac.in/johnjose/Images/xx",
+        "http://www.iitg.ac.in/johnjose/Images/Khader.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/xx.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/xx.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Rajsekhar.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Nandan.jpg",
+        "http://www.iitg.ac.in/johnjose/Images/Aprajit.jpg"
+      ],
+      "linkCount": 41,
+      "canonical": "students.html",
+      "links": [
+        {
+          "text": "Home",
+          "href": "http://www.iitg.ac.in/johnjose/index.html"
+        },
+        {
+          "text": "News & Updates",
+          "href": "http://www.iitg.ac.in/johnjose/news.html"
+        },
+        {
+          "text": "Research",
+          "href": "http://www.iitg.ac.in/johnjose/publications.html"
+        },
+        {
+          "text": "Courses",
+          "href": "http://www.iitg.ac.in/johnjose/teaching.html"
+        },
+        {
+          "text": "Students",
+          "href": "http://www.iitg.ac.in/johnjose/students.html"
+        },
+        {
+          "text": "MARS Lab Video",
+          "href": "https://tinyurl.com/y9qs9jl6"
+        },
+        {
+          "text": "Dr. Nidhika Chauhan",
+          "href": "https://www.linkedin.com/in/dr-nidhika-chauhan-ab654490/"
+        },
+        {
+          "text": "Prof. T. Venkatesh",
+          "href": "https://www.iitg.ac.in/t.venkat/"
+        },
+        {
+          "text": "Dr. Adil Hussain Seh",
+          "href": "https://www.linkedin.com/in/adil-hussain-556a48226/"
+        },
+        {
+          "text": "Ms. Rajeswari Suance P. S.",
+          "href": "https://www.linkedin.com/in/rajeswarisuance/"
+        },
+        {
+          "text": "Prof. Maurizio Palesi",
+          "href": "https://scholar.google.com/citations?user=ZzAIdacAAAAJ&hl=en"
+        },
+        {
+          "text": "Mr. Vivekananda G.",
+          "href": "https://www.linkedin.com/in/vivekananda-g-a92bab17a/"
+        },
+        {
+          "text": "Prof. Sukumar Nandi",
+          "href": "https://www.iitg.ac.in/sukumar/"
+        },
+        {
+          "text": "Mr. Subham Chhetry",
+          "href": "http://www.iitg.ac.in/johnjose/xx/"
+        },
+        {
+          "text": "Prof. T. Venkatesh",
+          "href": "https://www.iitg.ac.in/t.venkat/"
+        },
+        {
+          "text": "Mr. Nikhil Singh Khatuwal",
+          "href": "http://www.iitg.ac.in/johnjose/xx/"
+        },
+        {
+          "text": "Dr. Deepika Sharma",
+          "href": "https://www.linkedin.com/in/deepika-sharma-96b37b276/"
+        },
+        {
+          "text": "Prof. T. Venkatesh",
+          "href": "https://www.iitg.ac.in/t.venkat/"
+        },
+        {
+          "text": "Dr. Subbulakshmi N.",
+          "href": "https://www.linkedin.com/in/subbulakshmi-n-936b51230/"
+        },
+        {
+          "text": "",
+          "href": "https://www.linkedin.com/in/subbulakshmi-n-936b51230/"
+        },
+        {
+          "text": "Prof. Sukumar Nandi",
+          "href": "https://www.iitg.ac.in/sukumar/"
+        },
+        {
+          "text": "Dr. Ruchika Gupta",
+          "href": "https://sites.google.com/view/ruchikagupta/"
+        },
+        {
+          "text": "Prof. Sukumar Nandi",
+          "href": "https://www.iitg.ac.in/sukumar/"
+        },
+        {
+          "text": "Prof. Sukumar Nandi",
+          "href": "https://www.iitg.ac.in/sukumar/"
+        },
+        {
+          "text": "Dr. Phrangboklang Lyngton Thangkhiew",
+          "href": "https://www.iitg.ac.in/cse/internet-pages/phrangboklang"
+        },
+        {
+          "text": "Prof. Sukumar Nandi",
+          "href": "https://www.iitg.ac.in/sukumar/"
+        },
+        {
+          "text": "Dr. Amit Puri",
+          "href": "https://iitg.ac.in/stud/amitpuri/"
+        },
+        {
+          "text": "Prof. T. Venkatesh",
+          "href": "https://www.iitg.ac.in/t.venkat/"
+        },
+        {
+          "text": "Dr. Sivakumar S.",
+          "href": "http://www.iitg.ac.in/stud/sivakumar/"
+        },
+        {
+          "text": "Dr. Syam Sankar",
+          "href": "https://www.iitg.ac.in/stud/syam_sankar/"
+        },
+        {
+          "text": "Dr. Manju R.",
+          "href": "http://www.iitg.ac.in/stud/186101012/"
+        },
+        {
+          "text": "Dr. Dipika Deb",
+          "href": "http://www.iitg.ernet.in/stud/d.dipika/"
+        },
+        {
+          "text": "Dr. Abhijit Das",
+          "href": "https://abhijitcse.github.io/"
+        },
+        {
+          "text": "Mr. Adwaith R. Krishna",
+          "href": "https://www.linkedin.com/in/adwaith-r-krishna-749635117/"
+        },
+        {
+          "text": "Mr. Gunjan Dhanuka",
+          "href": "https://gunjandhanuka.github.io/"
+        },
+        {
+          "text": "Ms. Arya Avinash Phadke",
+          "href": "https://www.linkedin.com/in/arya-phadke"
+        },
+        {
+          "text": "Ms. Vani Krishna Barla",
+          "href": "https://www.linkedin.com/in/vani-k-barla"
+        },
+        {
+          "text": "Mr. Narreddy Kailash Reddy",
+          "href": "https://www.linkedin.com/in/kailash4444/"
+        },
+        {
+          "text": "Mr. Kartheek Bellamkonda",
+          "href": "https://www.linkedin.com/in/kartheek-bellamkonda"
+        },
+        {
+          "text": "Prof. Sukumar Nandi",
+          "href": "https://www.iitg.ac.in/sukumar/"
+        },
+        {
+          "text": "Prof. K.V. Krishna",
+          "href": "https://www.iitg.ac.in/kvk/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.iitg.ac.in/johnjose/sparc1.html",
+      "title": "IITG_JJTV_SPARC1",
+      "headings": [
+        {
+          "level": 2,
+          "text": "INTERNATIONAL WORKSHOP on Embedded System Technologies for Deep Learning and Approximate Computing (Under the SPARC Project P:271 - 'Approximate Computing Techniques for Resource Constrained Edge Devices') 29 - 30 May & 5 - 6 June, 2021"
+        },
+        {
+          "level": 4,
+          "text": "Dr. ALESSANDRO CILARDOAssociate Professor, Department of Electrical Engineering and Information Technologies, University of Naples Federico II, Italy."
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/SPARC1/sparc_logo.png",
+        "https://www.iitg.ac.in/johnjose/SPARC1/new.gif",
+        "https://www.iitg.ac.in/johnjose/SPARC1/cilardo.jpg"
+      ],
+      "linkCount": 13,
+      "canonical": "sparc1.html",
+      "links": [
+        {
+          "text": "Final List of Attendees",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC1/Certificate_Delivered_23June.pdf"
+        },
+        {
+          "text": "Final List of Confirmed Candidates",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC1/Final_List.pdf"
+        },
+        {
+          "text": "Workshop Brochure.",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC1/SPARC1_Brochure.pdf"
+        },
+        {
+          "text": "Application Registration Form",
+          "href": "https://www.iitg.ac.in/johnjose/sparc1.html"
+        },
+        {
+          "text": "Recorded Videos of the Workshop",
+          "href": "https://tinyurl.com/y5wuetvf"
+        },
+        {
+          "text": "Lecture Slides: Day-1",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC1/Cilardo_Day_1.pdf"
+        },
+        {
+          "text": "Lecture Slides: Day-2",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC1/Cilardo_Day_2.pdf"
+        },
+        {
+          "text": "Lecture Slides: Day-3",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC1/Cilardo_Day_3.pdf"
+        },
+        {
+          "text": "Lecture Slides: Day-4",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC1/Cilardo_Day_4.pdf"
+        },
+        {
+          "text": "Dr. ALESSANDRO CILARDO",
+          "href": "http://www.cilardo.info/"
+        },
+        {
+          "text": "Application Registration Form",
+          "href": "https://www.iitg.ac.in/johnjose/sparc1.html"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Dr. T. Venkatesh",
+          "href": "https://www.iitg.ac.in/t.venkat/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.iitg.ac.in/johnjose/sparc2.html",
+      "title": "IITG_JJTV_SPARC2",
+      "headings": [
+        {
+          "level": 2,
+          "text": "INTERNATIONAL WORKSHOP on Domain Specific Accelerators (Under the SPARC Project P:271 - 'Approximate Computing Techniques for Resource Constrained Edge Devices') 18, 25 June & 2, 9 July, 2021"
+        },
+        {
+          "level": 4,
+          "text": "Dr. MAURIZIO PALESIAssociate Professor Department of Computer Engineering University of Catania, Italy."
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/SPARC1/sparc_logo.png",
+        "https://www.iitg.ac.in/johnjose/SPARC1/new.gif",
+        "https://www.iitg.ac.in/johnjose/SPARC2/Mau.jpg"
+      ],
+      "linkCount": 15,
+      "canonical": "sparc2.html",
+      "links": [
+        {
+          "text": "Final List of Attendees",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC2/Certificate_Delivered_19July.pdf"
+        },
+        {
+          "text": "Final List of Confirmed Candidates",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC2/Final_Confirmed_List.pdf"
+        },
+        {
+          "text": "Workshop Brochure.",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC2/Workshop_SPARC_Maurizio.pdf"
+        },
+        {
+          "text": "Application Registration Form",
+          "href": "https://www.iitg.ac.in/johnjose/sparc2.html"
+        },
+        {
+          "text": "Recorded Videos of the Workshop",
+          "href": "https://tinyurl.com/yhhh5b4l"
+        },
+        {
+          "text": "Lecture Slides: Day-1",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC2/lecture1-dsa_intro.pdf"
+        },
+        {
+          "text": "Lecture Slides: Day-2",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC2/lecture2-dnn_computation.pdf"
+        },
+        {
+          "text": "Lecture Slides: Day-3",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC2/lecture3-dataflow.pdf"
+        },
+        {
+          "text": "Lecture Slides: Day-4",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC2/lecture4-simba_and_compression.pdf"
+        },
+        {
+          "text": "Dr. MAURIZIO PALESI",
+          "href": "http://utenti.dieei.unict.it/users/mpalesi/"
+        },
+        {
+          "text": "Maurizio Palesi-Short Bio",
+          "href": "http://utenti.dieei.unict.it/users/mpalesi/CV-EN-updated.pdf"
+        },
+        {
+          "text": "Maurizio Palesi- google scholar",
+          "href": "https://scholar.google.it/citations?user=ZzAIdacAAAAJ&hl=en"
+        },
+        {
+          "text": "Application Registration Form",
+          "href": "https://www.iitg.ac.in/johnjose/sparc2.html"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Dr. T. Venkatesh",
+          "href": "https://www.iitg.ac.in/t.venkat/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.iitg.ac.in/johnjose/sparc3.html",
+      "title": "IITG_JJTV_SPARC3",
+      "headings": [
+        {
+          "level": 2,
+          "text": "INTERNATIONAL WORKSHOP on Design Principles for Next Generation Embedded Computing Systems (Under the SPARC Project P:271 - 'Approximate Computing Techniques for Resource Constrained Edge Devices') 5-8 and 12-13, July 2021."
+        },
+        {
+          "level": 4,
+          "text": "Dr. AMIT KUMAR SINGHAssociate Professor School of Computer Science and Electronic Engineering University of Essex, UK."
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/SPARC1/sparc_logo.png",
+        "https://www.iitg.ac.in/johnjose/SPARC1/new.gif",
+        "https://www.iitg.ac.in/johnjose/SPARC3/Amit.jpg"
+      ],
+      "linkCount": 17,
+      "canonical": "sparc3.html",
+      "links": [
+        {
+          "text": "Final List of Attendees",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC3/SPARC3_Certificate_List.pdf"
+        },
+        {
+          "text": "Final List of Confirmed Candidates",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC3/SPARC3_Confirmation_List.pdf"
+        },
+        {
+          "text": "Workshop Brochure.",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC3/Workshop_SPARC_Amit.pdf"
+        },
+        {
+          "text": "Application Registration Form",
+          "href": "https://www.iitg.ac.in/johnjose/sparc3.html"
+        },
+        {
+          "text": "Recorded Videos of the Workshop",
+          "href": "https://tinyurl.com/yhjls9q4"
+        },
+        {
+          "text": "Introduction",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC3/Introduction.pdf"
+        },
+        {
+          "text": "Next Generation Embedded Systems",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC3/NGMES.pdf"
+        },
+        {
+          "text": "Design Time Optimizations",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC3/DTOptimizations.pdf"
+        },
+        {
+          "text": "Run Time Optimizations",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC3/RTOptimizations.pdf"
+        },
+        {
+          "text": "Programming Demonstrations",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC3/Prog_Demo.pdf"
+        },
+        {
+          "text": "Envisioned Future",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC3/Future.pdf"
+        },
+        {
+          "text": "Dr. AMIT KUMAR SINGH",
+          "href": "https://www.essex.ac.uk/people/singh42308/amit-singh"
+        },
+        {
+          "text": "Home Page",
+          "href": "https://www.essex.ac.uk/people/singh42308/amit-singh"
+        },
+        {
+          "text": "Google scholar",
+          "href": "https://scholar.google.co.in/citations?user=u7D-NSUAAAAJ&hl=en"
+        },
+        {
+          "text": "Application Registration Form",
+          "href": "https://www.iitg.ac.in/johnjose/sparc3.html"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Dr. T. Venkatesh",
+          "href": "https://www.iitg.ac.in/t.venkat/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.iitg.ac.in/johnjose/sparc4.html",
+      "title": "IITG_JJTV_SPARC4",
+      "headings": [
+        {
+          "level": 2,
+          "text": "INTERNATIONAL WORKSHOP on Blockchain Technologies and Decentralized Environments (Under the SPARC Project P:271 - 'Approximate Computing Techniques for Resource Constrained Edge Devices') 22 & 29, July 2021."
+        },
+        {
+          "level": 4,
+          "text": "Dr. Davide PattiAssistant Professor Electric, Electronics and Computer Engineering Department University of Catania, Italy."
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/SPARC1/sparc_logo.png",
+        "https://www.iitg.ac.in/johnjose/SPARC1/new.gif",
+        "https://www.iitg.ac.in/johnjose/SPARC4/Davide_Patti.jpg"
+      ],
+      "linkCount": 13,
+      "canonical": "sparc4.html",
+      "links": [
+        {
+          "text": "Final List of Attendees",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC4/SPARC4_Certificate_List.pdf"
+        },
+        {
+          "text": "Final List of Confirmed Candidates",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC4/SPARC4_ConfirmationList.pdf"
+        },
+        {
+          "text": "Workshop Brochure.",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC4/Workshop_SPARC4_Davide.pdf"
+        },
+        {
+          "text": "Application Registration Form",
+          "href": "https://www.iitg.ac.in/johnjose/sparc4.html"
+        },
+        {
+          "text": "Recorded Videos of the Workshop",
+          "href": "https://tinyurl.com/yguxe4zg"
+        },
+        {
+          "text": "Lecture Slides: Day-I",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC4/BlockChain_SPARC_day1.pdf"
+        },
+        {
+          "text": "Lecture Slides: Day-II",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC4/BlockChain_SPARC%20_DAY2.pdf"
+        },
+        {
+          "text": "Dr. Davide Patti",
+          "href": "http://utenti.dieei.unict.it/users/dpatti"
+        },
+        {
+          "text": "Home Page",
+          "href": "http://utenti.dieei.unict.it/users/dpatti"
+        },
+        {
+          "text": "Google Scholar",
+          "href": "http://scholar.google.it/citations?user=T1QqgR0AAAAJ&hl=it"
+        },
+        {
+          "text": "Application Registration Form",
+          "href": "https://www.iitg.ac.in/johnjose/sparc4.html"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Dr. T. Venkatesh",
+          "href": "https://www.iitg.ac.in/t.venkat/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.iitg.ac.in/johnjose/sparc5.html",
+      "title": "IITG_JJTV_SPARC5",
+      "headings": [
+        {
+          "level": 2,
+          "text": "INTERNATIONAL WORKSHOP on Intelligent Multi-Core Systems (Under the SPARC Project P:271 - Approximate Computing Techniques for Resource Constrained Edge Devices) 22th - 24th February, 2022, IIT GUWAHATI"
+        },
+        {
+          "level": 4,
+          "text": "Dr. AMIT KUMAR SINGHAssociate Professor School of Computer Science and Electronic Engineering University of Essex, UK."
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/SPARC1/sparc_logo.png",
+        "https://www.iitg.ac.in/johnjose/new.gif",
+        "https://www.iitg.ac.in/johnjose/SPARC3/Amit.jpg"
+      ],
+      "linkCount": 13,
+      "canonical": "sparc5.html",
+      "links": [
+        {
+          "text": "Final List of Eligible Candidates",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC5/SPARC5_%20Certificate_List.pdf"
+        },
+        {
+          "text": "Confirmed List of Candidates",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC5/SPARC5_Confirmed_List1.pdf"
+        },
+        {
+          "text": "Workshop Brochure.",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC5/Workshop_SPARC_Amit.pdf"
+        },
+        {
+          "text": "Application Registration Form",
+          "href": "https://tinyurl.com/2p86un2w"
+        },
+        {
+          "text": "Introduction",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC5/Day1.pdf"
+        },
+        {
+          "text": "Intelligence",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC5/Day2.pdf"
+        },
+        {
+          "text": "Online ML based Intelligence",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC5/Day3.pdf"
+        },
+        {
+          "text": "Dr. AMIT KUMAR SINGH",
+          "href": "https://www.essex.ac.uk/people/singh42308/amit-singh"
+        },
+        {
+          "text": "Home Page",
+          "href": "https://www.essex.ac.uk/people/singh42308/amit-singh"
+        },
+        {
+          "text": "Google scholar",
+          "href": "https://scholar.google.co.in/citations?user=u7D-NSUAAAAJ&hl=en"
+        },
+        {
+          "text": "Application Registration Form",
+          "href": "https://tinyurl.com/2p86un2w"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Dr. T. Venkatesh",
+          "href": "https://www.iitg.ac.in/t.venkat/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.iitg.ac.in/johnjose/sparc6.html",
+      "title": "IITG_JJTV_SPARC6",
+      "headings": [
+        {
+          "level": 2,
+          "text": "INTERNATIONAL WORKSHOP on Scaling Blockchains: From Bitcoin to the Lightning Network (Under the SPARC Project P:271 - 'Approximate Computing Techniques for Resource Constrained Edge Devices') 23 to 25, August 2022. Jointly Organized by Department of Computer Science & Engineering, IIT Guwahati and University of Catania, Italy."
+        },
+        {
+          "level": 4,
+          "text": "Dr. Davide PattiAssistant Professor Electric, Electronics and Computer Engineering Department University of Catania, Italy."
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/SPARC1/sparc_logo.png",
+        "https://www.iitg.ac.in/johnjose/SPARC1/new.gif",
+        "https://www.iitg.ac.in/johnjose/SPARC4/Davide_Patti.jpg"
+      ],
+      "linkCount": 12,
+      "canonical": "sparc6.html",
+      "links": [
+        {
+          "text": "Day-1",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC6/ScalingBlockchains_Day1.pdf"
+        },
+        {
+          "text": "Day-2",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC6/ScalingBlockchains_Day2.pdf"
+        },
+        {
+          "text": "Day-3",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC6/ScalingBlockchains_Day3.pdf"
+        },
+        {
+          "text": "Link to Online Workshop on Blockchain Technologies and Decentralized Environments, July 2021.",
+          "href": "https://www.iitg.ac.in/johnjose/sparc4.html"
+        },
+        {
+          "text": "Workshop Brochure.",
+          "href": "https://www.iitg.ac.in/johnjose/SPARC6/Workshop_SPARC6_Davide.pdf"
+        },
+        {
+          "text": "Application Registration Form",
+          "href": "https://tinyurl.com/2fnk6plw"
+        },
+        {
+          "text": "Dr. Davide Patti",
+          "href": "http://utenti.dieei.unict.it/users/dpatti"
+        },
+        {
+          "text": "Home Page",
+          "href": "http://utenti.dieei.unict.it/users/dpatti"
+        },
+        {
+          "text": "Google Scholar",
+          "href": "http://scholar.google.it/citations?user=T1QqgR0AAAAJ&hl=it"
+        },
+        {
+          "text": "Application Registration Form",
+          "href": "https://tinyurl.com/2fnk6plw"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Prof. T. Venkatesh",
+          "href": "https://www.iitg.ac.in/t.venkat/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.iitg.ac.in/johnjose/inae.html",
+      "title": "INAE Workshop on TARE 2024",
+      "headings": [
+        {
+          "level": 2,
+          "text": "Workshop on Pedagogy Training for Teaching and Research Excellence"
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/INAE1/Inae_logo.jpg",
+        "https://www.iitg.ac.in/johnjose/INAE1/SERB_logo.png",
+        "https://www.iitg.ac.in/johnjose/INAE1/IITG_logo.png",
+        "https://www.iitg.ac.in/johnjose/INAE1/new.gif"
+      ],
+      "linkCount": 22,
+      "canonical": "inae.html",
+      "links": [
+        {
+          "text": "Brochure",
+          "href": "https://www.iitg.ac.in/johnjose/INAE1/INAE_TARE_2024.pdf"
+        },
+        {
+          "text": "Application Form",
+          "href": "https://tinyurl.com/ykhoynza"
+        },
+        {
+          "text": "DOCX",
+          "href": "https://www.iitg.ac.in/johnjose/INAE1/Endorsement_Form.docx"
+        },
+        {
+          "text": "PDF",
+          "href": "https://www.iitg.ac.in/johnjose/INAE1/Endorsement_Form.pdf"
+        },
+        {
+          "text": "Click Here",
+          "href": "https://www.iitg.ac.in/johnjose/INAE1/Final_List.pdf"
+        },
+        {
+          "text": "Click Here",
+          "href": "https://www.iitg.ac.in/johnjose/INAE1/Program_final.pdf"
+        },
+        {
+          "text": "Click Here",
+          "href": "https://drive.google.com/drive/folders/1oTXup8ajsdBdWtNQIhFmbl_boC4dKFt0?usp=drive_link"
+        },
+        {
+          "text": "[Profile]",
+          "href": "http://www.jaduniv.edu.in/profile.php?uid=76"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://wsdc.nitw.ac.in/facultynew/facultyprofile/id/16920"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://sites.google.com/view/ruchikagupta/"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://patramoumita88.wixsite.com/moumita"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://iith.ac.in/cse/antony.franklin/"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://www.abrahamcyrilissac.com/"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://www.iitg.ac.in/samit/"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://www.iitg.ac.in/t.venkat/"
+        },
+        {
+          "text": "DOCX",
+          "href": "https://www.iitg.ac.in/johnjose/INAE1/Endorsement_Form.docx"
+        },
+        {
+          "text": "PDF",
+          "href": "https://www.iitg.ac.in/johnjose/INAE1/Endorsement_Form.pdf"
+        },
+        {
+          "text": "Application Form",
+          "href": "https://tinyurl.com/ykhoynza"
+        },
+        {
+          "text": "Dr. JOHN JOSE",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Dr. MOUMITA PATRA",
+          "href": "https://www.iitg.ac.in/cse/internet-pages/moumita.patra"
+        }
+      ]
+    },
+    {
+      "url": "https://www.iitg.ac.in/johnjose/inae2.html",
+      "title": "INAE Skill Enhancement Workshop in Teaching and Research 2025",
+      "headings": [
+        {
+          "level": 2,
+          "text": "Skill Enhancement Workshop in Teaching and Research"
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/INAE1/Inae_logo.jpg",
+        "https://www.iitg.ac.in/johnjose/INAE1/SERB_logo.png",
+        "https://www.iitg.ac.in/johnjose/INAE1/IITG_logo.png",
+        "https://www.iitg.ac.in/johnjose/INAE1/new.gif"
+      ],
+      "linkCount": 21,
+      "canonical": "inae2.html",
+      "links": [
+        {
+          "text": "Application Form",
+          "href": "https://tinyurl.com/2ajn5zzf"
+        },
+        {
+          "text": "Workshop Program Schedule",
+          "href": "https://www.iitg.ac.in/johnjose/INAE2/Program.pdf"
+        },
+        {
+          "text": "Final List of candidates attending the workshop",
+          "href": "https://www.iitg.ac.in/johnjose/INAE2/List_Final.pdf"
+        },
+        {
+          "text": "Workshop Presentation Slides",
+          "href": "https://drive.google.com/drive/u/3/folders/1am7fw7U9FQJMZhIlwv-LyWzDPWVjtpsi"
+        },
+        {
+          "text": "Photo Gallery",
+          "href": "https://drive.google.com/drive/u/3/folders/189_X-obRYh98wESwFYuNUcl9tYOYRdp4"
+        },
+        {
+          "text": "Google Map Location",
+          "href": "https://maps.app.goo.gl/MuS3xt26NWxpDTK78"
+        },
+        {
+          "text": "Google Map Location",
+          "href": "https://maps.app.goo.gl/mTkxWD59a2gXHwCS8"
+        },
+        {
+          "text": "Campus Map",
+          "href": "https://www.iitg.ac.in/campusmap/"
+        },
+        {
+          "text": "Campus Bus Timings to City and Return",
+          "href": "https://www.iitg.ac.in/johnjose/INAE2/CampusBus.PDF"
+        },
+        {
+          "text": "[Profile]",
+          "href": "http://schakravorti.info/index.html"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://erp.nitw.ac.in/ext/profile/hs-spoorthi.b"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://sites.google.com/view/ruchikagupta/"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://tinyurl.com/ycar88pb"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://erp.nitw.ac.in/ext/profile/hs-spoorthi.b"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://www.abrahamcyrilissac.com/"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "[Profile]",
+          "href": "https://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Application Form",
+          "href": "https://tinyurl.com/2ajn5zzf"
+        },
+        {
+          "text": "Dr. JOHN JOSE",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Dr. ABRAHIM CYRIL ISSAC",
+          "href": "https://www.iitg.ac.in/sob/faculty_profile.php?id=aXNzYWNhYw=="
+        },
+        {
+          "text": "Centre For Career Development, IIT Guwahati.",
+          "href": "https://www.iitg.ac.in/ccd/"
+        }
+      ]
+    },
+    {
+      "url": "http://www.iitg.ac.in/johnjose/teqip3.html",
+      "title": "KIC TEQIP-III ACA December 2018",
+      "headings": [
+        {
+          "level": 2,
+          "text": "TEQIP-III Sponsored 5-day Short Term Course on Advanced Computer Architecture, December 10 - 14, 2018."
+        }
+      ],
+      "tableCount": 3,
+      "images": [
+        "http://www.iitg.ac.in/johnjose/TEQIP-3/CET_logo.jpg",
+        "http://www.iitg.ac.in/johnjose/new.gif"
+      ],
+      "linkCount": 17,
+      "canonical": "teqip3.html",
+      "links": [
+        {
+          "text": "Brochure",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/TEQIP3_ACA_Brochure.pdf"
+        },
+        {
+          "text": "DOC",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/TEQIP3_ACA_AF.doc"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/TEQIP3_ACA_AF.pdf"
+        },
+        {
+          "text": "DOC",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/TEQIP3_ACA_EF.doc"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/TEQIP3_ACA_EF.pdf"
+        },
+        {
+          "text": "Final List of Candidates",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/Application_Final.pdf"
+        },
+        {
+          "text": "Detailed Daywise Program",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/program.pdf"
+        },
+        {
+          "text": "Google Map Location",
+          "href": "https://goo.gl/LW6aH1"
+        },
+        {
+          "text": "Google Map Location",
+          "href": "https://goo.gl/iKbFpC"
+        },
+        {
+          "text": "Accommodation List",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/HotelList.pdf"
+        },
+        {
+          "text": "Google Map Location",
+          "href": "https://goo.gl/RyaJXS"
+        },
+        {
+          "text": "Accommodation List",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/GuestHouseList.pdf"
+        },
+        {
+          "text": "NPIU website",
+          "href": "http://www.npiu.nic.in/index.htm"
+        },
+        {
+          "text": "Application Form",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/TEQIP3_ACA_AF.doc"
+        },
+        {
+          "text": "Endorsement Form",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/TEQIP3_ACA_EF.doc"
+        },
+        {
+          "text": "Intimation Form",
+          "href": "https://goo.gl/Z2Gmtp"
+        },
+        {
+          "text": "HomePage",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        }
+      ]
+    },
+    {
+      "url": "http://www.iitg.ac.in/johnjose/teqip3b.html",
+      "title": "KIC TEQIP-III PWET June 2019",
+      "headings": [
+        {
+          "level": 2,
+          "text": "TEQIP-III Sponsored Pedagogy Workshop on Effective Teaching, June 03 - 07, 2019."
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "http://www.iitg.ac.in/johnjose/TEQIP-3/CET_logo1.jpg",
+        "http://www.iitg.ac.in/johnjose/new.gif"
+      ],
+      "linkCount": 17,
+      "canonical": "teqip3b.html",
+      "links": [
+        {
+          "text": "Final List of Candidates",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/List_R4_30May.pdf"
+        },
+        {
+          "text": "Daywise Program",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/ProgramSchedule.pdf"
+        },
+        {
+          "text": "IIT Guwahati Campus Map",
+          "href": "http://www.iitg.ac.in/aa/pages/campusmap/index.php?hq"
+        },
+        {
+          "text": "Conference Center, IITG.",
+          "href": "https://tinyurl.com/yynqtn5u"
+        },
+        {
+          "text": "Conference Center",
+          "href": "https://tinyurl.com/yynqtn5u"
+        },
+        {
+          "text": "IITG Campus Guest House",
+          "href": "https://goo.gl/RyaJXS"
+        },
+        {
+          "text": "guidelines.",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/tourist.html"
+        },
+        {
+          "text": "Brochure",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/Pedagogy_Workshop_June19_Brochure.pdf"
+        },
+        {
+          "text": "DOC",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/TEQIP3_PWET_AF.doc"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/TEQIP3_PWET_AF.pdf"
+        },
+        {
+          "text": "DOC",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/TEQIP3_PWET_EF.doc"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/TEQIP3_PWET_EF.pdf"
+        },
+        {
+          "text": "NPIU website",
+          "href": "http://www.npiu.nic.in/index.htm"
+        },
+        {
+          "text": "Application Form",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/TEQIP3_PWET_AF.doc"
+        },
+        {
+          "text": "Endorsement Form",
+          "href": "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/TEQIP3_PWET_EF.doc"
+        },
+        {
+          "text": "Intimation Form",
+          "href": "http://bit.ly/2H8CJcf"
+        },
+        {
+          "text": "HomePage",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.iitg.ac.in/johnjose/TEQIP/teqip_raca16.html",
+      "title": "KIC TEQIP RACA June 2016",
+      "headings": [
+        {
+          "level": 2,
+          "text": "TEQIP Sponsored 5-day Short Term Course on Recent Advances in Computer Architecture, May 30 - June 3, 2016."
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/TEQIP/CET_logo.jpg"
+      ],
+      "linkCount": 9,
+      "canonical": "TEQIP/teqip_raca16.html",
+      "links": [
+        {
+          "text": "Home",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/teqip_raca16.html"
+        },
+        {
+          "text": "Accomodation",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/accomodation.html"
+        },
+        {
+          "text": "Financial Support",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/fin_supp.html"
+        },
+        {
+          "text": "Latest Updates",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/updates.html"
+        },
+        {
+          "text": "Contact",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/contact.html"
+        },
+        {
+          "text": "Final List of Participants From TEQIP Mapped Institutions",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/final_teqip_display.pdf"
+        },
+        {
+          "text": "Final List of Participants From Non-TEQIP Institutions",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/final_non-teqip_display.pdf"
+        },
+        {
+          "text": "Instructions to Selected Candidates:",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/updates.html"
+        },
+        {
+          "text": "Detailed Technical Programme",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/RACA-program.pdf"
+        }
+      ]
+    },
+    {
+      "url": "http://www.iitg.ac.in/johnjose/isea_ahs.html",
+      "title": "ISEA-II AHS May 2019",
+      "headings": [
+        {
+          "level": 2,
+          "text": "ISEA Project Phase II Sponsored Workshop on Advances in Hardware Security May 24 - 29, 2019"
+        },
+        {
+          "level": 4,
+          "text": "Prof. Prabhat Mishra,Professor, University of Florida, USA."
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "http://www.iitg.ac.in/johnjose/ISEA_AHS/Images/logo.jpg",
+        "http://www.iitg.ac.in/johnjose/ISEA_AHS/Images/new.gif",
+        "http://www.iitg.ac.in/johnjose/ISEA_AHS/Images/prabhat.jpg"
+      ],
+      "linkCount": 14,
+      "canonical": "isea_ahs.html",
+      "links": [
+        {
+          "text": "List of External Candidates.",
+          "href": "http://www.iitg.ac.in/johnjose/ISEA_AHS/Documents/ISEA_List_External.pdf"
+        },
+        {
+          "text": "List of Internal Candidates.",
+          "href": "http://www.iitg.ac.in/johnjose/ISEA_AHS/Documents/ISEA_List_Internal.pdf"
+        },
+        {
+          "text": "IIT Guwahati Campus Map",
+          "href": "http://www.iitg.ac.in/aa/pages/campusmap/index.php?hq"
+        },
+        {
+          "text": "IITG Campus Guest House",
+          "href": "https://goo.gl/RyaJXS"
+        },
+        {
+          "text": "Brochure",
+          "href": "http://www.iitg.ac.in/johnjose/ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Brochure.pdf"
+        },
+        {
+          "text": "DOCX",
+          "href": "http://www.iitg.ac.in/johnjose/ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Form.docx"
+        },
+        {
+          "text": "PDF",
+          "href": "http://www.iitg.ac.in/johnjose/ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Form.pdf"
+        },
+        {
+          "text": "Prof. Prabhat Mishra",
+          "href": "https://www.cise.ufl.edu/~prabhat/"
+        },
+        {
+          "text": "ISEA website",
+          "href": "https://www.isea-pmu.in/home/"
+        },
+        {
+          "text": "Application Form",
+          "href": "http://www.iitg.ac.in/johnjose/ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Form.docx"
+        },
+        {
+          "text": "Intimation Form",
+          "href": "https://goo.gl/forms/BPyTQ3EMxlKfVoqC2"
+        },
+        {
+          "text": "HomePage",
+          "href": "https://www.iitg.ac.in/sukumar/"
+        },
+        {
+          "text": "HomePage",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "HomePage",
+          "href": "http://www.iitg.ac.in/cse/internet-pages/moumita.patra"
+        }
+      ]
+    },
+    {
+      "url": "http://www.iitg.ac.in/johnjose/GIAN/gian2017.html",
+      "title": "GIAN May 2017",
+      "headings": [
+        {
+          "level": 2,
+          "text": "MHRD Sponsored GIAN Course on Scalable On-Chip Interconnects for Many-Core Systems Indian Institute of Technology Guwahati, May 24 - 30, 2017."
+        },
+        {
+          "level": 3,
+          "text": "Latest Updates"
+        },
+        {
+          "level": 3,
+          "text": "Course Overview & Objectives"
+        },
+        {
+          "level": 3,
+          "text": "Resource Persons"
+        },
+        {
+          "level": 3,
+          "text": "Foreign Faculty Host Faculty"
+        },
+        {
+          "level": 4,
+          "text": "Dr. Maurizio Palesi, Associate Professor, University of Catania, Italy."
+        },
+        {
+          "level": 4,
+          "text": "Dr. John Jose, Assistant Professor, IIT Guwahati, India."
+        },
+        {
+          "level": 3,
+          "text": "Course Details"
+        },
+        {
+          "level": 3,
+          "text": "Accomodation"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        }
+      ],
+      "tableCount": 5,
+      "images": [
+        "http://www.iitg.ac.in/johnjose/GIAN/gian.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/new.gif",
+        "http://www.iitg.ac.in/johnjose/GIAN/maurizio.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/johnjose.jpg"
+      ],
+      "linkCount": 14,
+      "canonical": "GIAN/gian2017.html",
+      "links": [
+        {
+          "text": "Brochure",
+          "href": "http://www.iitg.ac.in/johnjose/GIAN/JohnJose_161006D01.pdf"
+        },
+        {
+          "text": "Final List of Participants",
+          "href": "http://www.iitg.ac.in/johnjose/GIAN/GIAN_DD_Details.pdf"
+        },
+        {
+          "text": "Detailed Day-wise Course Schedule",
+          "href": "http://www.iitg.ac.in/johnjose/GIAN/gian_program.pdf"
+        },
+        {
+          "text": "IIT Guwahati Campus Map",
+          "href": "http://www.iitg.ernet.in/aa/pages/campusmap/index.php?hq"
+        },
+        {
+          "text": "Tourist Attractions around IITG",
+          "href": "http://www.iitg.ac.in/johnjose/GIAN/tourist.html"
+        },
+        {
+          "text": "Click here",
+          "href": "https://drive.google.com/file/d/0By2HetRHj1IMcnNLZVdWOGRUNDg/view?usp=sharing"
+        },
+        {
+          "text": "",
+          "href": "https://drive.google.com/open?id=0B37hRdXs0ojOLU1Pc2NjNm9TLW8"
+        },
+        {
+          "text": "Click Here.",
+          "href": "https://drive.google.com/open?id=0B37hRdXs0ojOLU1Pc2NjNm9TLW8"
+        },
+        {
+          "text": "",
+          "href": "http://www.iitg.ac.in/johnjose/GIAN/GIAN_marklist.pdf"
+        },
+        {
+          "text": "Here.",
+          "href": "http://www.iitg.ac.in/johnjose/GIAN/GIAN_marklist.pdf"
+        },
+        {
+          "text": "here.",
+          "href": "http://www.iitg.ac.in/johnjose/GIAN/bus-timings-2010.pdf"
+        },
+        {
+          "text": "Dr. Maurizio Palesi",
+          "href": "http://utenti.dieei.unict.it/users/mpalesi/"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "GIAN website",
+          "href": "http://www.gian.iitkgp.ac.in/GREGN/index"
+        }
+      ]
+    },
+    {
+      "url": "http://www.iitg.ac.in/johnjose/",
+      "title": "John Jose",
+      "headings": [
+        {
+          "level": 2,
+          "text": "JOHN JOSE"
+        },
+        {
+          "level": 3,
+          "text": "Contact Details"
+        }
+      ],
+      "tableCount": 8,
+      "images": [
+        "http://www.iitg.ac.in/johnjose/iit_logo.jpg",
+        "http://www.iitg.ac.in/johnjose/John_2020.jpg"
+      ],
+      "linkCount": 24,
+      "canonical": "",
+      "links": [
+        {
+          "text": "Home",
+          "href": "http://www.iitg.ac.in/johnjose/index.html"
+        },
+        {
+          "text": "News & Updates",
+          "href": "http://www.iitg.ac.in/johnjose/news.html"
+        },
+        {
+          "text": "Research",
+          "href": "http://www.iitg.ac.in/johnjose/publications.html"
+        },
+        {
+          "text": "Courses",
+          "href": "http://www.iitg.ac.in/johnjose/teaching.html"
+        },
+        {
+          "text": "Students",
+          "href": "http://www.iitg.ac.in/johnjose/students.html"
+        },
+        {
+          "text": "MARS Lab Video",
+          "href": "https://tinyurl.com/y9qs9jl6"
+        },
+        {
+          "text": "Short CV",
+          "href": "http://www.iitg.ac.in/johnjose/Brochures/John_shortprofile_2025.pdf"
+        },
+        {
+          "text": "DBLP",
+          "href": "http://dblp.uni-trier.de/pers/hd/j/Jose:John"
+        },
+        {
+          "text": "Google Scholar",
+          "href": "https://scholar.google.co.in/citations?hl=en&user=Zp4X1NsAAAAJ&view_op=list_works&gmla=AJsN-F7q-r-xt0S1lomjmEJCpjYUex81Sya5JSOuiTHKbCnE_T38nCO3eVt_sR7xMfKjTxfa6EzKzsamzNrh25JGepUyu7QDwA"
+        },
+        {
+          "text": "Scopus Author Profile",
+          "href": "https://www.scopus.com/authid/detail.uri?authorId=54882122100"
+        },
+        {
+          "text": "IRINS Faculty Profile",
+          "href": "https://iitg.irins.org/profile/128280"
+        },
+        {
+          "text": "(MARS) Lab",
+          "href": "https://www.iitg.ac.in/cseweb/marslab/"
+        },
+        {
+          "text": "here",
+          "href": "https://tinyurl.com/y9qs9jl6"
+        },
+        {
+          "text": "click here.",
+          "href": "http://www.iitg.ac.in/johnjose/publications.html"
+        },
+        {
+          "text": "Indian Institute of Technology Madras",
+          "href": "http://www.cse.iitm.ac.in/"
+        },
+        {
+          "text": "Vellore Institute of Technology",
+          "href": "http://www.vit.ac.in/"
+        },
+        {
+          "text": "College of Engineering Adoor",
+          "href": "http://www.ceadoor.ihrd.ac.in/"
+        },
+        {
+          "text": "Cochin University",
+          "href": "http://www.cusat.ac.in/"
+        },
+        {
+          "text": "IIT Guwahati,",
+          "href": "http://www.iitg.ac.in/cse/"
+        },
+        {
+          "text": "IIT Guwahati,",
+          "href": "http://www.iitg.ac.in/cse/"
+        },
+        {
+          "text": "IIT Guwahati,",
+          "href": "http://www.iitg.ac.in/cse/"
+        },
+        {
+          "text": "Rajagiri School of Engineering & Technology",
+          "href": "http://www.rajagiritech.ac.in/Home/Index.asp"
+        },
+        {
+          "text": "IIT Madras",
+          "href": "http://www.cse.iitm.ac.in/"
+        },
+        {
+          "text": "Viswajyothi College of Engineering and Technology",
+          "href": "http://vjcet.ac.in/"
+        }
+      ]
+    },
+    {
+      "url": "http://www.iitg.ac.in/johnjose/xx/",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/tourist.html",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://www.iitg.ac.in/johnjose/TEQIP/accomodation.html",
+      "title": "KIC TEQIP RACA June 2016",
+      "headings": [
+        {
+          "level": 2,
+          "text": "TEQIP Sponsored 5-day Short Term Course on Recent Advances in Computer Architecture, May 30 - June 3, 2016."
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/TEQIP/CET_logo.jpg"
+      ],
+      "linkCount": 5,
+      "canonical": "TEQIP/accomodation.html",
+      "links": [
+        {
+          "text": "Home",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/teqip_raca16.html"
+        },
+        {
+          "text": "Accomodation",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/accomodation.html"
+        },
+        {
+          "text": "Financial Support",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/fin_supp.html"
+        },
+        {
+          "text": "Latest Updates",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/updates.html"
+        },
+        {
+          "text": "Contact",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/contact.html"
+        }
+      ]
+    },
+    {
+      "url": "https://www.iitg.ac.in/johnjose/TEQIP/fin_supp.html",
+      "title": "KIC TEQIP RACA June 2016",
+      "headings": [
+        {
+          "level": 2,
+          "text": "TEQIP Sponsored 5-day Short Term Course on Recent Advances in Computer Architecture, May 30 - June 3, 2016."
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/TEQIP/CET_logo.jpg"
+      ],
+      "linkCount": 5,
+      "canonical": "TEQIP/fin_supp.html",
+      "links": [
+        {
+          "text": "Home",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/teqip_raca16.html"
+        },
+        {
+          "text": "Accomodation",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/accomodation.html"
+        },
+        {
+          "text": "Financial Support",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/fin_supp.html"
+        },
+        {
+          "text": "Latest Updates",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/updates.html"
+        },
+        {
+          "text": "Contact",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/contact.html"
+        }
+      ]
+    },
+    {
+      "url": "https://www.iitg.ac.in/johnjose/TEQIP/updates.html",
+      "title": "KIC TEQIP RACA June 2016",
+      "headings": [
+        {
+          "level": 2,
+          "text": "TEQIP Sponsored 5-day Short Term Course on Recent Advances in Computer Architecture, May 30 - June 3, 2016."
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/TEQIP/CET_logo.jpg"
+      ],
+      "linkCount": 11,
+      "canonical": "TEQIP/updates.html",
+      "links": [
+        {
+          "text": "Home",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/teqip_raca16.html"
+        },
+        {
+          "text": "Accomodation",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/accomodation.html"
+        },
+        {
+          "text": "Financial Support",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/fin_supp.html"
+        },
+        {
+          "text": "Latest Updates",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/updates.html"
+        },
+        {
+          "text": "Contact",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/contact.html"
+        },
+        {
+          "text": "Final List of Participants From TEQIP Mapped Institutions",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/final_teqip_display.pdf"
+        },
+        {
+          "text": "Final List of Participants From Non-TEQIP Institutions",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/final_non-teqip_display.pdf"
+        },
+        {
+          "text": "Campus Map.",
+          "href": "http://www.iitg.ernet.in/aa/pages/campusmap/index.php?hq"
+        },
+        {
+          "text": "Interactive Campus Map",
+          "href": "http://www.iitg.ernet.in/aa/pages/campusmap/index.php?hq"
+        },
+        {
+          "text": "How to Reach IIT Guwahati from Airport / Railway Station",
+          "href": "http://www.iitg.ac.in/sites/default/files/map.jpg"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.iitg.ac.in/johnjose/TEQIP/contact.html",
+      "title": "KIC TEQIP RACA June 2016",
+      "headings": [
+        {
+          "level": 2,
+          "text": "TEQIP Sponsored 5-day Short Term Course on Recent Advances in Computer Architecture, May 30 - June 3, 2016."
+        }
+      ],
+      "tableCount": 4,
+      "images": [
+        "https://www.iitg.ac.in/johnjose/TEQIP/CET_logo.jpg"
+      ],
+      "linkCount": 8,
+      "canonical": "TEQIP/contact.html",
+      "links": [
+        {
+          "text": "Home",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/teqip_raca16.html"
+        },
+        {
+          "text": "Accomodation",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/accomodation.html"
+        },
+        {
+          "text": "Financial Support",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/fin_supp.html"
+        },
+        {
+          "text": "Latest Updates",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/updates.html"
+        },
+        {
+          "text": "Contact",
+          "href": "https://www.iitg.ac.in/johnjose/TEQIP/contact.html"
+        },
+        {
+          "text": "Dr. John Jose",
+          "href": "http://www.iitg.ac.in/johnjose/"
+        },
+        {
+          "text": "Prof. Hemangee K. Kapoor",
+          "href": "http://www.iitg.ernet.in/hemangee/"
+        },
+        {
+          "text": "Dr. Pinaki Mitra",
+          "href": "http://www.iitg.ernet.in/pinaki/"
+        }
+      ]
+    },
+    {
+      "url": "http://www.iitg.ac.in/johnjose/GIAN/tourist.html",
+      "title": "GIAN May 2017",
+      "headings": [
+        {
+          "level": 2,
+          "text": "MHRD Sponsored GIAN Course on Scalable On-Chip Interconnects for Many-Core Systems Indian Institute of Technology Guwahati, May 24 - 30, 2017."
+        },
+        {
+          "level": 3,
+          "text": "Sight Seeing Attractions around IITG"
+        }
+      ],
+      "tableCount": 7,
+      "images": [
+        "http://www.iitg.ac.in/johnjose/GIAN/gian.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/iitggate.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/viewpoint.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/serpentine.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/lakeGuestHouse.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/acad.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/campusNight.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/brahmaputra1.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/umananda-temple.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/cruise_Rajmahal.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/Kamakhya.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/balaji-temple.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/kalashetra.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/pobitora1.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/Kaziranga.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/Manas.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/Orang.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/Nameri.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/Dibru_Saikhuwa_National_Park.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/waterfalls.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/barapani.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/nartiang.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/krangsuri.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/tawang.jpg",
+        "http://www.iitg.ac.in/johnjose/GIAN/Leisure_images/tea_garden.jpg"
+      ],
+      "linkCount": 8,
+      "canonical": "GIAN/tourist.html",
+      "links": [
+        {
+          "text": "Assam Tourism page.",
+          "href": "http://www.assamtourism.gov.in/"
+        },
+        {
+          "text": "Click here",
+          "href": "http://www.iitg.ac.in/aa/pages/campusmap/index.php?hq"
+        },
+        {
+          "text": "Pobitora Wild Life Sanctuary",
+          "href": "http://www.assamforest.in/NP_Sanctuaries/wls_Pabitora.php"
+        },
+        {
+          "text": "Kaziranga National Park",
+          "href": "http://kaziranga.assam.gov.in/wp/"
+        },
+        {
+          "text": "Manas National Park",
+          "href": "http://www.assamforest.in/NP_Sanctuaries/np_Manas.php"
+        },
+        {
+          "text": "Orang National Park",
+          "href": "http://www.assamforest.in/NP_Sanctuaries/np_Orang.php"
+        },
+        {
+          "text": "Nameri National Park",
+          "href": "http://www.assamforest.in/NP_Sanctuaries/np_Nameri.php"
+        },
+        {
+          "text": "Dibru Saikhuwa National Park",
+          "href": "http://www.assamforest.in/NP_Sanctuaries/np_dibruSaikhowa.php"
+        }
+      ]
+    }
+  ],
+  "rebuiltAt": "2026-12-22T15:38:46.684Z"
+}

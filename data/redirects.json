@@ -1,0 +1,927 @@
+[
+  {
+    "from": "/johnjose",
+    "to": "/",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/",
+    "to": "/",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/index.html",
+    "to": "/",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/news.html",
+    "to": "/news",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/publications.html",
+    "to": "/research",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/teaching.html",
+    "to": "/courses",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/students.html",
+    "to": "/students",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/inae.html",
+    "to": "/events/2024-pedagogy-training-for-teaching-and-research-excellence",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/sparc6.html",
+    "to": "/events/2022-sparc-scaling-blockchains-from-bitcoin-to-the",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/sparc5.html",
+    "to": "/events/2022-sparc-intelligent-multi-core-systems",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/sparc4.html",
+    "to": "/events/2021-sparc-blockchain-technologies-and-decentralized",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/sparc3.html",
+    "to": "/events/2021-sparc-design-principles-for-next-generation-embedded",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/sparc2.html",
+    "to": "/events/2021-sparc-domain-specific-accelerators",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/sparc1.html",
+    "to": "/events/2021-sparc-embedded-system-technologies-for-deep-learning",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/teqip3b.html",
+    "to": "/events/2019-pedagogy-effective-teaching",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/isea_ahs.html",
+    "to": "/events/2019-advances-in-hardware-security",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/teqip3.html",
+    "to": "/events/2018-short-term-advanced-computer-architecture",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/GIAN/gian2017.html",
+    "to": "/events/2017-gian-scalable-on-chip-interconnects-for-many-core",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/GIAN/tourist.html",
+    "to": "/events/2017-gian-scalable-on-chip-interconnects-for-many-core",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/TEQIP/teqip_raca16.html",
+    "to": "/events/2016-short-term-recent-advances-in-computer-architecture",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/TEQIP/accomodation.html",
+    "to": "/events/2016-short-term-recent-advances-in-computer-architecture",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/TEQIP/fin_supp.html",
+    "to": "/events/2016-short-term-recent-advances-in-computer-architecture",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/TEQIP/updates.html",
+    "to": "/events/2016-short-term-recent-advances-in-computer-architecture",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/TEQIP/contact.html",
+    "to": "/events/2016-short-term-recent-advances-in-computer-architecture",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/inae2.html",
+    "to": "/events/2025-skill-enhancement-workshop-teaching-research",
+    "kind": "page"
+  },
+  {
+    "from": "/johnjose/Brochures/digital_vlsi_fdp.pdf",
+    "to": "/files/Brochures/digital_vlsi_fdp.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Brochures/IEEE_CU.jfif",
+    "to": "/files/Brochures/IEEE_CU.jfif",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Brochures/ISEA_BITMeerut.pdf",
+    "to": "/files/Brochures/ISEA_BITMeerut.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Brochures/ISEA_CUSAT_May2022.pdf",
+    "to": "/files/Brochures/ISEA_CUSAT_May2022.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Brochures/ISEA_JSSATEB.pdf",
+    "to": "/files/Brochures/ISEA_JSSATEB.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Brochures/ISEA-SRMIST.pdf",
+    "to": "/files/Brochures/ISEA-SRMIST.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Brochures/John_shortprofile_2025.pdf",
+    "to": "/files/Brochures/John_shortprofile_2025.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Brochures/NoCArc22_CFP_Flyer.pdf",
+    "to": "/files/Brochures/NoCArc22_CFP_Flyer.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/GIAN/gian_program.pdf",
+    "to": "/files/GIAN/gian_program.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/GIAN/gian.jpg",
+    "to": "/files/GIAN/gian.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/GIAN/JohnJose_161006D01.pdf",
+    "to": "/files/GIAN/JohnJose_161006D01.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/GIAN/johnjose.jpg",
+    "to": "/files/GIAN/johnjose.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/GIAN/maurizio.jpg",
+    "to": "/files/GIAN/maurizio.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/iit_logo.jpg",
+    "to": "/files/iit_logo.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/abhijith.png",
+    "to": "/files/Images/abhijith.png",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Abhishek.jpg",
+    "to": "/files/Images/Abhishek.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Adil.jpg",
+    "to": "/files/Images/Adil.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Adwaith.jpg",
+    "to": "/files/Images/Adwaith.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Akansh_Khandelwal.jpeg",
+    "to": "/files/Images/Akansh_Khandelwal.jpeg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Ankit.jpg",
+    "to": "/files/Images/Ankit.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Anubhab_Dutta.jpeg",
+    "to": "/files/Images/Anubhab_Dutta.jpeg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Aprajit.jpg",
+    "to": "/files/Images/Aprajit.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Arpita.jpg",
+    "to": "/files/Images/Arpita.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Arya.jpg",
+    "to": "/files/Images/Arya.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/D_HAYAGRIVAN.jpeg",
+    "to": "/files/Images/D_HAYAGRIVAN.jpeg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/DeepikaS.JPG",
+    "to": "/files/Images/DeepikaS.JPG",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Dipika.jpeg",
+    "to": "/files/Images/Dipika.jpeg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Gunjan.jpg",
+    "to": "/files/Images/Gunjan.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/HIMANK_BOHARA.jpeg",
+    "to": "/files/Images/HIMANK_BOHARA.jpeg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Humam.jpeg",
+    "to": "/files/Images/Humam.jpeg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Kailash.jpg",
+    "to": "/files/Images/Kailash.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Kanishk_Mehta.jpg",
+    "to": "/files/Images/Kanishk_Mehta.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Kartheek.jpg",
+    "to": "/files/Images/Kartheek.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Khader.jpg",
+    "to": "/files/Images/Khader.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Mani.jpg",
+    "to": "/files/Images/Mani.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Manju.jpg",
+    "to": "/files/Images/Manju.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Mayank.jpg",
+    "to": "/files/Images/Mayank.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Nandan.jpg",
+    "to": "/files/Images/Nandan.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Navneet.jpg",
+    "to": "/files/Images/Navneet.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/nidhika.jpg",
+    "to": "/files/Images/nidhika.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/NikhilSingh.jpg",
+    "to": "/files/Images/NikhilSingh.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Phrang.jpeg",
+    "to": "/files/Images/Phrang.jpeg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Qualcomm.jpg",
+    "to": "/files/Images/Qualcomm.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Rajeswari.jpg",
+    "to": "/files/Images/Rajeswari.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Rajsekhar.jpg",
+    "to": "/files/Images/Rajsekhar.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Ruchika.jpg",
+    "to": "/files/Images/Ruchika.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Sibarpit.jpg",
+    "to": "/files/Images/Sibarpit.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/sivakumar.jpg",
+    "to": "/files/Images/sivakumar.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/subbulakshmi.jpg",
+    "to": "/files/Images/subbulakshmi.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Subham.jpeg",
+    "to": "/files/Images/Subham.jpeg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Surankan_De.png",
+    "to": "/files/Images/Surankan_De.png",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Syam.jpg",
+    "to": "/files/Images/Syam.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Vani.jpeg",
+    "to": "/files/Images/Vani.jpeg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Vedika.jpeg",
+    "to": "/files/Images/Vedika.jpeg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Vivekananda.jpg",
+    "to": "/files/Images/Vivekananda.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Images/Yogesh.jpg",
+    "to": "/files/Images/Yogesh.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/INAE1/IITG_logo.png",
+    "to": "/files/INAE1/IITG_logo.png",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/INAE1/Inae_logo.jpg",
+    "to": "/files/INAE1/Inae_logo.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/INAE1/INAE_TARE_2024.pdf",
+    "to": "/files/INAE1/INAE_TARE_2024.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/INAE1/Program_final.pdf",
+    "to": "/files/INAE1/Program_final.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/INAE1/SERB_logo.png",
+    "to": "/files/INAE1/SERB_logo.png",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/INAE2/Program.pdf",
+    "to": "/files/INAE2/Program.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Brochure.pdf",
+    "to": "/files/ISEA_AHS/Documents/ISEA-Workshop-IITG-2019-Brochure.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/ISEA_AHS/Images/logo.jpg",
+    "to": "/files/ISEA_AHS/Images/logo.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/ISEA_AHS/Images/prabhat.jpg",
+    "to": "/files/ISEA_AHS/Images/prabhat.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/John_2020.jpg",
+    "to": "/files/John_2020.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C1_NocArc2011_John.pdf",
+    "to": "/files/Publications/C1_NocArc2011_John.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C10_VLSID2015_Reenu.pdf",
+    "to": "/files/Publications/C10_VLSID2015_Reenu.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C11_ICACC2015_Simi.pdf",
+    "to": "/files/Publications/C11_ICACC2015_Simi.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C12_VLSISOC2015_Joe.pdf",
+    "to": "/files/Publications/C12_VLSISOC2015_Joe.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C13_ICCACC2016_Arun.pdf",
+    "to": "/files/Publications/C13_ICCACC2016_Arun.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C14_VDAT2017_Aswathy.pdf",
+    "to": "/files/Publications/C14_VDAT2017_Aswathy.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C15_ICACC2017_Aswathy.pdf",
+    "to": "/files/Publications/C15_ICACC2017_Aswathy.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C16_VLSISOC2017_Abhijit.pdf",
+    "to": "/files/Publications/C16_VLSISOC2017_Abhijit.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C17_VLSID2018_Abhijit.pdf",
+    "to": "/files/Publications/C17_VLSID2018_Abhijit.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C18_MECO2018_Mau.pdf",
+    "to": "/files/Publications/C18_MECO2018_Mau.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C19_VDAT2018_Akshay.pdf",
+    "to": "/files/Publications/C19_VDAT2018_Akshay.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C2_ICCAD2012_John.pdf",
+    "to": "/files/Publications/C2_ICCAD2012_John.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C20_VDAT2018_Midhula.pdf",
+    "to": "/files/Publications/C20_VDAT2018_Midhula.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C21_VDAT2018_Sujay.pdf",
+    "to": "/files/Publications/C21_VDAT2018_Sujay.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C22_NOCS2018_Abhijit.pdf",
+    "to": "/files/Publications/C22_NOCS2018_Abhijit.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C23_VLSISOC2018_Simi.pdf",
+    "to": "/files/Publications/C23_VLSISOC2018_Simi.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C24_DCIS2018_Mau.pdf",
+    "to": "/files/Publications/C24_DCIS2018_Mau.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C25_ISED2018_Rose.pdf",
+    "to": "/files/Publications/C25_ISED2018_Rose.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C27_VDAT2019_Rose.pdf",
+    "to": "/files/Publications/C27_VDAT2019_Rose.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C28_NOCS2019_Mau.pdf",
+    "to": "/files/Publications/C28_NOCS2019_Mau.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C29_NoCArc2019_Rose.pdf",
+    "to": "/files/Publications/C29_NoCArc2019_Rose.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C3_DATE2013_John.pdf",
+    "to": "/files/Publications/C3_DATE2013_John.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C30_TENCON2019_Rose.pdf",
+    "to": "/files/Publications/C30_TENCON2019_Rose.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C31_IOTSMS2019_Mau.pdf",
+    "to": "/files/Publications/C31_IOTSMS2019_Mau.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C32_IPDPSW_Mau.pdf",
+    "to": "/files/Publications/C32_IPDPSW_Mau.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C32_ISVLSI2020_Abhijit.pdf",
+    "to": "/files/Publications/C32_ISVLSI2020_Abhijit.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C34_NOCS2020_Manju.pdf",
+    "to": "/files/Publications/C34_NOCS2020_Manju.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C35_ICCD2020_Joe.pdf",
+    "to": "/files/Publications/C35_ICCD2020_Joe.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C36_ICCD2020_Abhijit.pdf",
+    "to": "/files/Publications/C36_ICCD2020_Abhijit.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C37_GLSVLSI2021_Sivakumar.pdf",
+    "to": "/files/Publications/C37_GLSVLSI2021_Sivakumar.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C38_NOCS2021_Vedika.pdf",
+    "to": "/files/Publications/C38_NOCS2021_Vedika.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C39_NoCArc2021_Humam.pdf",
+    "to": "/files/Publications/C39_NoCArc2021_Humam.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C4_ICCD2013_Bhawna.pdf",
+    "to": "/files/Publications/C4_ICCD2013_Bhawna.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C40_INDICON2021_Thejaswini.pdf",
+    "to": "/files/Publications/C40_INDICON2021_Thejaswini.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C41_ISDCS2022_Sachin.pdf",
+    "to": "/files/Publications/C41_ISDCS2022_Sachin.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C42_ISDCS2022_Siva.pdf",
+    "to": "/files/Publications/C42_ISDCS2022_Siva.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C43_GLSVLSI22_Rose.pdf",
+    "to": "/files/Publications/C43_GLSVLSI22_Rose.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C44_GLSVLSI2022_Ruchika.pdf",
+    "to": "/files/Publications/C44_GLSVLSI2022_Ruchika.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C47_VLSISOC2022_Yogesh.pdf",
+    "to": "/files/Publications/C47_VLSISOC2022_Yogesh.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C48_VLSISOC2022_Akshay.pdf",
+    "to": "/files/Publications/C48_VLSISOC2022_Akshay.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C49_VLSISOC2022_Humam.pdf",
+    "to": "/files/Publications/C49_VLSISOC2022_Humam.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C5_DATE2014_Gnaneswar.pdf",
+    "to": "/files/Publications/C5_DATE2014_Gnaneswar.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C6_GLSVLSI2014_Simi.pdf",
+    "to": "/files/Publications/C6_GLSVLSI2014_Simi.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C64_COINS_Manju.pdf",
+    "to": "/files/Publications/C64_COINS_Manju.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C7_ICACC2014_Reenu.pdf",
+    "to": "/files/Publications/C7_ICACC2014_Reenu.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C8_ICACCI2014_Teena.pdf",
+    "to": "/files/Publications/C8_ICACCI2014_Teena.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/C9_NoCArc014_Bivil.pdf",
+    "to": "/files/Publications/C9_NoCArc014_Bivil.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/J1_TODAES2014_John.pdf",
+    "to": "/files/Publications/J1_TODAES2014_John.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/J10_IEEETC_Abhijit.pdf",
+    "to": "/files/Publications/J10_IEEETC_Abhijit.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/J11_IEEETVLSI_Abhijit.pdf",
+    "to": "/files/Publications/J11_IEEETVLSI_Abhijit.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/J12_IEEETPDS_Dipika.pdf",
+    "to": "/files/Publications/J12_IEEETPDS_Dipika.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/J13_IEEECEM_Abhijit.pdf",
+    "to": "/files/Publications/J13_IEEECEM_Abhijit.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/J2_IJCISIM2017_Elizabeth.pdf",
+    "to": "/files/Publications/J2_IJCISIM2017_Elizabeth.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/J3_IJEG_Elizabeth.pdf",
+    "to": "/files/Publications/J3_IJEG_Elizabeth.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/J4_IETCDT_Simi.pdf",
+    "to": "/files/Publications/J4_IETCDT_Simi.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/J5_JPDC_Dipika.pdf",
+    "to": "/files/Publications/J5_JPDC_Dipika.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/J6_IET_CDT_Dipika.pdf",
+    "to": "/files/Publications/J6_IET_CDT_Dipika.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/J7_ACMJETC_Mau.pdf",
+    "to": "/files/Publications/J7_ACMJETC_Mau.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/Publications/J9_NANOCOMNET_Rose.pdf",
+    "to": "/files/Publications/J9_NANOCOMNET_Rose.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC1/Cilardo_Day_1.pdf",
+    "to": "/files/SPARC1/Cilardo_Day_1.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC1/Cilardo_Day_2.pdf",
+    "to": "/files/SPARC1/Cilardo_Day_2.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC1/Cilardo_Day_3.pdf",
+    "to": "/files/SPARC1/Cilardo_Day_3.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC1/Cilardo_Day_4.pdf",
+    "to": "/files/SPARC1/Cilardo_Day_4.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC1/cilardo.jpg",
+    "to": "/files/SPARC1/cilardo.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC1/sparc_logo.png",
+    "to": "/files/SPARC1/sparc_logo.png",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC1/SPARC1_Brochure.pdf",
+    "to": "/files/SPARC1/SPARC1_Brochure.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC2/lecture1-dsa_intro.pdf",
+    "to": "/files/SPARC2/lecture1-dsa_intro.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC2/lecture2-dnn_computation.pdf",
+    "to": "/files/SPARC2/lecture2-dnn_computation.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC2/lecture3-dataflow.pdf",
+    "to": "/files/SPARC2/lecture3-dataflow.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC2/lecture4-simba_and_compression.pdf",
+    "to": "/files/SPARC2/lecture4-simba_and_compression.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC2/Mau.jpg",
+    "to": "/files/SPARC2/Mau.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC2/Workshop_SPARC_Maurizio.pdf",
+    "to": "/files/SPARC2/Workshop_SPARC_Maurizio.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC3/DTOptimizations.pdf",
+    "to": "/files/SPARC3/DTOptimizations.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC3/Future.pdf",
+    "to": "/files/SPARC3/Future.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC3/Introduction.pdf",
+    "to": "/files/SPARC3/Introduction.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC3/NGMES.pdf",
+    "to": "/files/SPARC3/NGMES.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC3/Prog_Demo.pdf",
+    "to": "/files/SPARC3/Prog_Demo.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC3/RTOptimizations.pdf",
+    "to": "/files/SPARC3/RTOptimizations.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC3/Workshop_SPARC_Amit.pdf",
+    "to": "/files/SPARC3/Workshop_SPARC_Amit.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC4/BlockChain_SPARC _DAY2.pdf",
+    "to": "/files/SPARC4/BlockChain_SPARC _DAY2.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC4/BlockChain_SPARC_day1.pdf",
+    "to": "/files/SPARC4/BlockChain_SPARC_day1.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC4/Davide_Patti.jpg",
+    "to": "/files/SPARC4/Davide_Patti.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC4/Workshop_SPARC4_Davide.pdf",
+    "to": "/files/SPARC4/Workshop_SPARC4_Davide.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC5/Day1.pdf",
+    "to": "/files/SPARC5/Day1.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC5/Day2.pdf",
+    "to": "/files/SPARC5/Day2.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC5/Day3.pdf",
+    "to": "/files/SPARC5/Day3.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC5/Workshop_SPARC_Amit.pdf",
+    "to": "/files/SPARC5/Workshop_SPARC_Amit.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC6/ScalingBlockchains_Day1.pdf",
+    "to": "/files/SPARC6/ScalingBlockchains_Day1.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC6/ScalingBlockchains_Day2.pdf",
+    "to": "/files/SPARC6/ScalingBlockchains_Day2.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC6/ScalingBlockchains_Day3.pdf",
+    "to": "/files/SPARC6/ScalingBlockchains_Day3.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/SPARC6/Workshop_SPARC6_Davide.pdf",
+    "to": "/files/SPARC6/Workshop_SPARC6_Davide.pdf",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/TEQIP-3/CET_logo.jpg",
+    "to": "/files/TEQIP-3/CET_logo.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/TEQIP/CET_logo.jpg",
+    "to": "/files/TEQIP/CET_logo.jpg",
+    "kind": "asset"
+  },
+  {
+    "from": "/johnjose/TEQIP/RACA-program.pdf",
+    "to": "/files/TEQIP/RACA-program.pdf",
+    "kind": "asset"
+  }
+]

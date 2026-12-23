@@ -1,0 +1,218 @@
+{
+  "profile": {
+    "name": "JOHN JOSE",
+    "title": "Professor",
+    "department": "Department of Computer Science & Engineering",
+    "institute": "Indian Institute of Technology Guwahati",
+    "address": "Guwahati - 781039, Assam, India",
+    "office": "Room Number H-201, CSE Dept, IITG",
+    "phone": "0361- 2583256",
+    "email": "johnjose@iitg.ac.in",
+    "emailRaw": "johnjose [AT] iitg [DOT] ac [DOT] in",
+    "introText": "Dr. John Jose works in the domain of multicore computer architecture. His research group in Multicore ARchitecture and Systems (MARS) Lab explore various cutting edge research problems in the following domain. An overview of MARS lab, its members and research works are briefed here. For more details about ongoing research click here.",
+    "labName": "MARS Lab (Multicore ARchitecture and Systems)",
+    "labUrl": "https://www.iitg.ac.in/cseweb/marslab/",
+    "portraitLegacyPath": "John_2020.jpg",
+    "logoLegacyPath": "iit_logo.jpg",
+    "newsLastUpdatedRaw": "[Last updated on 08.10.2026]",
+    "portraitAssetKey": "asset-John_2020.jpg",
+    "logoAssetKey": "asset-iit_logo.jpg"
+  },
+  "researchAreas": [
+    {
+      "seedKey": "area-1",
+      "title": "Network on Chip and Cache Optimisation in Tiled Chip Multi-Processors",
+      "order": 1
+    },
+    {
+      "seedKey": "area-2",
+      "title": "Disaggregated Memory Management in Data Center Architectures",
+      "order": 2
+    },
+    {
+      "seedKey": "area-3",
+      "title": "Interconnect Design and Compiler Mapping Techniques in Multicore Quantum Systems",
+      "order": 3
+    },
+    {
+      "seedKey": "area-4",
+      "title": "Machine Learning based Domain Specific Accelerators",
+      "order": 4
+    },
+    {
+      "seedKey": "area-5",
+      "title": "Non-Volatile Memory Technology",
+      "order": 5
+    },
+    {
+      "seedKey": "area-6",
+      "title": "Secure System on Chip Design Techniques",
+      "order": 6
+    }
+  ],
+  "externalProfiles": [
+    {
+      "seedKey": "profile-link-cv-1",
+      "label": "Short CV",
+      "url": "https://www.iitg.ac.in/johnjose/Brochures/John_shortprofile_2025.pdf",
+      "kind": "CV",
+      "order": 1,
+      "legacyPath": "Brochures/John_shortprofile_2025.pdf"
+    },
+    {
+      "seedKey": "profile-link-dblp-2",
+      "label": "DBLP",
+      "url": "http://dblp.uni-trier.de/pers/hd/j/Jose:John",
+      "kind": "DBLP",
+      "order": 2
+    },
+    {
+      "seedKey": "profile-link-google_scholar-3",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.co.in/citations?hl=en&user=Zp4X1NsAAAAJ&view_op=list_works&gmla=AJsN-F7q-r-xt0S1lomjmEJCpjYUex81Sya5JSOuiTHKbCnE_T38nCO3eVt_sR7xMfKjTxfa6EzKzsamzNrh25JGepUyu7QDwA",
+      "kind": "GOOGLE_SCHOLAR",
+      "order": 3
+    },
+    {
+      "seedKey": "profile-link-scopus-4",
+      "label": "Scopus Author Profile",
+      "url": "https://www.scopus.com/authid/detail.uri?authorId=54882122100",
+      "kind": "SCOPUS",
+      "order": 4
+    },
+    {
+      "seedKey": "profile-link-irins-5",
+      "label": "IRINS Faculty Profile",
+      "url": "https://iitg.irins.org/profile/128280",
+      "kind": "IRINS",
+      "order": 5
+    },
+    {
+      "seedKey": "profile-link-lab-6",
+      "label": "MARS Lab",
+      "url": "https://www.iitg.ac.in/cseweb/marslab/",
+      "kind": "LAB",
+      "order": 6
+    },
+    {
+      "seedKey": "profile-link-video-7",
+      "label": "MARS Lab Video",
+      "url": "https://tinyurl.com/y9qs9jl6",
+      "kind": "VIDEO",
+      "order": 7
+    }
+  ],
+  "education": [
+    {
+      "seedKey": "edu-1",
+      "degree": "Ph.D",
+      "institution": "Indian Institute of Technology Madras",
+      "institutionUrl": "http://www.cse.iitm.ac.in/",
+      "location": "Chennai, Tamil Nadu",
+      "links": [
+        {
+          "text": "Indian Institute of Technology Madras",
+          "url": "http://www.cse.iitm.ac.in/"
+        }
+      ],
+      "yearsText": "2009-2014",
+      "startYear": 2009,
+      "endYear": 2014,
+      "order": 1
+    },
+    {
+      "seedKey": "edu-2",
+      "degree": "M.Tech",
+      "institution": "Vellore Institute of Technology",
+      "institutionUrl": "http://www.vit.ac.in/",
+      "location": "Vellore, Tamil Nadu",
+      "links": [
+        {
+          "text": "Vellore Institute of Technology",
+          "url": "http://www.vit.ac.in/"
+        }
+      ],
+      "yearsText": "2004-2006",
+      "startYear": 2004,
+      "endYear": 2006,
+      "order": 2
+    },
+    {
+      "seedKey": "edu-3",
+      "degree": "B.Tech",
+      "institution": "College of Engineering Adoor",
+      "institutionUrl": "http://www.ceadoor.ihrd.ac.in/",
+      "location": "Cochin University, Kerala",
+      "links": [
+        {
+          "text": "College of Engineering Adoor",
+          "url": "http://www.ceadoor.ihrd.ac.in/"
+        },
+        {
+          "text": "Cochin University",
+          "url": "http://www.cusat.ac.in/"
+        }
+      ],
+      "yearsText": "1999-2003",
+      "startYear": 1999,
+      "endYear": 2003,
+      "order": 3
+    }
+  ],
+  "experience": [
+    {
+      "seedKey": "exp-1",
+      "role": "Professor",
+      "organisation": "CSE Department, IIT Guwahati, Guwahati",
+      "organisationUrl": "http://www.iitg.ac.in/cse/",
+      "location": "",
+      "periodText": "October 2026 till date",
+      "order": 1
+    },
+    {
+      "seedKey": "exp-2",
+      "role": "Associate Professor",
+      "organisation": "CSE Department, IIT Guwahati, Guwahati",
+      "organisationUrl": "http://www.iitg.ac.in/cse/",
+      "location": "",
+      "periodText": "October 2021 October 2026",
+      "order": 2
+    },
+    {
+      "seedKey": "exp-3",
+      "role": "Assistant Professor",
+      "organisation": "CSE Department, IIT Guwahati, Guwahati",
+      "organisationUrl": "http://www.iitg.ac.in/cse/",
+      "location": "",
+      "periodText": "July 2015 to October 2021",
+      "order": 3
+    },
+    {
+      "seedKey": "exp-4",
+      "role": "Assistant Professor",
+      "organisation": "Rajagiri School of Engineering & Technology, Cochin",
+      "organisationUrl": "http://www.rajagiritech.ac.in/Home/Index.asp",
+      "location": "",
+      "periodText": "July 2013 to June 2015",
+      "order": 4
+    },
+    {
+      "seedKey": "exp-5",
+      "role": "Teaching & Research Assistant",
+      "organisation": "CSE Department, IIT Madras, Chennai",
+      "organisationUrl": "http://www.cse.iitm.ac.in/",
+      "location": "",
+      "periodText": "January 2009 to June 2013",
+      "order": 5
+    },
+    {
+      "seedKey": "exp-6",
+      "role": "Assistant Professor",
+      "organisation": "Viswajyothi College of Engineering and Technology, Muvattupuzha",
+      "organisationUrl": "http://vjcet.ac.in/",
+      "location": "",
+      "periodText": "June 2003 to December 2008",
+      "order": 6
+    }
+  ]
+}
