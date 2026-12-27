@@ -23,6 +23,7 @@ export default function HomeView() {
         <>
           <div className="masthead has-portrait">
             <div>
+              <a className="hero-logo" href="https://www.iitg.ac.in/" {...ext} aria-label="Indian Institute of Technology Guwahati (opens in a new tab)"><img src={href("/files/iit_logo.jpg")} alt="IIT Guwahati logo" width={96} height={117} /></a>
               <p className="affil"><span>{p.title}, {p.department}</span><span>{p.institute}</span><span>{p.address}</span></p>
               <div className="contact" id="contact"><dl>
                 <dt>Office</dt><dd>{p.office}</dd>
