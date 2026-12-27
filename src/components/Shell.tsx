@@ -24,6 +24,7 @@ export function Nav() {
     <>
       <button type="button" className="nav-toggle" hidden={!js} aria-expanded={open} aria-controls="site-menu" aria-label={open ? "Close menu" : "Open menu"} onClick={() => { setTouched(true); setOpen((o) => !o); }}>
         <span className="bars" aria-hidden="true" />
+        <span className="nav-label" aria-hidden="true">{open ? "Close" : "Menu"}</span>
       </button>
       {js && open && <div className="nav-scrim" aria-hidden="true" onClick={() => setOpen(false)} />}
       <nav id="site-menu" className={`site-nav${js ? " js" : ""}${open ? " open" : ""}${touched ? " anim" : ""}`} aria-label="Main">
