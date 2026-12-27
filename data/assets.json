@@ -103,12 +103,12 @@
     "group": "BROCHURE",
     "visibility": "PUBLIC",
     "reviewReason": null,
-    "status": "MISSING",
+    "status": "PRESENT",
     "ambiguousFile": false,
-    "bytes": null,
-    "sha256": null,
+    "bytes": 559136,
+    "sha256": "d3a29e6674253cc7ab9429e73d9232911f2ad0c9da34b831181baa1855f45306",
     "duplicateOf": null,
-    "publicPath": null,
+    "publicPath": "/files/Brochures/ISEA_ISEA_JSSSTU.pdf",
     "sourceUrls": [
       "http://www.iitg.ac.in/johnjose/Brochures/ISEA_ISEA_JSSSTU.pdf"
     ],
@@ -2168,12 +2168,12 @@
     "group": "SLIDES",
     "visibility": "PUBLIC",
     "reviewReason": null,
-    "status": "MISSING",
+    "status": "PRESENT",
     "ambiguousFile": false,
-    "bytes": null,
-    "sha256": null,
+    "bytes": 103927,
+    "sha256": "bfa03b98d73ce2a6c9592650218e708ae6db5c84cd6c3b50d7b72a2a45bc5c68",
     "duplicateOf": null,
-    "publicPath": null,
+    "publicPath": "/files/INAE2/CampusBus.PDF",
     "sourceUrls": [
       "https://www.iitg.ac.in/johnjose/INAE2/CampusBus.PDF"
     ],
@@ -3392,12 +3392,12 @@
     "group": "PUBLICATION_PDF",
     "visibility": "PUBLIC",
     "reviewReason": null,
-    "status": "MISSING",
+    "status": "PRESENT",
     "ambiguousFile": false,
-    "bytes": null,
-    "sha256": null,
+    "bytes": 636318,
+    "sha256": "77273831f7f968f3a3c902fa76a738b548e81163055e895f990e1d43230154c9",
     "duplicateOf": null,
-    "publicPath": null,
+    "publicPath": "/files/Publications/C45_ISVLSI022_Manju.pdf",
     "sourceUrls": [
       "http://www.iitg.ac.in/johnjose/Publications/C45_ISVLSI022_Manju.pdf"
     ],
@@ -3416,12 +3416,12 @@
     "group": "PUBLICATION_PDF",
     "visibility": "PUBLIC",
     "reviewReason": null,
-    "status": "MISSING",
+    "status": "PRESENT",
     "ambiguousFile": false,
-    "bytes": null,
-    "sha256": null,
+    "bytes": 308236,
+    "sha256": "073ce179a0b5dc7e9334680f5c5dd2b25855601cd7eba8a9519f0f67f95319e0",
     "duplicateOf": null,
-    "publicPath": null,
+    "publicPath": "/files/Publications/C46_ISVLSI022_Abhijit.pdf",
     "sourceUrls": [
       "http://www.iitg.ac.in/johnjose/Publications/C46_ISVLSI022_Abhijit.pdf"
     ],
@@ -5765,12 +5765,12 @@
     "group": "LOGO",
     "visibility": "PUBLIC",
     "reviewReason": null,
-    "status": "MISSING",
+    "status": "PRESENT",
     "ambiguousFile": false,
-    "bytes": null,
-    "sha256": null,
+    "bytes": 183961,
+    "sha256": "1c74b6065406b25506dd8ce6d3d384ac4f1c2ee5227b32cacdf0d40f17513712",
     "duplicateOf": null,
-    "publicPath": null,
+    "publicPath": "/files/TEQIP-3/CET_logo1.jpg",
     "sourceUrls": [
       "http://www.iitg.ac.in/johnjose/TEQIP-3/CET_logo1.jpg"
     ],
@@ -5883,12 +5883,12 @@
     "group": "BROCHURE",
     "visibility": "PUBLIC",
     "reviewReason": null,
-    "status": "MISSING",
+    "status": "PRESENT",
     "ambiguousFile": false,
-    "bytes": null,
-    "sha256": null,
+    "bytes": 456994,
+    "sha256": "ba5fb06670d1e2f363a4cb425d49fd94689c6c1631297a21bf5151d8a6bf7503",
     "duplicateOf": null,
-    "publicPath": null,
+    "publicPath": "/files/TEQIP-3/PWET2019/Pedagogy_Workshop_June19_Brochure.pdf",
     "sourceUrls": [
       "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/Pedagogy_Workshop_June19_Brochure.pdf"
     ],
@@ -5907,12 +5907,12 @@
     "group": "PROGRAMME",
     "visibility": "PUBLIC",
     "reviewReason": null,
-    "status": "MISSING",
+    "status": "PRESENT",
     "ambiguousFile": false,
-    "bytes": null,
-    "sha256": null,
+    "bytes": 107307,
+    "sha256": "83125071e80f855767b6714f929e3e7a0f21887b6115bf9f1e66bb0a4d638d73",
     "duplicateOf": null,
-    "publicPath": null,
+    "publicPath": "/files/TEQIP-3/PWET2019/ProgramSchedule.pdf",
     "sourceUrls": [
       "http://www.iitg.ac.in/johnjose/TEQIP-3/PWET2019/ProgramSchedule.pdf"
     ],
@@ -6078,12 +6078,12 @@
     "group": "BROCHURE",
     "visibility": "PUBLIC",
     "reviewReason": null,
-    "status": "MISSING",
+    "status": "PRESENT",
     "ambiguousFile": false,
-    "bytes": null,
-    "sha256": null,
+    "bytes": 545172,
+    "sha256": "5b0017f738705ad6085a9b89cca001d962d057f6aa937abd4e5fbc213e640ddb",
     "duplicateOf": null,
-    "publicPath": null,
+    "publicPath": "/files/TEQIP-3/TEQIP3_ACA_Brochure.pdf",
     "sourceUrls": [
       "http://www.iitg.ac.in/johnjose/TEQIP-3/TEQIP3_ACA_Brochure.pdf"
     ],
@@ -6242,5 +6242,31 @@
     "linkTexts": [
       "Detailed Technical Programme"
     ]
+  },
+  {
+    "seedKey": "asset-Images/John_2025.jpg",
+    "legacyPath": "Images/John_2025.jpg",
+    "fileName": "John_2025.jpg",
+    "ext": "jpg",
+    "group": "PORTRAIT",
+    "visibility": "PUBLIC",
+    "reviewReason": null,
+    "status": "PRESENT",
+    "ambiguousFile": false,
+    "bytes": 39130,
+    "sha256": "07f3d7c711f5dd7546150b22b082b22ed41ef008f18cbb881869b0a645c6b194",
+    "duplicateOf": null,
+    "publicPath": "/files/Images/John_2025.jpg",
+    "sourceUrls": [
+      "https://www.iitg.ac.in/johnjose/Images/John_2025.jpg"
+    ],
+    "linkedFrom": [
+      "index.html",
+      "news.html",
+      "publications.html",
+      "students.html",
+      "teaching.html"
+    ],
+    "linkTexts": []
   }
 ]

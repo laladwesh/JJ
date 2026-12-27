@@ -3,7 +3,6 @@ import Link from "next/link";
 import { useApi } from "@/lib/useApi";
 import { href } from "@/lib/api";
 import { Async } from "@/components/Shell";
-import MeshDiagram from "@/components/MeshDiagram";
 
 type Profile = { profile: { name: string; title: string; department: string; institute: string; address: string; office: string; phone: string; emailMasked: string; intro: string; labName: string; labUrl: string; portrait: string | null };
   researchAreas: { title: string }[]; externalProfiles: { label: string; url: string }[];
@@ -18,10 +17,8 @@ export default function HomeView() {
   const news = useApi<News>("/news");
   return (
     <>
-    <p className="kicker">Professor</p>
-    <h1>John Jose</h1>
+    <h1 className="name-caps">John Jose</h1>
     <Async r={prof}>{({ profile: p, researchAreas, externalProfiles, education, experience }) => {
-      const summary = p.intro.split(/(?<=\.)\s+/).slice(0, 2).join(" ");
       return (
         <>
           <div className={`masthead ${p.portrait ? "has-portrait" : ""}`}>
@@ -43,24 +40,25 @@ export default function HomeView() {
             <h2 id="research">Research</h2>
             <div className="research-row">
               <div>
-                <p className="prose">{summary} The group, the <a href={p.labUrl} {...ext}>{p.labName}</a>, works on:</p>
-                <ol className="areas">{researchAreas.map((a) => <li key={a.title}><span>{a.title}</span></li>)}</ol>
+                <ul className="areas">{researchAreas.map((a) => <li key={a.title}>{a.title}</li>)}</ul>
+                <p className="more"><Link href="/research/">Projects and publications</Link></p>
               </div>
-              <MeshDiagram />
+              <aside className="latest" aria-labelledby="latest">
+                <h3 id="latest">Latest news</h3>
+                <Async r={news}>{(items) => (
+                  <>
+                    <ul className="latest-list">{items.slice(0, 5).map((n) => (
+                      <li key={n.id}>
+                        <time>{n.rawDate}</time>
+                        <p><Link href="/news/">{n.text}</Link></p>
+                        {n.links[0] && <a className="latest-ext" href={n.links[0].url} {...ext}>{n.links[0].text || "Open link"}</a>}
+                      </li>
+                    ))}</ul>
+                    <p className="more"><Link href="/news/">All news</Link></p>
+                  </>
+                )}</Async>
+              </aside>
             </div>
-            <p className="more"><Link href="/research/">Projects and publications</Link></p>
-          </section>
-
-          <section aria-labelledby="latest">
-            <h2 id="latest">Latest news</h2>
-            <Async r={news}>{(items) => (
-              <>
-                <ol className="entries">{items.slice(0, 5).map((n) => (
-                  <li key={n.id}><time>{n.rawDate}</time><p>{n.text}</p></li>
-                ))}</ol>
-                <p className="more"><Link href="/news/">All news</Link></p>
-              </>
-            )}</Async>
           </section>
 
           <div className="two-col">
