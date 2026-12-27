@@ -40,9 +40,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="site-footer">
           <div className="wrap">
             <div className="foot-grid">
-              <div>
-                <p className="foot-name">John Jose</p>
-                <p>Professor, Department of Computer Science &amp; Engineering<br />Indian Institute of Technology Guwahati<br />Guwahati 781039, Assam, India</p>
+              <div className="foot-id">
+                <a className="foot-logo" href="https://www.iitg.ac.in/" target="_blank" rel="noopener noreferrer" aria-label="Indian Institute of Technology Guwahati (opens in a new tab)"><img src={`${BASE_PATH}/files/iit_logo.jpg`} alt="IIT Guwahati logo" width={72} height={88} /></a>
+                <div>
+                  <p className="foot-name">John Jose</p>
+                  <p>Professor, Department of Computer Science &amp; Engineering<br />Indian Institute of Technology Guwahati<br />Guwahati 781039, Assam, India</p>
+                </div>
               </div>
               <nav aria-label="Academic profiles">
                 <p className="foot-head">Profiles</p>
@@ -51,8 +54,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </div>
             <p className="foot-note">Archived pages describe past events; dates, deadlines and contact details on them may no longer apply. <a href={`${BASE_PATH}/sitemap.xml`}>Sitemap</a></p>
             <div className="credit">
-              <p className="dedication">Dedicated to Prof. John Jose, with gratitude and respect.</p>
-              <p className="byline">Designed, built &amp; deployed with care by <a href="https://avinashgupta.in" target="_blank" rel="noopener noreferrer">Avinash Gupta</a>, B.Tech 2023&ndash;27 <span aria-hidden="true">&middot;</span> <a href="https://avinashgupta.in" target="_blank" rel="noopener noreferrer">avinashgupta.in</a></p>
+              <p className="byline">Designed, developed and deployed by <a href="https://avinashgupta.in" target="_blank" rel="noopener noreferrer">Avinash Gupta</a> <span aria-hidden="true">&middot;</span> <a href="https://avinashgupta.in" target="_blank" rel="noopener noreferrer">avinashgupta.in</a></p>
             </div>
           </div>
         </footer>

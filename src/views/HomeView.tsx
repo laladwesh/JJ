@@ -35,7 +35,6 @@ export default function HomeView() {
             </div>
             <div className="identity">
               {p.portrait && <figure className="portrait"><img src={href(p.portrait)} alt="Portrait of John Jose" width={184} height={230} /></figure>}
-              <a className="logo-fig" href="https://www.iitg.ac.in/" {...ext} aria-label="Indian Institute of Technology Guwahati (opens in a new tab)"><img src={href("/files/iit_logo.jpg")} alt="IIT Guwahati logo" width={184} height={178} /></a>
             </div>
           </div>
 

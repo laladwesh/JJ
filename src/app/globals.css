@@ -103,10 +103,6 @@ section > h2 { border-top: 1px solid var(--ink); padding-top: 0.7rem; margin-bot
 .masthead { display: grid; gap: 2rem; align-items: start; }
 @media (min-width: 46rem) { .masthead.has-portrait { grid-template-columns: 1fr auto; } }
 .identity { display: flex; gap: 1rem; align-items: flex-start; }
-.identity > * { flex: none; width: calc(50% - 0.5rem); max-width: 11.5rem; min-width: 0; margin: 0; box-sizing: border-box; }
-@media (min-width: 46rem) { .identity > * { flex: none; width: 11.5rem; } }
-.logo-fig { box-sizing: border-box; display: flex; align-items: center; justify-content: center; aspect-ratio: 427 / 520; background: #fff; border: 1px solid var(--rule); padding: 0.9rem; }
-.logo-fig img { width: 100%; height: auto; display: block; }
 .masthead .affil { font-size: 1.1rem; margin-top: 0.8rem; max-width: 36rem; }
 .masthead .affil span { display: block; }
 .portrait { margin: 0; max-width: 11.5rem; }
@@ -226,3 +222,8 @@ html { scroll-behavior: smooth; }
 .mesh { margin: 0; color: var(--ink); }
 .mesh svg { display: block; width: 100%; height: auto; max-width: 15rem; }
 .mesh figcaption { font-size: 0.82rem; color: var(--muted); margin-top: 0.6rem; max-width: 15rem; line-height: 1.4; }
+
+.foot-id { display: flex; gap: 1rem; align-items: flex-start; }
+.foot-id > div { min-width: 0; }
+.foot-logo { flex: none; background: #fff; border: 1px solid var(--rule); padding: 0.35rem; line-height: 0; }
+.foot-logo img { width: 4.2rem; height: auto; display: block; }

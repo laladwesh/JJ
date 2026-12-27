@@ -12,6 +12,10 @@ The site has **no server at runtime**. Each page loads its content in the browse
 Editing content in `/admin` changes the site immediately for new visitors (the API caches for 5 minutes); no rebuild is needed.
 You rebuild and re-upload only for code changes, **new event pages**, or changed public files (below).
 
+### Reordering lists by dragging
+
+In the admin sidebar, **Reorder lists** lets the owner drag rows into the order the public site should show, then press **Save order** for that list. It covers the Students team groups, research areas, profile links, career, education, projects, publications (within a year) and the sections and links of an event page. News, courses and events are ordered by date or year, so they are not in it. The order is stored in each record's `order` field. `npm run seed:overwrite` resets it to the original order, so do not run that against production.
+
 ## Run it locally
 
 Requirements: Node 20+.
