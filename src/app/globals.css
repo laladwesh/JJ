@@ -283,3 +283,11 @@ html { scroll-behavior: smooth; }
 .masthead .profiles { margin-top: 0.55rem; }
 #research { margin-bottom: 0.4rem; }
 .research-row .areas { margin-top: 0; }
+
+/* Small screens: logo above the address so the text gets the full width */
+@media (max-width: 45.99rem) {
+  .foot-id { flex-direction: column; gap: 0.6rem; }
+  .foot-logo img { width: 4.5rem; }
+  .foot-id p { line-height: 1.5; margin-bottom: 0.4em; }
+  .foot-contact dd { overflow-wrap: anywhere; }
+}
