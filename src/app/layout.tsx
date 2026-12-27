@@ -29,6 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a className="skip" href="#main">Skip to content</a>
         <header className="site-header">
           <div className="wrap">
+            <a className="logo" href="https://www.iitg.ac.in/" target="_blank" rel="noopener noreferrer" aria-label="Indian Institute of Technology Guwahati (opens in a new tab)"><img src={`${BASE_PATH}/files/iit_logo.jpg`} alt="IIT Guwahati logo" width={40} height={39} /></a>
             <Link className="brand" href="/">John Jose<small>Department of Computer Science &amp; Engineering, IIT Guwahati</small></Link>
             <Nav />
           </div>

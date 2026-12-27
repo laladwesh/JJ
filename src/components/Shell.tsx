@@ -1,22 +1,38 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import type { Remote } from "@/lib/useApi";
 
 const NAV = [["/", "Home"], ["/publications/", "Publications"], ["/projects/", "Projects"], ["/students/", "Students"], ["/courses/", "Courses"], ["/news/", "News"], ["/events/", "Events"]] as const;
 
 export function Nav() {
-  const path = (usePathname() ?? "/").replace(/\/?$/, "/");
+  const pathname = usePathname() ?? "/";
+  const path = pathname.replace(/\/?$/, "/");
+  const [open, setOpen] = useState(false);
+  const [js, setJs] = useState(false); // without JavaScript the menu simply stays open as a normal list
+  useEffect(() => setJs(true), []);
+  useEffect(() => setOpen(false), [pathname]);
+  useEffect(() => {
+    if (!open) return;
+    const k = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
+    document.addEventListener("keydown", k);
+    return () => document.removeEventListener("keydown", k);
+  }, [open]);
   return (
-    <nav className="site-nav" aria-label="Main">
-      <ul>
-        {NAV.map(([to, label]) => {
-          const here = to === "/" ? path === "/" : path.startsWith(to);
-          return <li key={to}><Link href={to} aria-current={here ? "page" : undefined}>{label}</Link></li>;
-        })}
-      </ul>
-    </nav>
+    <>
+      <button type="button" className="nav-toggle" hidden={!js} aria-expanded={open} aria-controls="site-menu" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen((o) => !o)}>
+        <span className="bars" aria-hidden="true" />
+      </button>
+      <nav id="site-menu" className={`site-nav${js ? " js" : ""}${open ? " open" : ""}`} aria-label="Main">
+        <ul onClick={() => setOpen(false)}>
+          {NAV.map(([to, label]) => {
+            const here = to === "/" ? path === "/" : path.startsWith(to);
+            return <li key={to}><Link href={to} aria-current={here ? "page" : undefined}>{label}</Link></li>;
+          })}
+        </ul>
+      </nav>
+    </>
   );
 }
 

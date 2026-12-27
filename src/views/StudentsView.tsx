@@ -1,23 +1,46 @@
 "use client";
+import { useMemo, useState } from "react";
 import { useApi } from "@/lib/useApi";
 import { href } from "@/lib/api";
 import { Async } from "@/components/Shell";
 
 type M = { id: string; category: string; role: string; honorific: string | null; name: string; profileUrl: string | null; photo: string | null; designation: string; joinedText: string | null; periodText: string | null; endYear: number | null; researchTopic: string | null; thesisTitle: string | null; thesisDateText: string | null; coSupervisors: { name: string; url: string | null }[]; background: string | null; currentAffiliation: string | null; firstJob: string | null; honours: string[] };
 const GROUPS = [["PDF_ALUMNI", "Post-doctoral alumni"], ["PHD_ALUMNI", "Ph.D. alumni"], ["MTECH_ALUMNI", "M.Tech. alumni"], ["BTECH_ALUMNI", "B.Tech. alumni"]] as const;
+const PROGRAMMES: Record<string, string> = { POSTDOC: "Post-doctoral", PHD: "Ph.D.", MTECH: "M.Tech.", BTECH: "B.Tech." };
+/** First and last year a member was with the group (the period text can run a year past endYear). */
+function span(m: M & { startYear?: number | null }): [number, number] {
+  const ys = (m.periodText ?? "").match(/\b(?:19|20)\d{2}\b/g)?.map(Number) ?? [];
+  const start = m.startYear ?? (ys.length ? Math.min(...ys) : m.endYear ?? 0);
+  const end = Math.max(m.endYear ?? 0, ...(ys.length ? ys : [0]), m.category === "CURRENT" ? new Date().getFullYear() : 0);
+  return [start, end || start];
+}
 const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 const nm = (m: M) => `${m.honorific ?? ""} ${m.name}`.trim();
 
 export default function StudentsView() {
   const r = useApi<M[]>("/team");
+  const [prog, setProg] = useState(""), [year, setYear] = useState("");
+  const years = useMemo(() => {
+    const all = (r.data ?? []).map(span); if (!all.length) return [] as number[];
+    const lo = Math.min(...all.map((x) => x[0])), hi = Math.max(...all.map((x) => x[1]));
+    return Array.from({ length: hi - lo + 1 }, (_, i) => hi - i);
+  }, [r.data]);
+  const keep = (m: M) => (!prog || m.role === prog) && (!year || (() => { const [a, b] = span(m); return Number(year) >= a && Number(year) <= b; })());
   return (
     <>
       <h1 className="page-title">Students Team</h1>
       <p className="lede">Members of the MARS Lab, and alumni who worked with Prof. Jose.</p>
-      <Async r={r}>{(all) => (
+      <Async r={r}>{(everyone) => { const all = everyone.filter(keep); const nCur = all.filter((m) => m.category === "CURRENT").length; return (
         <>
+          <form className="filters" onSubmit={(e) => e.preventDefault()} aria-label="Filter students">
+            <label>Programme<select value={prog} onChange={(e) => setProg(e.target.value)}><option value="">All programmes</option>{Object.entries(PROGRAMMES).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></label>
+            <label>Year<select value={year} onChange={(e) => setYear(e.target.value)}><option value="">All years</option>{years.map((y) => <option key={y} value={y}>{y}</option>)}</select></label>
+            {(prog || year) && <button type="button" className="btn" onClick={() => { setProg(""); setYear(""); }}>Clear</button>}
+          </form>
+          <p className="count" aria-live="polite">{all.length} {all.length === 1 ? "member" : "members"}{(prog || year) && " match"}</p>
           <section aria-labelledby="current">
             <div className="sec-head"><h2 id="current">Current team</h2><a className="jump" href="#alumni">Go to alumni ↓</a></div>
+            {nCur === 0 && <p className="muted">No current members match the filter.</p>}
             <ul className="people">{all.filter((m) => m.category === "CURRENT").map((m) => (
               <li key={m.id}>
                 {m.photo && <img src={href(m.photo)} alt={`Photo of ${nm(m)}`} width={72} height={90} decoding="async" />}
@@ -53,9 +76,10 @@ export default function StudentsView() {
                 </div>
               );
             })}
+            {!all.some((m) => m.category !== "CURRENT") && <p className="muted">No alumni match the filter.</p>}
           </section>
         </>
-      )}</Async>
+      ); }}</Async>
     </>
   );
 }
