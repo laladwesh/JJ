@@ -58,6 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </nav>
             </div>
             <p className="foot-note">Archived pages describe past events; dates, deadlines and contact details on them may no longer apply.</p>
+            <p className="credit">Designed, built and deployed by <a href="https://avinashgupta.in" target="_blank" rel="noopener noreferrer">Avinash Gupta</a> (B.Tech, 2023–27) · <a href="https://avinashgupta.in" target="_blank" rel="noopener noreferrer">avinashgupta.in</a><br />Dedicated to Prof. John Jose, with gratitude.</p>
           </div>
         </footer>
       </body>

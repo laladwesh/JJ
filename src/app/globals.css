@@ -81,6 +81,8 @@ main { flex: 1; padding: 2.5rem 0 4rem; outline: none; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; }
 .site-footer a { color: var(--ink); text-decoration-color: var(--rule); }
 .site-footer a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+.credit { margin: 0.9rem 0 0 !important; font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
+.credit a { color: var(--ink); }
 .foot-note { margin-top: 2rem !important; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: 0.85rem; }
 
 .page-title { margin-bottom: 0.4rem; }

@@ -9,6 +9,7 @@ import { light } from "@adminjs/themes";
 import bcrypt from "bcryptjs";
 import mongoose from "mongoose";
 import * as M from "./models/index.js";
+import { clearCache } from "./lib/cache.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const componentLoader = new ComponentLoader();
@@ -39,16 +40,18 @@ function audited(name, options = {}) {
       new: { ...keep("new"), after: [async (res, req, ctx) => {
         if (req.method === "post" && !Object.keys(res.record?.errors ?? {}).length && res.record?.params?._id)
           await audit(ctx, "CREATE", String(res.record.params._id), null, res.record.params);
+        clearCache();
         return res;
       }] },
       edit: { ...keep("edit"), before: [...[].concat(keep("edit").before ?? []), before], after: [async (res, req, ctx) => {
         if (req.method === "post" && !Object.keys(res.record?.errors ?? {}).length)
           await audit(ctx, "UPDATE", rid(req), ctx._before, await Model.findById(rid(req)).lean());
+        clearCache();
         return res;
       }] },
       delete: { ...keep("delete"), before: [async (req, ctx) => { if (rid(req)) ctx._before = await Model.findById(rid(req)).lean(); return req; }],
-        after: [async (res, req, ctx) => { if (res.notice?.type !== "error") await audit(ctx, "DELETE", rid(req), ctx._before, null); return res; }] },
-      bulkDelete: { ...keep("bulkDelete"), isAccessible: ownerOnly },
+        after: [async (res, req, ctx) => { if (res.notice?.type !== "error") await audit(ctx, "DELETE", rid(req), ctx._before, null); clearCache(); return res; }] },
+      bulkDelete: { ...keep("bulkDelete"), isAccessible: ownerOnly, after: [async (res) => { clearCache(); return res; }] },
     },
   };
 }

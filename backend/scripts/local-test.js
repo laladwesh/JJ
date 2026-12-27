@@ -10,7 +10,7 @@ const keep = process.argv.includes("--keep");
 const mongod = await MongoMemoryServer.create();
 Object.assign(process.env, {
   MONGODB_URI: mongod.getUri("johnjose"), JWT_SECRET: "test-jwt-secret-" + Math.random(), SESSION_SECRET: "test-session-secret-" + Math.random() + "-xxxxxxxxxxxx",
-  FRONTEND_ORIGIN: process.env.FRONTEND_ORIGIN ?? ORIGIN, ADMIN_EMAIL: "owner@localhost.test", ADMIN_PASSWORD: "Local-Test-Only-1", NODE_ENV: "development",
+  FRONTEND_ORIGIN: process.env.FRONTEND_ORIGIN ?? ORIGIN, ADMIN_EMAIL: "owner@localhost.test", ADMIN_PASSWORD: "Local-Test-Only-1", NODE_ENV: "development", RATE_LIMIT_PER_MIN: "150", CACHE_TTL_SECONDS: "60",
 });
 const { createApp } = await import("../server.js");
 const { seed } = await import("../seed.js");
@@ -63,6 +63,20 @@ assert.equal((await get("/api/auth/me", { Authorization: `Bearer ${ok.token}` })
 assert.equal((await get("/api/auth/me")).r.status, 401);
 assert.equal(await M.AuditLog.countDocuments({ action: "LOGIN" }), 1);
 assert.equal((await fetch(base + "/admin/login")).status, 200);
+// --- cache, compression, abuse limits
+const { clearCache } = await import("../lib/cache.js"); clearCache();
+const c1 = await fetch(base + "/api/news", { headers: { Origin: ORIGIN } }), c2 = await fetch(base + "/api/news", { headers: { Origin: ORIGIN } });
+assert.equal(c1.headers.get("x-cache"), "MISS"); assert.equal(c2.headers.get("x-cache"), "HIT");
+assert.equal(c2.headers.get("access-control-allow-origin"), ORIGIN, "CORS header must still be sent on a cache hit");
+const etag = c2.headers.get("etag"); assert.ok(etag);
+assert.equal((await fetch(base + "/api/news", { headers: { "if-none-match": etag } })).status, 304);
+await fetch(base + "/api/news?x=1"); assert.equal((await fetch(base + "/api/news?x=2")).headers.get("x-cache"), "HIT", "query strings must not create new cache entries");
+clearCache();
+assert.equal((await fetch(base + "/api/news")).headers.get("x-cache"), "MISS", "clearCache did not empty the cache");
+const gz = await fetch(base + "/api/research", { headers: { "accept-encoding": "gzip" } }); assert.equal(gz.headers.get("content-encoding"), "gzip");
+let limited = 0; for (let i = 0; i < 200; i++) { if ((await fetch(base + "/api/courses")).status === 429) { limited++; break; } }
+assert.ok(limited, "rate limit never kicked in");
+console.log("cache HIT/304/clear, gzip and 429 rate limit all work");
 console.log("all backend checks passed");
 
 if (keep) { console.log(`API + admin running at ${base}  (owner@localhost.test / Local-Test-Only-1) — Ctrl+C to stop`); }
