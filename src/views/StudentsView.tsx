@@ -57,7 +57,7 @@ export default function StudentsView() {
           </section>
           <section id="alumni" aria-labelledby="alumni-h"><div className="sec-head"><h2 id="alumni-h">Alumni</h2><a className="jump" href="#current">Go to current team ↑</a></div>
             {GROUPS.map(([cat, title]) => {
-              const list = all.filter((m) => m.category === cat).sort((a, b) => (b.endYear ?? 0) - (a.endYear ?? 0));
+              const list = all.filter((m) => m.category === cat); // the API already sends them in the order set in the admin (Reorder team)
               if (!list.length) return null;
               return (
                 <div className="table-wrap" key={cat} role="region" aria-label={title} tabIndex={0}>

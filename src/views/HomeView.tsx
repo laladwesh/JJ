@@ -21,7 +21,7 @@ export default function HomeView() {
     <Async r={prof}>{({ profile: p, researchAreas, externalProfiles, education, experience }) => {
       return (
         <>
-          <div className={`masthead ${p.portrait ? "has-portrait" : ""}`}>
+          <div className="masthead has-portrait">
             <div>
               <p className="affil"><span>{p.title}, {p.department}</span><span>{p.institute}</span><span>{p.address}</span></p>
               <div className="contact" id="contact"><dl>
@@ -33,7 +33,10 @@ export default function HomeView() {
                 {externalProfiles.map((l) => <li key={l.url}><a href={l.url} {...ext}>{l.label}</a></li>)}
               </ul>
             </div>
-            {p.portrait && <figure className="portrait"><img src={href(p.portrait)} alt="Portrait of John Jose" width={184} height={230} /></figure>}
+            <div className="identity">
+              {p.portrait && <figure className="portrait"><img src={href(p.portrait)} alt="Portrait of John Jose" width={184} height={230} /></figure>}
+              <a className="logo-fig" href="https://www.iitg.ac.in/" {...ext} aria-label="Indian Institute of Technology Guwahati (opens in a new tab)"><img src={href("/files/iit_logo.jpg")} alt="IIT Guwahati logo" width={184} height={178} /></a>
+            </div>
           </div>
 
           <section aria-labelledby="research">

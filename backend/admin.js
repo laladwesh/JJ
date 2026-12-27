@@ -14,6 +14,27 @@ import { clearCache } from "./lib/cache.js";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const componentLoader = new ComponentLoader();
 const CopyLink = componentLoader.add("CopyLink", path.join(here, "components", "copy-link.jsx"));
+const ReorderTeam = componentLoader.add("ReorderTeam", path.join(here, "components", "reorder-team.jsx"));
+
+const TEAM_GROUPS = [["CURRENT", "Current team"], ["PDF_ALUMNI", "Post-doctoral alumni"], ["PHD_ALUMNI", "Ph.D. alumni"], ["MTECH_ALUMNI", "M.Tech. alumni"], ["BTECH_ALUMNI", "B.Tech. alumni"]];
+/** Drag-to-reorder page: GET lists each group in its saved order, POST saves one group's new order. */
+async function reorderTeamHandler(request, _response, context) {
+  const admin = context.currentAdmin;
+  if (!admin) return { error: "Please sign in." };
+  if (request.method === "post") {
+    const { category, ids } = request.payload ?? {};
+    if (!TEAM_GROUPS.some(([c]) => c === category) || !Array.isArray(ids) || !ids.length) return { error: "Nothing to save." };
+    const rows = await M.TeamMember.find({ _id: { $in: ids }, category }).select("_id order").lean();
+    if (rows.length !== ids.length || new Set(ids).size !== ids.length) return { error: "The list is out of date. Reload the page and try again." };
+    const before = Object.fromEntries(rows.map((x) => [String(x._id), x.order]));
+    await M.TeamMember.bulkWrite(ids.map((id, i) => ({ updateOne: { filter: { _id: id, category }, update: { $set: { order: i } } } })));
+    await M.AuditLog.create({ user: admin.id, userEmail: admin.email ?? "unknown", action: "UPDATE", resource: "TeamMember", recordId: `reorder:${category}`, before: before, after: Object.fromEntries(ids.map((id, i) => [id, i])) });
+    clearCache();
+    return { ok: true };
+  }
+  const all = await M.TeamMember.find().sort({ order: 1 }).select("name honorific designation category order").lean();
+  return { groups: TEAM_GROUPS.map(([category, title]) => ({ category, title, members: all.filter((m) => m.category === category).map((m) => ({ id: String(m._id), name: `${m.honorific ?? ""} ${m.name}`.trim(), detail: m.designation ?? "" })) })) };
+}
 // Full URL used by the Copy button for site-relative links ("/files/...").
 const siteUrl = process.env.PUBLIC_SITE_URL || (process.env.FRONTEND_ORIGIN ?? "").split(",")[0].trim();
 
@@ -85,6 +106,7 @@ export async function buildAdmin(sessionOptions) {
     rootPath: "/admin",
     branding: { companyName: "John Jose | site admin", withMadeWithLove: false },
     defaultTheme: light.id, availableThemes: [light], componentLoader,
+    pages: { "Reorder team": { component: ReorderTeam, icon: "Move", handler: reorderTeamHandler } },
     locale: { language: "en", translations: { en: { resources: { Asset: { properties: { title: "Title", kind: "Kind", group: "Group", isPublic: "Public", url: "Link", note: "Note" } } } } } },
     resources: [
       content("SiteProfile", { properties: { intro: longText }, actions: { new: { isAccessible: false }, delete: { isAccessible: false }, bulkDelete: { isAccessible: false } } }),

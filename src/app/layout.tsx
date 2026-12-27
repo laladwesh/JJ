@@ -29,7 +29,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a className="skip" href="#main">Skip to content</a>
         <header className="site-header">
           <div className="wrap">
-            <a className="logo" href="https://www.iitg.ac.in/" target="_blank" rel="noopener noreferrer" aria-label="Indian Institute of Technology Guwahati (opens in a new tab)"><img src={`${BASE_PATH}/files/iit_logo.jpg`} alt="IIT Guwahati logo" width={40} height={39} /></a>
             <Link className="brand" href="/">John Jose<small>Department of Computer Science &amp; Engineering, IIT Guwahati</small></Link>
             <Nav />
           </div>
@@ -45,20 +44,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <p className="foot-name">John Jose</p>
                 <p>Professor, Department of Computer Science &amp; Engineering<br />Indian Institute of Technology Guwahati<br />Guwahati 781039, Assam, India</p>
               </div>
-              <nav aria-label="Site">
-                <p className="foot-head">On this site</p>
-                <ul>
-                  <li><Link href="/publications/">Publications</Link></li><li><Link href="/projects/">Projects</Link></li><li><Link href="/students/">Students</Link></li>
-                  <li><Link href="/courses/">Courses</Link></li><li><Link href="/news/">News</Link></li><li><Link href="/events/">Events</Link></li><li><a href={`${BASE_PATH}/sitemap.xml`}>Sitemap</a></li>
-                </ul>
-              </nav>
               <nav aria-label="Academic profiles">
                 <p className="foot-head">Profiles</p>
-                <ul>{profiles.map((e) => <li key={e.url}><a href={e.url} target="_blank" rel="noopener noreferrer">{e.label}</a></li>)}</ul>
+                <ul className="inline">{profiles.map((e) => <li key={e.url}><a href={e.url} target="_blank" rel="noopener noreferrer">{e.label}</a></li>)}</ul>
               </nav>
             </div>
-            <p className="foot-note">Archived pages describe past events; dates, deadlines and contact details on them may no longer apply.</p>
-            <p className="credit">Designed, built and deployed by <a href="https://avinashgupta.in" target="_blank" rel="noopener noreferrer">Avinash Gupta</a> (B.Tech, 2023–27) · <a href="https://avinashgupta.in" target="_blank" rel="noopener noreferrer">avinashgupta.in</a><br />Dedicated to Prof. John Jose, with gratitude.</p>
+            <p className="foot-note">Archived pages describe past events; dates, deadlines and contact details on them may no longer apply. <a href={`${BASE_PATH}/sitemap.xml`}>Sitemap</a></p>
+            <div className="credit">
+              <p className="dedication">Dedicated to Prof. John Jose, with gratitude and respect.</p>
+              <p className="byline">Designed, built &amp; deployed with care by <a href="https://avinashgupta.in" target="_blank" rel="noopener noreferrer">Avinash Gupta</a>, B.Tech 2023&ndash;27 <span aria-hidden="true">&middot;</span> <a href="https://avinashgupta.in" target="_blank" rel="noopener noreferrer">avinashgupta.in</a></p>
+            </div>
           </div>
         </footer>
       </body>
