@@ -128,11 +128,17 @@ td .sub { display: block; color: var(--muted); font-size: 0.9rem; }
 .pubs { list-style: none; padding: 0; margin: 0 0 1.5rem; }
 .pubs li { display: grid; grid-template-columns: 3.4rem 1fr; gap: 0 0.5rem; padding: 0.7rem 0; border-top: 1px solid var(--rule); }
 .pubs .code { color: var(--muted); font-size: 0.85rem; padding-top: 0.2rem; }
-.pubs .title { font-family: var(--serif); font-size: 1.08rem; line-height: 1.35; }
-.pubs .meta { font-size: 0.93rem; color: var(--muted); margin: 0.1rem 0 0; }
+.pubs .title { font-family: var(--serif); font-size: 1.12rem; line-height: 1.35; color: var(--ink); font-weight: 500; }
+.pubs .meta { font-size: 0.93rem; color: var(--muted); margin: 0.15rem 0 0; }
+.pubs .authors { color: #3b4f66; }          /* slate blue: who */
+.pubs .venue { color: var(--accent); font-style: italic; }  /* oxblood italic: where */
 .pubs .acts { font-size: 0.92rem; margin: 0.2rem 0 0; }
 .pubs .acts > * + *::before { content: "·"; margin: 0 0.5rem; color: var(--muted); }
-.pub-type { font-size: 1.5rem; margin-top: 2.2rem; }
+.pub-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 1.5rem; margin-top: 2.6rem; padding-bottom: 0.4rem; border-bottom: 2px solid var(--ink); }
+.pub-type { font-size: 2.1rem; margin: 0; }
+.jump { font-size: 0.95rem; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 .year { font-family: var(--sans); font-size: 0.85rem; letter-spacing: 0.1em; color: var(--muted); font-weight: 600; margin: 1.5rem 0 0.2rem; font-variant-numeric: tabular-nums; }
 
 /* Students */
