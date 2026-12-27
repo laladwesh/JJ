@@ -41,7 +41,7 @@ export default function HomeView() {
             <div className="research-row">
               <div>
                 <ul className="areas">{researchAreas.map((a) => <li key={a.title}>{a.title}</li>)}</ul>
-                <p className="more"><Link href="/research/">Projects and publications</Link></p>
+                <p className="more"><Link href="/projects/">Projects</Link> &nbsp;·&nbsp; <Link href="/publications/">Publications</Link></p>
               </div>
               <aside className="latest" aria-labelledby="latest">
                 <h3 id="latest">Latest news</h3>

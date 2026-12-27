@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 import type { Remote } from "@/lib/useApi";
 
-const NAV = [["/", "Home"], ["/news/", "News"], ["/research/", "Research"], ["/courses/", "Courses"], ["/events/", "Events"], ["/students/", "Students"]] as const;
+const NAV = [["/", "Home"], ["/publications/", "Publications"], ["/projects/", "Projects"], ["/students/", "Students"], ["/courses/", "Courses"], ["/news/", "News"], ["/events/", "Events"]] as const;
 
 export function Nav() {
   const path = (usePathname() ?? "/").replace(/\/?$/, "/");

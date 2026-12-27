@@ -47,8 +47,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <nav aria-label="Site">
                 <p className="foot-head">On this site</p>
                 <ul>
-                  <li><Link href="/news/">News</Link></li><li><Link href="/research/">Research</Link></li><li><Link href="/courses/">Courses</Link></li>
-                  <li><Link href="/events/">Events</Link></li><li><Link href="/students/">Students</Link></li><li><a href={`${BASE_PATH}/sitemap.xml`}>Sitemap</a></li>
+                  <li><Link href="/publications/">Publications</Link></li><li><Link href="/projects/">Projects</Link></li><li><Link href="/students/">Students</Link></li>
+                  <li><Link href="/courses/">Courses</Link></li><li><Link href="/news/">News</Link></li><li><Link href="/events/">Events</Link></li><li><a href={`${BASE_PATH}/sitemap.xml`}>Sitemap</a></li>
                 </ul>
               </nav>
               <nav aria-label="Academic profiles">

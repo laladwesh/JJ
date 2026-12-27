@@ -29,7 +29,7 @@ const MAIN: Record<string, { route: string; sections: [string, string][] }> = {
     sections: [["Dated bullet list (DD.MM.YYYY: text + inline links)", "NewsItem (rawDate kept beside parsed date; category inferred by rules, editable)"], ['"NEW" badge image', "Not stored (decorative)"]],
   },
   "publications.html": {
-    route: "/research",
+    route: "/publications",
     sections: [
       ["Funded Research Projects P1-P9", "Project (people/roles kept in Project.people JSON)"],
       ["A. Book Chapters (B1)", "Publication type=BOOK_CHAPTER"],

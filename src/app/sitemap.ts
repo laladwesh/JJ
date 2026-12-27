@@ -10,11 +10,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const news = latestNewsDate ? new Date(latestNewsDate + "T00:00:00Z") : undefined;
   const pages: MetadataRoute.Sitemap = [
     { url: abs("/"), lastModified: news, changeFrequency: "monthly", priority: 1 },
-    { url: abs("/news/"), lastModified: news, changeFrequency: "monthly", priority: 0.8 },
-    { url: abs("/research/"), changeFrequency: "monthly", priority: 0.9 },
-    { url: abs("/courses/"), changeFrequency: "yearly", priority: 0.7 },
-    { url: abs("/events/"), changeFrequency: "yearly", priority: 0.6 },
+    { url: abs("/publications/"), changeFrequency: "monthly", priority: 0.9 },
+    { url: abs("/projects/"), changeFrequency: "monthly", priority: 0.8 },
     { url: abs("/students/"), changeFrequency: "yearly", priority: 0.7 },
+    { url: abs("/courses/"), changeFrequency: "yearly", priority: 0.7 },
+    { url: abs("/news/"), lastModified: news, changeFrequency: "monthly", priority: 0.8 },
+    { url: abs("/events/"), changeFrequency: "yearly", priority: 0.6 },
   ];
   const events: MetadataRoute.Sitemap = (await allEvents()).map((e) => {
     const when = e.endDate ?? e.startDate; // the event's own date, where the data has one

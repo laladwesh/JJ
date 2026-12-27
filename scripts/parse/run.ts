@@ -30,7 +30,7 @@ const assetByPath = new Map(assets.map((a) => [a.legacyPath, a]));
 
 // ---- link rewriting (old site -> new site) ---------------------------------------------------------------
 const MAIN_ROUTES: Record<string, string> = {
-  "": "/", "news.html": "/news", "publications.html": "/research", "teaching.html": "/courses", "students.html": "/students",
+  "": "/", "news.html": "/news", "publications.html": "/publications", "teaching.html": "/courses", "students.html": "/students",
 };
 const pageRoute = new Map<string, string>(Object.entries(MAIN_ROUTES));
 for (const e of events) {
