@@ -61,22 +61,21 @@ export default function HomeView() {
             </div>
           </section>
 
-          <div className="two-col">
-            <section aria-labelledby="edu">
-              <h2 id="edu">Education</h2>
-              <dl className="timeline">{education.map((e) => (
-                <div key={e.degree + e.yearsText}><dt>{e.yearsText}</dt>
-                  <dd><span className="role">{e.degree}</span><br />{e.institutionUrl ? <a href={e.institutionUrl} {...ext}>{e.institution}</a> : e.institution}{e.location && `, ${e.location}`}</dd></div>
-              ))}</dl>
-            </section>
-            <section aria-labelledby="exp">
-              <h2 id="exp">Career</h2>
-              <dl className="timeline">{experience.map((e) => (
-                <div key={e.role + e.periodText}><dt>{e.periodText}</dt>
-                  <dd><span className="role">{e.role}</span><br />{e.organisationUrl ? <a href={e.organisationUrl} {...ext}>{e.organisation}</a> : e.organisation}</dd></div>
-              ))}</dl>
-            </section>
-          </div>
+          <section aria-labelledby="exp">
+            <h2 id="exp">Career</h2>
+            <dl className="timeline">{experience.map((e) => (
+              <div key={e.role + e.periodText}><dt>{e.periodText}</dt>
+                <dd><span className="role">{e.role}</span><br />{e.organisationUrl ? <a href={e.organisationUrl} {...ext}>{e.organisation}</a> : e.organisation}</dd></div>
+            ))}</dl>
+          </section>
+
+          <section aria-labelledby="edu">
+            <h2 id="edu">Education</h2>
+            <dl className="timeline">{education.map((e) => (
+              <div key={e.degree + e.yearsText}><dt>{e.yearsText}</dt>
+                <dd><span className="role">{e.degree}</span><br />{e.institutionUrl ? <a href={e.institutionUrl} {...ext}>{e.institution}</a> : e.institution}{e.location && `, ${e.location}`}</dd></div>
+            ))}</dl>
+          </section>
         </>
       );
     }}</Async>
