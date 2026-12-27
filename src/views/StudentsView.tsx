@@ -12,27 +12,27 @@ export default function StudentsView() {
   const r = useApi<M[]>("/team");
   return (
     <>
-      <h1 className="page-title">Students and team</h1>
-      <p className="lede">Members of the MARS Lab, and alumni who worked with Prof. Jose. <a href="#alumni">Skip to alumni</a></p>
+      <h1 className="page-title">Students Team</h1>
+      <p className="lede">Members of the MARS Lab, and alumni who worked with Prof. Jose.</p>
       <Async r={r}>{(all) => (
         <>
           <section aria-labelledby="current">
-            <h2 id="current">Current team</h2>
+            <div className="sec-head"><h2 id="current">Current team</h2><a className="jump" href="#alumni">Go to alumni ↓</a></div>
             <ul className="people">{all.filter((m) => m.category === "CURRENT").map((m) => (
               <li key={m.id}>
                 {m.photo && <img src={href(m.photo)} alt={`Photo of ${nm(m)}`} width={72} height={90} decoding="async" />}
                 <div>
                   <h3>{m.profileUrl ? <a href={m.profileUrl} {...ext}>{nm(m)}</a> : nm(m)}</h3>
-                  <p>{m.designation}{m.joinedText && ` · joined ${m.joinedText}`}</p>
-                  {m.researchTopic && <p>Topic: {m.researchTopic}</p>}
-                  {m.coSupervisors.length > 0 && <p className="muted">Co-supervised with {m.coSupervisors.map((c, i) => <span key={i}>{i > 0 && ", "}{c.url ? <a href={c.url} {...ext}>{c.name}</a> : c.name}</span>)}</p>}
+                  <p className="p-role">{m.designation}{m.joinedText && ` · joined ${m.joinedText}`}</p>
+                  {m.researchTopic && <p className="p-topic">Topic: {m.researchTopic}</p>}
+                  {m.coSupervisors.length > 0 && <p className="p-cosup">Co-supervised with {m.coSupervisors.map((c, i) => <span key={i}>{i > 0 && ", "}{c.url ? <a href={c.url} {...ext}>{c.name}</a> : c.name}</span>)}</p>}
                   {m.honours.map((h, i) => <p key={i} className="honour">{h}</p>)}
-                  {m.background && <p className="muted">{m.background}</p>}
+                  {m.background && <p className="p-bg">{m.background}</p>}
                 </div>
               </li>
             ))}</ul>
           </section>
-          <section id="alumni" aria-labelledby="alumni-h"><h2 id="alumni-h">Alumni</h2>
+          <section id="alumni" aria-labelledby="alumni-h"><div className="sec-head"><h2 id="alumni-h">Alumni</h2><a className="jump" href="#current">Go to current team ↑</a></div>
             {GROUPS.map(([cat, title]) => {
               const list = all.filter((m) => m.category === cat).sort((a, b) => (b.endYear ?? 0) - (a.endYear ?? 0));
               if (!list.length) return null;

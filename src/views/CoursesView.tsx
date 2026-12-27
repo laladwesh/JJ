@@ -18,9 +18,9 @@ export default function CoursesView() {
             <h2 id={`y${y}`}>{y}</h2>
             <div className="table-wrap" role="region" aria-label={`Courses in ${y}`} tabIndex={0}>
               <table>
-                <thead><tr><th scope="col">Term</th><th scope="col">Code</th><th scope="col">Course</th><th scope="col">Level</th></tr></thead>
+                <thead><tr><th scope="col">Term</th><th scope="col">Code</th><th scope="col">Course</th><th scope="col">Offered as</th></tr></thead>
                 <tbody>{rows.filter((c) => c.year === y).map((c, i) => (
-                  <tr key={c.code + i}><td>{TERM[c.term] || c.semester}<span className="sub">{c.semester}</span></td><td>{c.code}</td><td>{c.title}{c.note && <span className="sub">{c.note}</span>}</td><td>{c.level}</td></tr>
+                  <tr key={c.code + i}><td>{TERM[c.term] || c.semester}<span className="sub">{c.semester}</span></td><td>{c.code}</td><td>{c.title}</td><td>{c.note || c.level}</td></tr>
                 ))}</tbody>
               </table>
             </div>

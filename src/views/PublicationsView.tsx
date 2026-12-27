@@ -36,7 +36,7 @@ export default function PublicationsView() {
                 <div key={t}>
                   <div className="pub-head">
                     <h2 className="pub-type" id={`pubs-${t}`}>{TYPES[t]}</h2>
-                    {sections.filter((o) => o !== t).map((o) => <a key={o} className="jump" href={`#pubs-${o}`}>Go to {TYPES[o].toLowerCase()} ↓</a>)}
+                    {sections.filter((o) => o !== t).map((o) => <a key={o} className="jump" href={`#pubs-${o}`}>Go to {TYPES[o].toLowerCase()} {sections.indexOf(o) < sections.indexOf(t) ? "↑" : "↓"}</a>)}
                   </div>
                   {ys.map((y) => (
                     <div key={y}>

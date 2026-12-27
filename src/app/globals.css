@@ -63,6 +63,8 @@ main { flex: 1; padding: 2.5rem 0 4rem; outline: none; }
 .prose { max-width: var(--measure); }
 section { margin-top: 3.2rem; }
 section > h2 { border-top: 1px solid var(--ink); padding-top: 0.7rem; margin-bottom: 1.1rem; }
+.sec-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 1.5rem; border-top: 1px solid var(--ink); padding-top: 0.7rem; margin-bottom: 1.1rem; }
+.sec-head h2 { margin: 0; }
 .kicker { font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 0.6rem; }
 .muted { color: var(--muted); }
 .small { font-size: 0.9rem; }
@@ -130,7 +132,7 @@ td .sub { display: block; color: var(--muted); font-size: 0.9rem; }
 .pubs .code { color: var(--muted); font-size: 0.85rem; padding-top: 0.2rem; }
 .pubs .title { font-family: var(--serif); font-size: 1.12rem; line-height: 1.35; color: var(--ink); font-weight: 500; }
 .pubs .meta { font-size: 0.93rem; color: var(--muted); margin: 0.15rem 0 0; }
-.pubs .authors { color: #3b4f66; }          /* slate blue: who */
+.pubs .authors { color: #1d5f94; }          /* blue: who */
 .pubs .venue { color: var(--accent); font-style: italic; }  /* oxblood italic: where */
 .pubs .acts { font-size: 0.92rem; margin: 0.2rem 0 0; }
 .pubs .acts > * + *::before { content: "·"; margin: 0 0.5rem; color: var(--muted); }
@@ -153,6 +155,11 @@ html { scroll-behavior: smooth; }
 .people h3 { font-size: 1.15rem; }
 .people p { margin: 0.15rem 0 0; font-size: 0.95rem; }
 .people .honour { color: var(--accent); }
+/* each line of a team entry has its own colour so the lines read apart (all >= 5.5:1 on white) */
+.people .p-role { color: var(--ink); font-weight: 500; }
+.people .p-topic { color: #1d5f94; }
+.people .p-cosup { color: #1b7a43; }
+.people .p-bg { color: #7a4e12; }
 
 /* Event / markdown body */
 .md { max-width: var(--measure); }
