@@ -291,3 +291,5 @@ html { scroll-behavior: smooth; }
   .foot-id p { line-height: 1.5; margin-bottom: 0.4em; }
   .foot-contact dd { overflow-wrap: anywhere; }
 }
+
+.site-nav.js:not(.anim), .site-nav.js:not(.anim) li { transition: none !important; }

@@ -10,6 +10,7 @@ export function Nav() {
   const pathname = usePathname() ?? "/";
   const path = pathname.replace(/\/?$/, "/");
   const [open, setOpen] = useState(false);
+  const [touched, setTouched] = useState(false); // animate only after the first tap, never on page load
   const [js, setJs] = useState(false); // without JavaScript the menu simply stays open as a normal list
   useEffect(() => setJs(true), []);
   useEffect(() => setOpen(false), [pathname]);
@@ -21,11 +22,11 @@ export function Nav() {
   }, [open]);
   return (
     <>
-      <button type="button" className="nav-toggle" hidden={!js} aria-expanded={open} aria-controls="site-menu" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen((o) => !o)}>
+      <button type="button" className="nav-toggle" hidden={!js} aria-expanded={open} aria-controls="site-menu" aria-label={open ? "Close menu" : "Open menu"} onClick={() => { setTouched(true); setOpen((o) => !o); }}>
         <span className="bars" aria-hidden="true" />
       </button>
       {js && open && <div className="nav-scrim" aria-hidden="true" onClick={() => setOpen(false)} />}
-      <nav id="site-menu" className={`site-nav${js ? " js" : ""}${open ? " open" : ""}`} aria-label="Main">
+      <nav id="site-menu" className={`site-nav${js ? " js" : ""}${open ? " open" : ""}${touched ? " anim" : ""}`} aria-label="Main">
         <ul onClick={() => setOpen(false)}>
           {NAV.map(([to, label]) => {
             const here = to === "/" ? path === "/" : path.startsWith(to);
