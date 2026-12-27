@@ -13,7 +13,7 @@ const wrap = (fn) => (req, res, next) => fn(req, res).catch(next);
 const day = (d) => (d ? new Date(d).toISOString().slice(0, 10) : null);
 /** Only a public asset has a link. Held-back and missing files (isPublic: false) never do. */
 const filePath = (a) => (a && a.isPublic ? a.url : null);
-const byOrder = { order: 1 };
+const byOrder = { order: 1, _id: 1 };
 
 r.get("/health", (_req, res) => { res.set("Cache-Control", "no-store"); res.json({ ok: true }); });
 
@@ -43,7 +43,7 @@ r.get("/news", wrap(async (_req, res) => {
 r.get("/research", wrap(async (_req, res) => {
   const [projects, pubs, links] = await Promise.all([
     M.Project.find({ published: true }).sort(byOrder).lean(),
-    M.Publication.find({ published: true }).populate("pdfAsset").sort({ year: -1, order: 1 }).lean(),
+    M.Publication.find({ published: true }).populate("pdfAsset").sort({ year: -1, order: 1, _id: 1 }).lean(),
     M.ExternalProfile.find({ kind: { $in: ["DBLP", "GOOGLE_SCHOLAR", "SCOPUS", "IRINS"] } }).sort(byOrder).lean(),
   ]);
   res.json({
