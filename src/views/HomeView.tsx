@@ -5,7 +5,7 @@ import { href } from "@/lib/api";
 import { Async } from "@/components/Shell";
 
 type Profile = { profile: { name: string; title: string; department: string; institute: string; address: string; office: string; phone: string; emailMasked: string; intro: string; labName: string; labUrl: string; portrait: string | null };
-  researchAreas: { title: string }[]; externalProfiles: { label: string; url: string }[];
+  researchAreas: { title: string }[]; externalProfiles: { label: string; url: string; kind?: string }[];
   education: { degree: string; institution: string; institutionUrl: string | null; location: string; yearsText: string }[];
   experience: { role: string; organisation: string; organisationUrl: string | null; periodText: string }[] };
 type News = { id: string; rawDate: string; date: string | null; text: string; links: { text: string; url: string }[] }[];
@@ -14,24 +14,21 @@ const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 
 export default function HomeView() {
   const prof = useApi<Profile>("/profile");
-  const news = useApi<News>("/news");
+  // const news = useApi<News>("/news"); // used by the hidden "Latest news" block
   return (
     <>
-    <h1 className="name-caps">John Jose</h1>
+    <div className="hero-id">
+      <a className="hero-logo" href="https://www.iitg.ac.in/" {...ext} aria-label="Indian Institute of Technology Guwahati (opens in a new tab)"><img src={href("/files/iit_logo.jpg")} alt="IIT Guwahati logo" width={96} height={117} /></a>
+      <h1 className="name-caps">John Jose</h1>
+    </div>
     <Async r={prof}>{({ profile: p, researchAreas, externalProfiles, education, experience }) => {
       return (
         <>
           <div className="masthead has-portrait">
             <div>
-              <a className="hero-logo" href="https://www.iitg.ac.in/" {...ext} aria-label="Indian Institute of Technology Guwahati (opens in a new tab)"><img src={href("/files/iit_logo.jpg")} alt="IIT Guwahati logo" width={96} height={117} /></a>
-              <p className="affil"><span>{p.title}, {p.department}</span><span>{p.institute}</span><span>{p.address}</span></p>
-              <div className="contact" id="contact"><dl>
-                <dt>Office</dt><dd>{p.office}</dd>
-                <dt>Telephone</dt><dd>{p.phone}</dd>
-                <dt>Email</dt><dd>{p.emailMasked}</dd>
-              </dl></div>
+              <p className="affil"><span>{p.title}</span><span>{p.department}</span><span>{p.institute}</span><span>{p.address}</span></p>
               <ul className="profiles" aria-label="Academic profiles">
-                {externalProfiles.map((l) => <li key={l.url}><a href={l.url} {...ext}>{l.label}</a></li>)}
+                {externalProfiles.filter((l) => ["CV", "DBLP", "GOOGLE_SCHOLAR"].includes(l.kind ?? "")).map((l) => <li key={l.url}><a href={l.url} {...ext}>{l.label}</a></li>)}
               </ul>
             </div>
             <div className="identity">
@@ -46,6 +43,7 @@ export default function HomeView() {
                 <ul className="areas">{researchAreas.map((a) => <li key={a.title}>{a.title}</li>)}</ul>
                 <p className="more"><Link href="/projects/">Projects</Link> &nbsp;·&nbsp; <Link href="/publications/">Publications</Link></p>
               </div>
+              {/* Latest news is hidden for now. To bring it back, restore the block below and the `news` hook above.
               <aside className="latest" aria-labelledby="latest">
                 <h3 id="latest">Latest news</h3>
                 <Async r={news}>{(items) => (
@@ -61,6 +59,7 @@ export default function HomeView() {
                   </>
                 )}</Async>
               </aside>
+              */}
             </div>
           </section>
 

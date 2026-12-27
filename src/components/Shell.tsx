@@ -24,12 +24,14 @@ export function Nav() {
       <button type="button" className="nav-toggle" hidden={!js} aria-expanded={open} aria-controls="site-menu" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen((o) => !o)}>
         <span className="bars" aria-hidden="true" />
       </button>
+      {js && open && <div className="nav-scrim" aria-hidden="true" onClick={() => setOpen(false)} />}
       <nav id="site-menu" className={`site-nav${js ? " js" : ""}${open ? " open" : ""}`} aria-label="Main">
         <ul onClick={() => setOpen(false)}>
           {NAV.map(([to, label]) => {
             const here = to === "/" ? path === "/" : path.startsWith(to);
             return <li key={to}><Link href={to} aria-current={here ? "page" : undefined}>{label}</Link></li>;
           })}
+          <li><a href="https://tinyurl.com/y9qs9jl6" target="_blank" rel="noopener noreferrer">MARS Lab<span className="sr-only"> (opens in a new tab)</span></a></li>
         </ul>
       </nav>
     </>

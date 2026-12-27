@@ -29,7 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a className="skip" href="#main">Skip to content</a>
         <header className="site-header">
           <div className="wrap">
-            <Link className="brand" href="/">John Jose<small>Department of Computer Science &amp; Engineering, IIT Guwahati</small></Link>
+            <Link className="brand" href="/">John Jose, IIT Guwahati</Link>
             <Nav />
           </div>
         </header>
@@ -37,15 +37,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <noscript><p className="notice">This site loads its content with JavaScript. Please enable it to read the pages.</p></noscript>
           {children}
         </div></main>
-        <footer className="site-footer">
+        <footer className="site-footer" id="contact">
           <div className="wrap">
             <div className="foot-grid">
               <div className="foot-id">
-                <a className="foot-logo" href="https://www.iitg.ac.in/" target="_blank" rel="noopener noreferrer" aria-label="Indian Institute of Technology Guwahati (opens in a new tab)"><img src={`${BASE_PATH}/files/iit_logo.jpg`} alt="IIT Guwahati logo" width={72} height={88} /></a>
+                <a className="foot-logo" href="https://www.iitg.ac.in/" target="_blank" rel="noopener noreferrer" aria-label="Indian Institute of Technology Guwahati (opens in a new tab)"><img src={`${BASE_PATH}/files/iit_logo.jpg`} alt="IIT Guwahati logo" width={112} height={136} /></a>
                 <div>
                   <p className="foot-name">John Jose</p>
-                  <p>Professor, Department of Computer Science &amp; Engineering<br />Indian Institute of Technology Guwahati<br />Guwahati 781039, Assam, India</p>
+                  <p>Professor<br />Department of Computer Science &amp; Engineering<br />Indian Institute of Technology Guwahati<br />Guwahati 781039, Assam, India</p>
                 </div>
+              </div>
+              <div>
+                <p className="foot-head">Contact</p>
+                <dl className="foot-contact"><dt>Office</dt><dd>Room Number H-201, CSE Dept, IITG</dd><dt>Telephone</dt><dd>0361-2583256</dd></dl>
               </div>
               <nav aria-label="Academic profiles">
                 <p className="foot-head">Profiles</p>
