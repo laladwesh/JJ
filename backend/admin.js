@@ -65,6 +65,8 @@ const editorLimits = async (req, ctx) => {
 };
 
 const longText = { type: "textarea", props: { rows: 12 } };
+/** The order number is managed by the "Reorder lists" page, so it is not shown on the forms. */
+const hideOrder = { order: { isVisible: false } };
 const hideSeed = { seedKey: { isVisible: { list: false, filter: false, show: true, edit: false } } };
 const none = { new: { isAccessible: false }, edit: { isAccessible: false }, delete: { isAccessible: false }, bulkDelete: { isAccessible: false } };
 
@@ -79,7 +81,7 @@ async function hashPw(req) {
 }
 
 export async function buildAdmin(sessionOptions) {
-  const content = (name, options = {}) => ({ resource: M[name], options: audited(name, { navigation: { name: "Content" }, ...options, properties: { ...hideSeed, ...options.properties } }) });
+  const content = (name, options = {}) => ({ resource: M[name], options: audited(name, { navigation: { name: "Content" }, ...options, properties: { ...hideSeed, ...(M[name].schema.path("order") ? hideOrder : {}), ...options.properties } }) });
   const system = { navigation: { name: "System (owner only)" } };
   const sys = { list: { isAccessible: ownerOnly }, show: { isAccessible: ownerOnly }, new: { isAccessible: ownerOnly }, edit: { isAccessible: ownerOnly }, delete: { isAccessible: ownerOnly }, bulkDelete: { isAccessible: ownerOnly } };
 
@@ -96,7 +98,7 @@ export async function buildAdmin(sessionOptions) {
       content("Project", { listProperties: ["code", "title", "status", "published"] }),
       content("Course", { listProperties: ["year", "term", "code", "title"], sort: { sortBy: "year", direction: "desc" } }),
       content("Event", { listProperties: ["year", "title", "published", "archived"], sort: { sortBy: "year", direction: "desc" } }),
-      content("EventSection", { listProperties: ["event", "order", "heading", "archived"], properties: { body: { type: "textarea", props: { rows: 18 } } } }),
+      content("EventSection", { listProperties: ["event", "heading", "archived"], properties: { body: { type: "textarea", props: { rows: 18 } } } }),
       content("EventLink"),
       content("TeamMember", { listProperties: ["name", "category", "designation", "endYear", "published"] }),
       content("ResearchArea"), content("ExternalProfile"), content("Education"), content("Experience"),

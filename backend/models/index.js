@@ -148,4 +148,18 @@ export const TeamMember = def("TeamMember", {
   order: { type: Number, default: 0 }, published: { type: Boolean, default: true },
 });
 
+// A record created without an explicit "order" goes to the TOP of its own group (team category, publication type+year, event page, ...),
+// so it never ties with an existing row. The owner can then drag it elsewhere on the admin's "Reorder lists" page.
+const ORDER_GROUPS = { TeamMember: ["category"], Publication: ["type", "year"], EventSection: ["event"], EventLink: ["event"], ResearchArea: [], ExternalProfile: [], Education: [], Experience: [], Project: [] };
+for (const [name, fields] of Object.entries(ORDER_GROUPS)) {
+  const schema = models[name].schema;
+  if (schema.__topOfGroup) continue;
+  schema.__topOfGroup = true;
+  schema.pre("save", async function () {
+    if (!this.isNew || !this.$isDefault("order")) return;
+    const first = await this.constructor.findOne(Object.fromEntries(fields.map((f) => [f, this[f]]))).sort({ order: 1 }).select("order").lean();
+    this.order = first ? first.order - 1 : 0;
+  });
+}
+
 export const ALL = { User, AuditLog, Asset, SiteProfile, ResearchArea, ExternalProfile, Education, Experience, NewsItem, Project, Publication, Course, Event, EventSection, EventLink, TeamMember };

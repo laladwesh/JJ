@@ -63,6 +63,21 @@ assert.equal((await get("/api/auth/me", { Authorization: `Bearer ${ok.token}` })
 assert.equal((await get("/api/auth/me")).r.status, 401);
 assert.equal(await M.AuditLog.countDocuments({ action: "LOGIN" }), 1);
 assert.equal((await fetch(base + "/admin/login")).status, 200);
+// --- a record created without an order goes to the top of its own group; an explicit order is kept
+{
+  const { clearCache: cc } = await import("../lib/cache.js");
+  const topBefore = await M.TeamMember.findOne({ category: "CURRENT" }).sort({ order: 1, _id: 1 }).lean();
+  const nm = await M.TeamMember.create({ category: "CURRENT", role: "PHD", name: "Zed Newcomer" });
+  assert.ok(nm.order < topBefore.order, "new team member should sort before the existing first one");
+  cc(); const team = (await get("/api/team")).j;
+  assert.equal(team.find((m) => m.category === "CURRENT").name, "Zed Newcomer");
+  assert.equal(team.filter((m) => m.category !== "CURRENT")[0].name !== "Zed Newcomer", true, "must not leak into other groups");
+  const keepOrder = await M.TeamMember.create({ category: "CURRENT", role: "PHD", name: "Explicit Order", order: 777 }); assert.equal(keepOrder.order, 777);
+  const p0 = await M.Publication.findOne({ type: "JOURNAL", year: 2026 }).sort({ order: 1 }).lean();
+  const np = await M.Publication.create({ code: "J99", type: "JOURNAL", year: 2026, title: "New Test Paper" }); assert.ok(np.order < p0.order);
+  await nm.deleteOne(); await keepOrder.deleteOne(); await np.deleteOne(); cc();
+  console.log("new records land at the top of their group; explicit order is kept");
+}
 // --- cache, compression, abuse limits
 const { clearCache } = await import("../lib/cache.js"); clearCache();
 const c1 = await fetch(base + "/api/news", { headers: { Origin: ORIGIN } }), c2 = await fetch(base + "/api/news", { headers: { Origin: ORIGIN } });
