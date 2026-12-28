@@ -294,15 +294,26 @@ html { scroll-behavior: smooth; }
 
 .site-nav.js:not(.anim), .site-nav.js:not(.anim) li { transition: none !important; }
 
-/* Clearer open menu: labelled button, caption, roomier serif rows, strong active state */
+/* Open menu: compact serif rows, strong active state, dark toggle while open */
 @media (max-width: 62rem) {
-  .nav-toggle { width: auto; padding: 0 0.8rem 0 0.7rem; gap: 0.6rem; }
-  .nav-toggle .bars { flex: none; }
-  .nav-label { font-size: 0.9rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; min-width: 2.9rem; text-align: left; }
-  .nav-toggle[aria-expanded="true"] { background: var(--ink); color: #fff; }
+  .nav-toggle[aria-expanded="true"] { background: var(--ink); }
   .nav-toggle[aria-expanded="true"] .bars::before, .nav-toggle[aria-expanded="true"] .bars::after { background: #fff; }
-  .site-nav.js ul::before { content: "Navigate"; display: block; padding: 0.7rem 0.8rem 0.35rem; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
-  .site-nav.js a { font-family: var(--serif); font-size: 1.2rem; padding: 0.8rem 0.8rem; min-height: 3rem; }
+  .site-nav.js ul { padding: 0.1rem 1.25rem 0.25rem; }
+  .site-nav.js a { font-family: var(--serif); font-size: 1.08rem; padding: 0.4rem 0.8rem; min-height: 0; }
   .site-nav.js a[aria-current="page"] { border-left-width: 4px; background: #f6ecea; }
-  .site-nav.js li:last-child a { color: var(--muted); font-family: var(--sans); font-size: 1rem; }
+  .site-nav.js li:last-child a { color: var(--muted); font-family: var(--sans); font-size: 0.98rem; }
+}
+
+/* Open menu as a compact dropdown hanging right under the hamburger, items right-aligned */
+@media (max-width: 62rem) {
+  .site-nav.js { left: auto; right: 1.25rem; width: min(15rem, calc(100% - 2.5rem)); border: 1px solid var(--ink); border-top: 3px solid var(--accent); }
+  .site-nav.js ul { padding: 0.15rem 0 0.25rem; }
+  .site-nav.js a { justify-content: flex-end; text-align: right; border-left: 0; border-right: 4px solid transparent; padding: 0.4rem 0.9rem; }
+  .site-nav.js a[aria-current="page"] { border-left: 0; border-right: 4px solid var(--accent); }
+  .site-nav.js a:hover, .site-nav.js a:focus-visible { padding-left: 0.9rem; }
+}
+@media (max-width: 62rem) {
+  .site-nav.js ul { padding: 0 0 0.1rem; }
+  .site-nav.js a { padding: 0.18rem 0.9rem; font-size: 1rem; line-height: 1.35; }
+  .site-nav.js li:last-child a { font-size: 0.92rem; }
 }
