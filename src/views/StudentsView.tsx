@@ -61,7 +61,7 @@ export default function StudentsView() {
               if (!list.length) return null;
               return (
                 <div className="table-wrap" key={cat} role="region" aria-label={title} tabIndex={0}>
-                  <table>
+                  <table className="alumni">
                     <caption>{title} <span className="muted small">({list.length})</span></caption>
                     <thead><tr><th scope="col">Name</th><th scope="col">Period</th><th scope="col">{cat === "BTECH_ALUMNI" ? "Project" : "Thesis or topic"}</th><th scope="col">Afterwards</th></tr></thead>
                     <tbody>{list.map((m) => (

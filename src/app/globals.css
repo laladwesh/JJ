@@ -317,3 +317,11 @@ html { scroll-behavior: smooth; }
   .site-nav.js a { padding: 0.18rem 0.9rem; font-size: 1rem; line-height: 1.35; }
   .site-nav.js li:last-child a { font-size: 0.92rem; }
 }
+
+/* Alumni tables: identical column widths in every table so long names stay on one line (like the post-doc table) */
+.table-wrap table.alumni { table-layout: fixed; min-width: 44rem; }
+.alumni th:nth-child(1) { width: 31%; }
+.alumni th:nth-child(2) { width: 11%; }
+.alumni th:nth-child(3) { width: 32%; }
+.alumni th:nth-child(4) { width: 26%; }
+.alumni .who span { overflow-wrap: anywhere; }
