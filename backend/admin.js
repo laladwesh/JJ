@@ -15,6 +15,7 @@ import { reorderHandler } from "./lib/reorder.js";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const componentLoader = new ComponentLoader();
 const CopyLink = componentLoader.add("CopyLink", path.join(here, "components", "copy-link.jsx"));
+const AssetPicker = componentLoader.add("AssetPicker", path.join(here, "components", "asset-picker.jsx"));
 const ReorderLists = componentLoader.add("ReorderLists", path.join(here, "components", "reorder-lists.jsx"));
 // Full URL used by the Copy button for site-relative links ("/files/...").
 const siteUrl = process.env.PUBLIC_SITE_URL || (process.env.FRONTEND_ORIGIN ?? "").split(",")[0].trim();
@@ -92,15 +93,15 @@ export async function buildAdmin(sessionOptions) {
     pages: { "Reorder lists": { component: ReorderLists, icon: "Move", handler: reorderHandler } },
     locale: { language: "en", translations: { en: { resources: { Asset: { properties: { title: "Title", kind: "Kind", group: "Group", isPublic: "Public", url: "Link", note: "Note" } } } } } },
     resources: [
-      content("SiteProfile", { properties: { intro: longText }, actions: { new: { isAccessible: false }, delete: { isAccessible: false }, bulkDelete: { isAccessible: false } } }),
+      content("SiteProfile", { properties: { intro: longText, portrait: { components: { edit: AssetPicker }, custom: { kind: "image", group: "site" } }, logo: { components: { edit: AssetPicker }, custom: { kind: "image", group: "site" } } }, actions: { new: { isAccessible: false }, delete: { isAccessible: false }, bulkDelete: { isAccessible: false } } }),
       content("NewsItem", { listProperties: ["rawDate", "date", "category", "text", "published"], properties: { text: longText }, sort: { sortBy: "date", direction: "desc" } }),
-      content("Publication", { listProperties: ["code", "type", "year", "title", "published"], properties: { title: longText, authors: { type: "textarea" } }, sort: { sortBy: "year", direction: "desc" } }),
+      content("Publication", { listProperties: ["code", "type", "year", "title", "published"], properties: { title: longText, authors: { type: "textarea" }, pdfAsset: { components: { edit: AssetPicker }, custom: { kind: "pdf", group: "publications" } } }, sort: { sortBy: "year", direction: "desc" } }),
       content("Project", { listProperties: ["code", "title", "status", "published"] }),
       content("Course", { listProperties: ["year", "term", "code", "title"], sort: { sortBy: "year", direction: "desc" } }),
       content("Event", { listProperties: ["year", "title", "published", "archived"], sort: { sortBy: "year", direction: "desc" } }),
       content("EventSection", { listProperties: ["event", "heading", "archived"], properties: { body: { type: "textarea", props: { rows: 18 } } } }),
       content("EventLink"),
-      content("TeamMember", { listProperties: ["name", "category", "designation", "endYear", "published"] }),
+      content("TeamMember", { listProperties: ["name", "category", "designation", "endYear", "published"], properties: { photo: { components: { edit: AssetPicker }, custom: { kind: "image", group: "people" } } } }),
       content("ResearchArea"), content("ExternalProfile"), content("Education"), content("Experience"),
       // Assets: the OWNER creates, deletes and changes Public/Link; EDITORs may fix title, kind, group and note.
       { resource: M.Asset, options: audited("Asset", {
