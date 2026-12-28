@@ -8,7 +8,7 @@ import { maskContacts, maskBody, obfuscateEmail } from "../lib/mask.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const r = Router();
-r.use((_req, res, next) => { res.set("Cache-Control", "public, max-age=300, stale-while-revalidate=600"); next(); });
+r.use((_req, res, next) => { res.set("Cache-Control", "no-cache"); next(); });
 const wrap = (fn) => (req, res, next) => fn(req, res).catch(next);
 const day = (d) => (d ? new Date(d).toISOString().slice(0, 10) : null);
 /** Only a public asset has a link. Held-back and missing files (isPublic: false) never do. */

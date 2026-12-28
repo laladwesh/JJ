@@ -5,7 +5,7 @@
 //  - clearCache() is called after every admin create, edit or delete, so edits show up straight away.
 import crypto from "node:crypto";
 
-const TTL_MS = Math.max(0, Number(process.env.CACHE_TTL_SECONDS ?? 60)) * 1000;
+const TTL_MS = Math.max(0, Number(process.env.CACHE_TTL_SECONDS ?? 0)) * 1000;
 const MAX = 200;
 const store = new Map(); // path -> { body, etag, cacheControl, exp }
 

@@ -36,7 +36,7 @@ assert.equal(prof.r.headers.get("access-control-allow-origin"), ORIGIN);
 assert.ok(!JSON.stringify(prof.j).includes("@"), "raw e-mail leaked");
 const evil = await get("/api/profile", { Origin: "http://evil.example" });
 assert.equal(evil.r.headers.get("access-control-allow-origin"), null, "CORS open to other origins");
-assert.match(prof.r.headers.get("cache-control"), /public/);
+assert.match(prof.r.headers.get("cache-control"), /no-cache/);
 const counts = {
   news: (await get("/api/news")).j.length, courses: (await get("/api/courses")).j.length, events: (await get("/api/events")).j.length,
   team: (await get("/api/team")).j.length, redirects: (await get("/api/redirects")).j.length,
